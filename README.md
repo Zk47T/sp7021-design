@@ -4,7 +4,8 @@ Standalone hardware-design repository for the SP7021 project. The repository roo
 is this folder, not `/home/zk47` and not any of the nested vendor/tool repositories.
 
 The active [KiCad project](5.Design/sp7021/sp7021.kicad_pro) contains a five-sheet
-minimal boot schematic and a reviewed **100 x 90 mm, all-top-side placement**.
+minimal boot schematic and a reviewed **100 x 90 mm, two-sided placement**.
+13 bypass capacitors are on the bottom; connectors and test points remain on top.
 105 passives are 0603; no 0402 parts are used. The board is **unrouted** and is not
 released for fabrication. Applicable silicon voltage limits, routing, thermal
 performance and first-article operation remain to be qualified.

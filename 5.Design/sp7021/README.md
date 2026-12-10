@@ -82,8 +82,10 @@ The [machine-readable audit](review/placement-review.json) and
 [coordinates](review/placement.csv) describe this same board. These coordinates are
 engineering review data, not a manufacturing release or an approved assembly upload.
 
-- Outline: 100 x 90 mm; four copper layers; all 192 schematic footprints on top,
-  plus four board-only M3 NPTH mounting holes. Nothing was placed underneath U1.
+- Outline: 100 x 90 mm; four copper layers; 179 schematic footprints on top and
+  13 bypass capacitors on the bottom, plus four board-only M3 NPTH mounting holes.
+  Bottom components remain outside the exposed-pad projection, enforced by a
+  bottom component keepout. Some are underneath the north edge of U1.
 - 105 passives use 0603, 27 use 0805 and five use 1206. No 0402 is used.
   Larger capacitors retain voltage/effective-capacitance margin; power inductors,
   fuse and polarized USB bulk are larger by function. Standard complete KiCad
@@ -92,8 +94,8 @@ engineering review data, not a manufacturing release or an approved assembly upl
   SWD at the right, input power at the left, and reset/shunts at the top.
   UART pin2 is labelled `3V3 IN`: this is the adapter supply, not target power out.
   Pin legends are generated from the actual pad nets and remain on their pin rows.
-- Every component has a visible top reference. Test points have both references and
-  rail labels; abbreviations are listed in `review/label-review.json`. Dense north
+- Every component has a visible reference on its own assembly side. Test points have both references and
+  rail labels; abbreviations are listed in `review/label-review.json`. Bottom bypass
   reference text is 0.8 mm, with 0.13 mm strokes; other references are 0.85 mm.
   This print size must be qualified with the fabricator. An enlarged PDF is provided
   for soldering lookup. DRC checks silk clearance without hiding references.
@@ -129,15 +131,40 @@ process even though the surrounding passives are accessible 0603 and larger.
 
 ### Routing work still required
 
-The dense north supply ring is the main remaining layout constraint. The longest
-straight-line pad-centre bypass distances are C53/MIPI pin153 at 11.04 mm,
-C69/PLL pin155 at 9.92 mm, C42/peripheral pin154 at 9.53 mm and C63/DDR pin158 at
-9.16 mm. These are **not routed path lengths** and are not evidence of acceptable
-loop inductance. Preserve the pin-specific connections, short ground returns and
-an unbroken reference plane; reassess these connections before approving routing.
-The main hand-solder access band was retained instead of crowding capacitors against
-fine-pitch lead tips. Moving parts again is allowed if the routed loop cannot be kept
-adequate; do not treat this placement as electrically frozen.
+The owner explicitly permitted two-sided hand assembly. Thirteen north-side 0603
+bypass capacitors now occupy three regular bottom rows (2.8 mm column pitch,
+4 mm row pitch). Their minimum courtyard gap is 0.99 mm. Capacitor supply pads
+face their assigned SoC pins. The comparison in
+[the two-sided audit](review/two-sided-review.json) confirms every moved bypass
+has a shorter XY pad-centre separation: 0.515–4.380 mm after the change.
+C53 improves from 11.042 to 2.643 mm, C69 from 9.918 to 0.765 mm and C42 from
+9.527 to 4.190 mm. All other 183 footprints retain position, side and rotation.
+Native footprint UUIDs, schematic associations and pad nets are preserved.
+
+These are **not routed path lengths**. The bottom connections add vertical travel
+and require dedicated off-pad power/ground vias with short return paths. Do not
+use the small XY number as evidence of low inductance. Keep the exposed pad free
+of vias, reserve supply fanout before other nets, and check the filled reference
+planes and actual loop lengths after routing. The longest remaining top bypass
+separation is C36/core pin57 at 6.886 mm; reassess it during core converter routing.
+
+The 100 x 90 mm outline is retained for test-point, connector and iron access.
+Crystals, regulator cells, bulky parts, all service connectors and all 28 test
+points stay on top. The bottom remains mostly available for routing. This is a
+focused decoupling improvement, not a minimum-area optimization.
+
+### Hand-assembly order
+
+1. Qualify and assemble U1 and its hidden exposed pad with the underside still
+   bare; inspect the leads and exposed-pad joint using the chosen process.
+2. Hand-solder the 13 bottom 0603 capacitors using the mirrored bottom view on
+   page 2 of the pad/courtyard PDF. Use an edge-holding fixture; do not rest the
+   board on populated parts. Keep the central EP projection clear.
+3. Populate remaining top SMD parts, then tall connectors and headers. If using
+   further reflow/hot air, account for already populated opposite-side parts;
+   this sequence is a proposed workflow, not a qualified thermal profile.
+4. Inspect both sides and perform the unpowered rail checks before first power.
+   Use standoffs to keep bottom components clear of the bench or enclosure.
 
 U1 switch-to-inductor pad-centre distances are 8.64 mm for L5 and 6.47 mm for L6.
 Keep those switch loops direct and away from clocks; qualify ripple and transient
@@ -149,9 +176,21 @@ power-integrity signoff is implied by the placement checks.
 
 The empty pre-placement board and original project settings are preserved in
 `../recovery-2026-12-10/pre-placement-A0.zip`. The active project contains only one
-board. `scripts/place.py` builds a candidate under `/tmp/sp7021-placement` and never
-overwrites the active board; `placement_labels.py` and `placement_review.py` operate
-on that candidate. Promote only after the checks and populated visual review pass.
+board. `scripts/two_sided.py` builds the current candidate under `/tmp/sp7021-placement`
+from the pinned, hash-checked `ddba914` baseline and never overwrites the active
+board. `place.py` reconstructs the earlier all-top baseline; `placement_labels.py` and `placement_review.py` operate
+on that candidate. `two_sided_review.py` checks movement scope, identities,
+bottom assembly gaps and before/after distances. Promote only after the checks and populated visual review pass.
+To reproduce this placement review without overwriting the active board:
+
+```sh
+env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/two_sided.py
+env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/placement_labels.py
+env -u APPDIR -u APPIMAGE kicad-cli pcb drc --schematic-parity --format json -o /tmp/sp7021-placement/drc.json /tmp/sp7021-placement/sp7021.kicad_pcb
+env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/placement_review.py
+env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/two_sided_review.py
+```
+
 Run `prepare_models.py` after rebuilding footprint dependencies. The board-only
 MountingHole library entry must remain in `fp-lib-table`.
 

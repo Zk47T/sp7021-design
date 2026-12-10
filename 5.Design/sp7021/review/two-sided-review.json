@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "base_commit": "ddba914",
+  "board_sha256": "55ef4d5a173ade751c8ede1295d9216cba569cc8caea9f7b97f25c9f98cf43d6",
+  "moved_parts": [
+    "C42",
+    "C51",
+    "C53",
+    "C55",
+    "C57",
+    "C58",
+    "C60",
+    "C61",
+    "C63",
+    "C64",
+    "C65",
+    "C67",
+    "C69"
+  ],
+  "unchanged_other_footprints": 183,
+  "bottom_courtyard_minimum_gap_mm": 0.99,
+  "bottom_closest_pair": [
+    "C42",
+    "C53"
+  ],
+  "ep_projection_clear": true,
+  "decoupling_comparison": [
+    {
+      "reference": "C58",
+      "soc_pin": 161,
+      "before_xy_mm": 5.812,
+      "after_xy_mm": 4.38
+    },
+    {
+      "reference": "C42",
+      "soc_pin": 154,
+      "before_xy_mm": 9.527,
+      "after_xy_mm": 4.19
+    },
+    {
+      "reference": "C60",
+      "soc_pin": 157,
+      "before_xy_mm": 8.496,
+      "after_xy_mm": 3.793
+    },
+    {
+      "reference": "C65",
+      "soc_pin": 162,
+      "before_xy_mm": 7.547,
+      "after_xy_mm": 3.66
+    },
+    {
+      "reference": "C57",
+      "soc_pin": 159,
+      "before_xy_mm": 7.122,
+      "after_xy_mm": 3.576
+    },
+    {
+      "reference": "C61",
+      "soc_pin": 166,
+      "before_xy_mm": 6.983,
+      "after_xy_mm": 3.433
+    },
+    {
+      "reference": "C55",
+      "soc_pin": 156,
+      "before_xy_mm": 7.324,
+      "after_xy_mm": 3.091
+    },
+    {
+      "reference": "C63",
+      "soc_pin": 158,
+      "before_xy_mm": 9.163,
+      "after_xy_mm": 3.091
+    },
+    {
+      "reference": "C53",
+      "soc_pin": 153,
+      "before_xy_mm": 11.042,
+      "after_xy_mm": 2.643
+    },
+    {
+      "reference": "C67",
+      "soc_pin": 163,
+      "before_xy_mm": 4.618,
+      "after_xy_mm": 1.862
+    },
+    {
+      "reference": "C51",
+      "soc_pin": 136,
+      "before_xy_mm": 5.155,
+      "after_xy_mm": 1.478
+    },
+    {
+      "reference": "C69",
+      "soc_pin": 155,
+      "before_xy_mm": 9.918,
+      "after_xy_mm": 0.765
+    },
+    {
+      "reference": "C64",
+      "soc_pin": 160,
+      "before_xy_mm": 8.259,
+      "after_xy_mm": 0.515
+    }
+  ],
+  "note": "XY distances only; bottom routing adds vertical transitions. This does not qualify loop inductance or assembly process."
+}

@@ -1,5 +1,5 @@
 {
-  "board_sha256": "b3b959016d6334e12ece5aed0757821d9f4bf068640f6e8169bdfae6e8e1a952",
+  "board_sha256": "55ef4d5a173ade751c8ede1295d9216cba569cc8caea9f7b97f25c9f98cf43d6",
   "via_count": 0,
   "pad_count": 616,
   "limits_mm": {
@@ -10,5 +10,6 @@
   "limits_status": "project review targets; confirm local fabricator process",
   "counts": {},
   "affected_vias": 0,
-  "findings": []
+  "findings": [],
+  "note": "Placement contains no tracks or vias; via-to-pad checks are vacuous and must be repeated after routing."
 }

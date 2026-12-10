@@ -35,7 +35,7 @@ C39,100n / 16V,Capacitor_SMD:C_0603_1608Metric,91.5,114.0,-90.0,Top
 C4,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,89.5,90.0,Top
 C40,100n / 16V,Capacitor_SMD:C_0603_1608Metric,106.0,113.8,-90.0,Top
 C41,100n / 16V,Capacitor_SMD:C_0603_1608Metric,114.6,102.0,0.0,Top
-C42,100n / 16V,Capacitor_SMD:C_0603_1608Metric,109.2,85.4,90.0,Top
+C42,100n / 16V,Capacitor_SMD:C_0603_1608Metric,103.2,93.0,-90.0,Bottom
 C43,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,88.0,118.8,90.0,Top
 C44,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,106.9,180.0,Top
 C45,100n / 16V,Capacitor_SMD:C_0603_1608Metric,96.5,114.0,-90.0,Top
@@ -45,26 +45,26 @@ C48,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,84.0,123.1,90.0,Top
 C49,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.0,114.0,-90.0,Top
 C5,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,94.2,90.0,Top
 C50,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,116.0,84.4,90.0,Top
-C51,100n / 16V,Capacitor_SMD:C_0603_1608Metric,111.5,85.4,90.0,Top
+C51,100n / 16V,Capacitor_SMD:C_0603_1608Metric,108.8,89.0,90.0,Bottom
 C52,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,104.0,75.8,90.0,Top
-C53,100n / 16V,Capacitor_SMD:C_0603_1608Metric,109.2,81.6,90.0,Top
+C53,100n / 16V,Capacitor_SMD:C_0603_1608Metric,103.2,89.0,90.0,Bottom
 C54,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,92.0,75.8,90.0,Top
-C55,100n / 16V,Capacitor_SMD:C_0603_1608Metric,96.8,82.8,0.0,Top
+C55,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,93.0,-90.0,Bottom
 C56,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,112.0,80.1,90.0,Top
-C57,100n / 16V,Capacitor_SMD:C_0603_1608Metric,104.6,85.4,90.0,Top
-C58,100n / 16V,Capacitor_SMD:C_0603_1608Metric,102.3,85.4,90.0,Top
+C57,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,85.0,90.0,Bottom
+C58,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,85.0,90.0,Bottom
 C59,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,96.0,71.5,90.0,Top
 C6,10u / 10V X7R,Capacitor_SMD:C_0805_2012Metric,65.0,94.8,0.0,Top
-C60,100n / 16V,Capacitor_SMD:C_0603_1608Metric,106.9,85.4,90.0,Top
-C61,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.5,81.6,90.0,Top
+C60,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,85.0,90.0,Bottom
+C61,100n / 16V,Capacitor_SMD:C_0603_1608Metric,92.0,89.0,90.0,Bottom
 C62,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,104.0,71.5,90.0,Top
-C63,100n / 16V,Capacitor_SMD:C_0603_1608Metric,104.6,81.6,90.0,Top
-C64,100n / 16V,Capacitor_SMD:C_0603_1608Metric,102.3,81.6,90.0,Top
-C65,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.0,81.6,90.0,Top
+C63,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,93.0,-90.0,Bottom
+C64,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,89.0,90.0,Bottom
+C65,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,93.0,-90.0,Bottom
 C66,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,76.0,84.4,90.0,Top
-C67,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.0,85.4,90.0,Top
+C67,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,89.0,90.0,Bottom
 C68,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,116.0,75.8,90.0,Top
-C69,100n / 16V,Capacitor_SMD:C_0603_1608Metric,106.9,81.6,90.0,Top
+C69,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,89.0,90.0,Bottom
 C7,100n / 16V,Capacitor_SMD:C_0603_1608Metric,65.0,97.5,0.0,Top
 C70,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,120.0,80.1,90.0,Top
 C71,100n / 16V,Capacitor_SMD:C_0603_1608Metric,113.4,94.2,90.0,Top

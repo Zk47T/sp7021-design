@@ -12,7 +12,8 @@ for ref,c in D.items():
  if str(f.GetFPID().GetLibNickname())+':'+str(f.GetFPID().GetLibItemName())!=c['footprint']:errors.append('Footprint '+ref)
  if f.GetValue()!=c['value']:errors.append('Value '+ref)
  if f.GetFieldText('MPN')!=c['mpn']:errors.append('MPN '+ref)
- if f.GetLayer()!=k.F_Cu:errors.append('Bottom assembly '+ref)
+ if ('Bottom' if f.GetLayer()==k.B_Cu else 'Top')!=plan.get('assembly_sides',{}).get(ref,'Top'):errors.append('Assembly side '+ref)
+ if f.Reference().GetLayer()!=(k.B_SilkS if f.GetLayer()==k.B_Cu else k.F_SilkS):errors.append('Reference side '+ref)
  for p in f.Pads():
   n=p.GetNumber()
   if n and p.GetNetname()!=netmap[ref,n]:errors.append(f'Pad net {ref}.{n}')
@@ -29,7 +30,7 @@ def dist(a,c):return math.hypot(a[0]-c[0],a[1]-c[1])
 anchor=[]
 for ref,a in plan['decoupling_anchors'].items():
  p1=mm(pad('U1',a['soc_pin']).GetPosition());p2=mm(pad(ref,1).GetPosition())
- anchor.append({'reference':ref,'soc_pin':a['soc_pin'],'net':pad(ref,1).GetNetname(),'side':a['side'],'straight_line_pad_center_distance_mm':round(dist(p1,p2),3),'routed_distance_mm':None})
+ anchor.append({'reference':ref,'soc_pin':a['soc_pin'],'net':pad(ref,1).GetNetname(),'soc_edge':a['side'],'assembly_side':plan.get('assembly_sides',{}).get(ref,'Top'),'straight_line_pad_center_distance_mm':round(dist(p1,p2),3),'routed_distance_mm':None})
 anchor.sort(key=lambda a:a['straight_line_pad_center_distance_mm'],reverse=True)
 # Rank rotations against fixed destination groups; metric is a placement heuristic, not SI.
 scores={}
@@ -41,9 +42,9 @@ for angle in [0,90,180,270]:
 converter={name:round(dist(mm(pad('U1',n).GetPosition()),mm(pad(l,1).GetPosition())),3) for name,n,l in [('core_switch_to_L5',60,'L5'),('DDR_switch_to_L6',168,'L6')]}
 via_count=sum(isinstance(t,k.PCB_VIA) for t in b.GetTracks());track_count=len(list(b.GetTracks()))
 if track_count:errors.append('Unexpected routing in placement-only artifact')
-report={'status':'PASS' if not errors else 'FAIL','errors':errors,'board_sha256':hashlib.sha256(B.read_bytes()).hexdigest(),'outline_mm':[100,90],'copper_layers':b.GetCopperLayerCount(),'electrical_footprints':len(D),'board_only_mounting_holes':4,'assembly_side':'top','0603_passives':sum('0603' in c['footprint'] for c in D.values()),'0805_passives':sum('0805' in c['footprint'] for c in D.values()),'1206_passives':sum('1206' in c['footprint'] for c in D.values()),'0402_passives':0,'tracks':track_count,'vias':via_count,'drc_placement_violations':len(drc['violations']),'schematic_parity_issues':len(drc['schematic_parity']),'unconnected_items_expected_before_routing':len(drc['unconnected_items']),'rotation_weighted_distance_scores':scores,'converter_straight_line_distances_mm':converter,'decoupling':anchor,'limitations':['Distances are straight-line pad-centre separations, not routed loop lengths.','Dense north supply ring needs short dedicated connections and return paths; assess actual route inductance before release.','No reference planes have been filled or electrically qualified; 4-layer stackup is provisional.','U1 and inductors have documented envelope-model limitations.','No electrical/thermal/assembly test and no fabrication release.']}
+report={'status':'PASS' if not errors else 'FAIL','errors':errors,'board_sha256':hashlib.sha256(B.read_bytes()).hexdigest(),'outline_mm':[100,90],'copper_layers':b.GetCopperLayerCount(),'electrical_footprints':len(D),'board_only_mounting_holes':4,'assembly_side':'two-sided','bottom_references':sorted(r for r,f in F.items() if f.GetLayer()==k.B_Cu),'0603_passives':sum('0603' in c['footprint'] for c in D.values()),'0805_passives':sum('0805' in c['footprint'] for c in D.values()),'1206_passives':sum('1206' in c['footprint'] for c in D.values()),'0402_passives':0,'tracks':track_count,'vias':via_count,'drc_placement_violations':len(drc['violations']),'schematic_parity_issues':len(drc['schematic_parity']),'unconnected_items_expected_before_routing':len(drc['unconnected_items']),'rotation_weighted_distance_scores':scores,'converter_straight_line_distances_mm':converter,'decoupling':anchor,'limitations':['Distances are straight-line pad-centre separations, not routed loop lengths.','Bottom bypass parts require dedicated off-pad power/ground vias; XY distance excludes board thickness, vias and routed loop length.','No reference planes have been filled or electrically qualified; 4-layer stackup is provisional.','U1 and inductors have documented envelope-model limitations.','No electrical/thermal/assembly test and no fabrication release.']}
 (W/'placement-review.json').write_text(json.dumps(report,indent=2)+'\n')
 with (W/'placement.csv').open('w') as f:
  w=csv.writer(f);w.writerow(['Reference','Value','Footprint','X_mm','Y_mm','Rotation_deg','Side'])
- for ref,fp in sorted(F.items()):w.writerow([ref,fp.GetValue(),str(fp.GetFPID().GetLibNickname())+':'+str(fp.GetFPID().GetLibItemName()),*mm(fp.GetPosition()),fp.GetOrientationDegrees(),'Top'])
+ for ref,fp in sorted(F.items()):w.writerow([ref,fp.GetValue(),str(fp.GetFPID().GetLibNickname())+':'+str(fp.GetFPID().GetLibItemName()),*mm(fp.GetPosition()),fp.GetOrientationDegrees(),'Bottom' if fp.GetLayer()==k.B_Cu else 'Top'])
 print(json.dumps({key:value for key,value in report.items() if key not in ['decoupling','limitations']},indent=2));print('Longest bypass distances',anchor[:5]);raise SystemExit(bool(errors))

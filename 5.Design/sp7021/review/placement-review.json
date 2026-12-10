@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "errors": [],
-  "board_sha256": "b3b959016d6334e12ece5aed0757821d9f4bf068640f6e8169bdfae6e8e1a952",
+  "board_sha256": "55ef4d5a173ade751c8ede1295d9216cba569cc8caea9f7b97f25c9f98cf43d6",
   "outline_mm": [
     100,
     90
@@ -9,7 +9,22 @@
   "copper_layers": 4,
   "electrical_footprints": 192,
   "board_only_mounting_holes": 4,
-  "assembly_side": "top",
+  "assembly_side": "two-sided",
+  "bottom_references": [
+    "C42",
+    "C51",
+    "C53",
+    "C55",
+    "C57",
+    "C58",
+    "C60",
+    "C61",
+    "C63",
+    "C64",
+    "C65",
+    "C67",
+    "C69"
+  ],
   "0603_passives": 105,
   "0805_passives": 27,
   "1206_passives": 5,
@@ -31,146 +46,83 @@
   },
   "decoupling": [
     {
-      "reference": "C53",
-      "soc_pin": 153,
-      "net": "/SoC supply domains and decoupling/MIPI_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 11.042,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C69",
-      "soc_pin": 155,
-      "net": "/SoC supply domains and decoupling/PLL_3V3",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 9.918,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C42",
-      "soc_pin": 154,
-      "net": "/SoC supply domains and decoupling/PERIPH_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 9.527,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C63",
-      "soc_pin": 158,
-      "net": "DDR_PHY_1V5",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 9.163,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C60",
-      "soc_pin": 157,
-      "net": "/SoC supply domains and decoupling/DDR_K_1V5",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 8.496,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C64",
-      "soc_pin": 160,
-      "net": "DDR_PHY_1V5",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 8.259,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C65",
-      "soc_pin": 162,
-      "net": "DDR_PHY_1V5",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 7.547,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C55",
-      "soc_pin": 156,
-      "net": "/SoC supply domains and decoupling/PLL_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 7.324,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C57",
-      "soc_pin": 159,
-      "net": "/SoC supply domains and decoupling/DDR_PHY_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 7.122,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C61",
-      "soc_pin": 166,
-      "net": "/SoC supply domains and decoupling/DDR_K_1V5",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 6.983,
-      "routed_distance_mm": null
-    },
-    {
       "reference": "C36",
       "soc_pin": 57,
       "net": "/SoC supply domains and decoupling/CORE_0V9",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 6.886,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C58",
-      "soc_pin": 161,
-      "net": "/SoC supply domains and decoupling/DDR_PHY_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 5.812,
-      "routed_distance_mm": null
-    },
-    {
-      "reference": "C51",
-      "soc_pin": 136,
-      "net": "/SoC supply domains and decoupling/HDMI_1V25",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 5.155,
       "routed_distance_mm": null
     },
     {
       "reference": "C35",
       "soc_pin": 36,
       "net": "/SoC supply domains and decoupling/CORE_0V9",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 4.92,
       "routed_distance_mm": null
     },
     {
-      "reference": "C67",
-      "soc_pin": 163,
-      "net": "/SoC supply domains and decoupling/DDR_PLL_3V3",
-      "side": "T",
-      "straight_line_pad_center_distance_mm": 4.618,
+      "reference": "C58",
+      "soc_pin": 161,
+      "net": "/SoC supply domains and decoupling/DDR_PHY_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 4.38,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C42",
+      "soc_pin": 154,
+      "net": "/SoC supply domains and decoupling/PERIPH_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 4.19,
       "routed_distance_mm": null
     },
     {
       "reference": "C38",
       "soc_pin": 23,
       "net": "/SoC supply domains and decoupling/PERIPH_1V25",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 4.002,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C60",
+      "soc_pin": 157,
+      "net": "/SoC supply domains and decoupling/DDR_K_1V5",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.793,
       "routed_distance_mm": null
     },
     {
       "reference": "C32",
       "soc_pin": 109,
       "net": "/SoC supply domains and decoupling/IO_3V3",
-      "side": "R",
+      "soc_edge": "R",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.765,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C65",
+      "soc_pin": 162,
+      "net": "DDR_PHY_1V5",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.66,
       "routed_distance_mm": null
     },
     {
       "reference": "C34",
       "soc_pin": 33,
       "net": "/SoC supply domains and decoupling/CORE_0V9",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.657,
       "routed_distance_mm": null
     },
@@ -178,7 +130,8 @@
       "reference": "C44",
       "soc_pin": 35,
       "net": "/SoC supply domains and decoupling/A_1V25",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.657,
       "routed_distance_mm": null
     },
@@ -186,23 +139,44 @@
       "reference": "C71",
       "soc_pin": 129,
       "net": "/SoC supply domains and decoupling/USB_3V3",
-      "side": "R",
+      "soc_edge": "R",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.596,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C57",
+      "soc_pin": 159,
+      "net": "/SoC supply domains and decoupling/DDR_PHY_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.576,
       "routed_distance_mm": null
     },
     {
       "reference": "C30",
       "soc_pin": 45,
       "net": "/SoC supply domains and decoupling/IO_3V3",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.484,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C61",
+      "soc_pin": 166,
+      "net": "/SoC supply domains and decoupling/DDR_K_1V5",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.433,
       "routed_distance_mm": null
     },
     {
       "reference": "C41",
       "soc_pin": 108,
       "net": "/SoC supply domains and decoupling/PERIPH_1V25",
-      "side": "R",
+      "soc_edge": "R",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.281,
       "routed_distance_mm": null
     },
@@ -210,7 +184,8 @@
       "reference": "C29",
       "soc_pin": 24,
       "net": "/SoC supply domains and decoupling/IO_3V3",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.182,
       "routed_distance_mm": null
     },
@@ -218,7 +193,8 @@
       "reference": "C28",
       "soc_pin": 4,
       "net": "/SoC supply domains and decoupling/IO_3V3",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.165,
       "routed_distance_mm": null
     },
@@ -226,23 +202,53 @@
       "reference": "C47",
       "soc_pin": 34,
       "net": "/SoC supply domains and decoupling/STH_1V25",
-      "side": "L",
+      "soc_edge": "L",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 3.125,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C55",
+      "soc_pin": 156,
+      "net": "/SoC supply domains and decoupling/PLL_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.091,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C63",
+      "soc_pin": 158,
+      "net": "DDR_PHY_1V5",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 3.091,
       "routed_distance_mm": null
     },
     {
       "reference": "C49",
       "soc_pin": 55,
       "net": "/SoC supply domains and decoupling/EST_1V25",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.887,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C53",
+      "soc_pin": 153,
+      "net": "/SoC supply domains and decoupling/MIPI_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 2.643,
       "routed_distance_mm": null
     },
     {
       "reference": "C45",
       "soc_pin": 56,
       "net": "/SoC supply domains and decoupling/A_1V25",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.62,
       "routed_distance_mm": null
     },
@@ -250,7 +256,8 @@
       "reference": "C31",
       "soc_pin": 78,
       "net": "/SoC supply domains and decoupling/IO_3V3",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.572,
       "routed_distance_mm": null
     },
@@ -258,7 +265,8 @@
       "reference": "C39",
       "soc_pin": 46,
       "net": "/SoC supply domains and decoupling/PERIPH_1V25",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.543,
       "routed_distance_mm": null
     },
@@ -266,7 +274,8 @@
       "reference": "C40",
       "soc_pin": 79,
       "net": "/SoC supply domains and decoupling/PERIPH_1V25",
-      "side": "B",
+      "soc_edge": "B",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.531,
       "routed_distance_mm": null
     },
@@ -274,14 +283,51 @@
       "reference": "C73",
       "soc_pin": 121,
       "net": "AO_3V3",
-      "side": "R",
+      "soc_edge": "R",
+      "assembly_side": "Top",
       "straight_line_pad_center_distance_mm": 2.531,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C67",
+      "soc_pin": 163,
+      "net": "/SoC supply domains and decoupling/DDR_PLL_3V3",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 1.862,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C51",
+      "soc_pin": 136,
+      "net": "/SoC supply domains and decoupling/HDMI_1V25",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 1.478,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C69",
+      "soc_pin": 155,
+      "net": "/SoC supply domains and decoupling/PLL_3V3",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 0.765,
+      "routed_distance_mm": null
+    },
+    {
+      "reference": "C64",
+      "soc_pin": 160,
+      "net": "DDR_PHY_1V5",
+      "soc_edge": "T",
+      "assembly_side": "Bottom",
+      "straight_line_pad_center_distance_mm": 0.515,
       "routed_distance_mm": null
     }
   ],
   "limitations": [
     "Distances are straight-line pad-centre separations, not routed loop lengths.",
-    "Dense north supply ring needs short dedicated connections and return paths; assess actual route inductance before release.",
+    "Bottom bypass parts require dedicated off-pad power/ground vias; XY distance excludes board thickness, vias and routed loop length.",
     "No reference planes have been filled or electrically qualified; 4-layer stackup is provisional.",
     "U1 and inductors have documented envelope-model limitations.",
     "No electrical/thermal/assembly test and no fabrication release."

@@ -54,5 +54,9 @@ report={'result':'FAIL' if errors else 'PASS','errors':errors,'physical_parts':f
 (P/'review/verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))
 files=list(P.glob('*.kicad_sch'))+[P/'SP7021.kicad_sym',P/'sp7021.kicad_pcb',P/'review/sp7021-schematic.pdf',P/'review/erc.rpt',P/'review/sp7021.net.xml']
-(P/'review/artifact-sha256.json').write_text(json.dumps({str(f.relative_to(P)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},indent=2)+'\n')
+# Preserve placement evidence coverage when rerunning schematic verification.
+manifest_path=P/'review/artifact-sha256.json'
+previous=json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
+files=sorted(set(files+[P/name for name in previous]+[P/'review/two-sided-review.json']))
+manifest_path.write_text(json.dumps({str(f.relative_to(P)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.exists()},indent=2)+'\n')
 raise SystemExit(bool(errors))
