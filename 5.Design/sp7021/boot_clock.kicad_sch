@@ -1,0 +1,7691 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (uuid ba91e604-9dfb-5050-b5d6-37bebd4aeef8)
+  (paper "A2")
+  (title_block
+    (title "Clock, reset, straps and DDR references")
+    (date "2026-12-10")
+    (rev "A0")
+    (company "SP7021-IF minimal boot board | engineering review"))
+  (lib_symbols
+    (symbol "SP7021:U1"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SP7021-IF / 512 MB"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "U1_1_0"
+        (rectangle
+          (start -20.32 10.16)
+          (end 20.32 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_1_1"
+        (pin power_in line
+          (at -25.4 2.54 0)
+          (length 5.08)
+          (name "DCDC09_VI_VDD33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "59"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -25.4 -2.54 0)
+          (length 5.08)
+          (name "DCDC09_GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "61"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_out line
+          (at 25.4 2.54 180)
+          (length 5.08)
+          (name "DCDC09_VO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "60"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 25.4 -2.54 180)
+          (length 5.08)
+          (name "DCDC09_FB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "58"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_2_0"
+        (rectangle
+          (start -20.32 17.78)
+          (end 20.32 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_2_1"
+        (pin power_in line
+          (at -25.4 10.16 0)
+          (length 5.08)
+          (name "DCDC15_VI_VDD33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "167"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -25.4 5.08 0)
+          (length 5.08)
+          (name "DCDC15_GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "169"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -25.4 -0 0)
+          (length 5.08)
+          (name "DCDC12_GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "170"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -25.4 -5.08 0)
+          (length 5.08)
+          (name "DCDC12_VI_VDD33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "172"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -25.4 -10.16 0)
+          (length 5.08)
+          (name "EP_GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "177"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_out line
+          (at 25.4 2.54 180)
+          (length 5.08)
+          (name "DCDC15_VO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "168"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin no_connect line
+          (at 25.4 -2.54 180)
+          (length 5.08)
+          (name "DCDC12_VO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "171"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_3_0"
+        (rectangle
+          (start -19.05 17.78)
+          (end 19.05 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_3_1"
+        (pin power_in line
+          (at -24.13 10.16 0)
+          (length 5.08)
+          (name "VDD33_0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 5.08 0)
+          (length 5.08)
+          (name "VDD33_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "24"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "VDD33_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "45"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -5.08 0)
+          (length 5.08)
+          (name "VDD33_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "78"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -10.16 0)
+          (length 5.08)
+          (name "VDD33_4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "109"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_4_0"
+        (rectangle
+          (start -19.05 12.7)
+          (end 19.05 -12.7)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_4_1"
+        (pin power_in line
+          (at -24.13 5.08 0)
+          (length 5.08)
+          (name "VDD09_A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "33"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "VDD09_A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "36"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -5.08 0)
+          (length 5.08)
+          (name "VDD09_A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "57"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_5_0"
+        (rectangle
+          (start -19.05 17.78)
+          (end 19.05 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_5_1"
+        (pin power_in line
+          (at -24.13 10.16 0)
+          (length 5.08)
+          (name "CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "23"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 5.08 0)
+          (length 5.08)
+          (name "CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "46"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "79"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -5.08 0)
+          (length 5.08)
+          (name "CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "108"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -10.16 0)
+          (length 5.08)
+          (name "CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "154"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_6_0"
+        (rectangle
+          (start -19.05 10.16)
+          (end 19.05 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_6_1"
+        (pin power_in line
+          (at -24.13 2.54 0)
+          (length 5.08)
+          (name "VDD12_A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "35"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -2.54 0)
+          (length 5.08)
+          (name "VDD12_A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "56"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_7_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_7_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "VDD12_STH"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "34"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_8_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_8_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "VDD12_EST"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "55"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_9_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_9_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "HDMITX_PLL_AVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "136"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_10_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_10_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "MIPIAVDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "153"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_11_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_11_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "PLL_CVDD12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "156"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_12_0"
+        (rectangle
+          (start -19.05 10.16)
+          (end 19.05 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_12_1"
+        (pin power_in line
+          (at -24.13 2.54 0)
+          (length 5.08)
+          (name "DDR3-PHY-12Core"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "159"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -2.54 0)
+          (length 5.08)
+          (name "DDR3-PHY-1.2Core"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "161"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_13_0"
+        (rectangle
+          (start -19.05 10.16)
+          (end 19.05 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_13_1"
+        (pin power_in line
+          (at -24.13 2.54 0)
+          (length 5.08)
+          (name "DDR3-K-VDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "157"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -2.54 0)
+          (length 5.08)
+          (name "DDR3-K-VDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "166"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_14_0"
+        (rectangle
+          (start -19.05 12.7)
+          (end 19.05 -12.7)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_14_1"
+        (pin power_in line
+          (at -24.13 5.08 0)
+          (length 5.08)
+          (name "DDR3-PHY-VDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "158"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "DDR3-PHY-VDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "160"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -24.13 -5.08 0)
+          (length 5.08)
+          (name "DDR3-PHY-VDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "162"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_15_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_15_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "DDR3-PHY-3.3PLL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "163"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_16_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_16_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "PLL_AVDD33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "155"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_17_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_17_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "USB_VDD33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "129"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_18_0"
+        (rectangle
+          (start -19.05 7.62)
+          (end 19.05 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_18_1"
+        (pin power_in line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "AO33V"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "121"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_19_0"
+        (rectangle
+          (start -24.13 20.32)
+          (end 24.13 -20.32)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_19_1"
+        (pin input line
+          (at -29.21 12.7 0)
+          (length 5.08)
+          (name "RESET"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "119"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at -29.21 7.62 0)
+          (length 5.08)
+          (name "PWR_EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "120"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -29.21 2.54 0)
+          (length 5.08)
+          (name "RTC_VBAT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "122"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at -29.21 -2.54 0)
+          (length 5.08)
+          (name "OTP_AVDDQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "173"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at -29.21 -7.62 0)
+          (length 5.08)
+          (name "DDR3-PHY-VREF"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "164"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -29.21 -12.7 0)
+          (length 5.08)
+          (name "DDR3-PHY-PZQ"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "165"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 29.21 7.62 180)
+          (length 5.08)
+          (name "XTAL_IN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "110"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 2.54 180)
+          (length 5.08)
+          (name "XTAL_OUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "111"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 29.21 -2.54 180)
+          (length 5.08)
+          (name "XTAL32K_IN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "123"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 -7.62 180)
+          (length 5.08)
+          (name "XTAL32K_OUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "124"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_20_0"
+        (rectangle
+          (start -21.59 20.32)
+          (end 21.59 -20.32)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_20_1"
+        (pin bidirectional line
+          (at -26.67 -0 0)
+          (length 5.08)
+          (name "IV_MX[0]"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "114"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 26.67 12.7 180)
+          (length 5.08)
+          (name "BOOT_MX2 / JTAG_TDI_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "112"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 26.67 7.62 180)
+          (length 5.08)
+          (name "BOOT_MX6 / JTAG_TRST_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "113"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 26.67 2.54 180)
+          (length 5.08)
+          (name "WAKE_IN / WAKE_IN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "115"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 26.67 -2.54 180)
+          (length 5.08)
+          (name "BOOT_MX3 / IV_MX[3]"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "116"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 26.67 -7.62 180)
+          (length 5.08)
+          (name "BOOT_MX4 / IV_MX[4]"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "117"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 26.67 -12.7 180)
+          (length 5.08)
+          (name "BOOT_MX5 / IV_MX[5]"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "118"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_21_0"
+        (rectangle
+          (start -19.05 22.86)
+          (end 19.05 -22.86)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_21_1"
+        (pin bidirectional line
+          (at 24.13 15.24 180)
+          (length 5.08)
+          (name "SD_D1 / GPIO_P8_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "81"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 10.16 180)
+          (length 5.08)
+          (name "SD_D0 / GPIO_P8_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "82"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 24.13 5.08 180)
+          (length 5.08)
+          (name "SD_CLK / GPIO_P8_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "83"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 -0 180)
+          (length 5.08)
+          (name "SD_CMD / GPIO_P8_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "84"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 -5.08 180)
+          (length 5.08)
+          (name "SD_D3 / GPIO_P8_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "85"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 -10.16 180)
+          (length 5.08)
+          (name "SD_D2 / GPIO_P8_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "86"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 24.13 -15.24 180)
+          (length 5.08)
+          (name "SD_SEN / GPIO_P8_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "87"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_22_0"
+        (rectangle
+          (start -19.05 10.16)
+          (end 19.05 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_22_1"
+        (pin output line
+          (at 24.13 2.54 180)
+          (length 5.08)
+          (name "UA0_TX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "98"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 24.13 -2.54 180)
+          (length 5.08)
+          (name "UA0_RX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "99"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_23_0"
+        (rectangle
+          (start -19.05 17.78)
+          (end 19.05 -17.78)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_23_1"
+        (pin input line
+          (at -24.13 10.16 0)
+          (length 5.08)
+          (name "USB0_ID"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "126"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -24.13 5.08 0)
+          (length 5.08)
+          (name "USB1_DP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "130"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -24.13 -0 0)
+          (length 5.08)
+          (name "USB1_DM"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "131"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at -24.13 -5.08 0)
+          (length 5.08)
+          (name "USB1_ID"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "132"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at -24.13 -10.16 0)
+          (length 5.08)
+          (name "USB1_VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "133"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 24.13 7.62 180)
+          (length 5.08)
+          (name "USB0_VBUS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "125"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 2.54 180)
+          (length 5.08)
+          (name "USB0_DM"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "127"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 24.13 -2.54 180)
+          (length 5.08)
+          (name "USB0_DP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "128"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 24.13 -7.62 180)
+          (length 5.08)
+          (name "USB_OC_N / GPIO_P0_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "174"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_24_0"
+        (rectangle
+          (start -17.78 10.16)
+          (end 17.78 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_24_1"
+        (pin input line
+          (at 22.86 2.54 180)
+          (length 5.08)
+          (name "SWD_CLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "102"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 22.86 -2.54 180)
+          (length 5.08)
+          (name "SWD_DAT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "103"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_25_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_25_1"
+        (pin bidirectional line
+          (at -36.83 27.94 0)
+          (length 5.08)
+          (name "GPIO_P0_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 22.86 0)
+          (length 5.08)
+          (name "GPIO_P0_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 17.78 0)
+          (length 5.08)
+          (name "GPIO_P0_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 12.7 0)
+          (length 5.08)
+          (name "GPIO_P0_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 7.62 0)
+          (length 5.08)
+          (name "GPIO_P0_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 2.54 0)
+          (length 5.08)
+          (name "GPIO_P1_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -2.54 0)
+          (length 5.08)
+          (name "GPIO_P1_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -7.62 0)
+          (length 5.08)
+          (name "GPIO_P1_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -12.7 0)
+          (length 5.08)
+          (name "GPIO_P1_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -17.78 0)
+          (length 5.08)
+          (name "GPIO_P1_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -22.86 0)
+          (length 5.08)
+          (name "GPIO_P1_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -27.94 0)
+          (length 5.08)
+          (name "GPIO_P1_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 27.94 180)
+          (length 5.08)
+          (name "GPIO_P1_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 22.86 180)
+          (length 5.08)
+          (name "GPIO_P2_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 17.78 180)
+          (length 5.08)
+          (name "GPIO_P2_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 12.7 180)
+          (length 5.08)
+          (name "GPIO_P2_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 7.62 180)
+          (length 5.08)
+          (name "GPIO_P2_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 2.54 180)
+          (length 5.08)
+          (name "GPIO_P2_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -2.54 180)
+          (length 5.08)
+          (name "GPIO_P2_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "GPIO_P2_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
+          (length 5.08)
+          (name "GPIO_P2_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -17.78 180)
+          (length 5.08)
+          (name "GPIO_P3_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "25"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -22.86 180)
+          (length 5.08)
+          (name "GPIO_P3_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "26"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -27.94 180)
+          (length 5.08)
+          (name "GPIO_P3_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "27"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_26_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_26_1"
+        (pin bidirectional line
+          (at -36.83 27.94 0)
+          (length 5.08)
+          (name "GPIO_P3_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "28"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 22.86 0)
+          (length 5.08)
+          (name "GPIO_P3_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "29"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 17.78 0)
+          (length 5.08)
+          (name "GPIO_P3_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "30"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 12.7 0)
+          (length 5.08)
+          (name "GPIO_P3_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "31"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 7.62 0)
+          (length 5.08)
+          (name "GPIO_P3_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "32"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 2.54 0)
+          (length 5.08)
+          (name "GPIO_P4_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "37"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -2.54 0)
+          (length 5.08)
+          (name "GPIO_P4_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "38"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -7.62 0)
+          (length 5.08)
+          (name "GPIO_P4_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "39"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -12.7 0)
+          (length 5.08)
+          (name "GPIO_P4_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "40"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -17.78 0)
+          (length 5.08)
+          (name "GPIO_P4_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "41"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -22.86 0)
+          (length 5.08)
+          (name "GPIO_P4_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "42"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -27.94 0)
+          (length 5.08)
+          (name "GPIO_P4_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "43"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 27.94 180)
+          (length 5.08)
+          (name "GPIO_P4_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "44"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 22.86 180)
+          (length 5.08)
+          (name "GPIO_P5_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "47"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 17.78 180)
+          (length 5.08)
+          (name "GPIO_P5_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "48"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 12.7 180)
+          (length 5.08)
+          (name "GPIO_P5_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "49"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 7.62 180)
+          (length 5.08)
+          (name "GPIO_P5_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "50"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 2.54 180)
+          (length 5.08)
+          (name "GPIO_P5_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "51"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -2.54 180)
+          (length 5.08)
+          (name "GPIO_P5_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "52"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "GPIO_P5_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "53"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
+          (length 5.08)
+          (name "GPIO_P5_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "54"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -17.78 180)
+          (length 5.08)
+          (name "GPIO_P6_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "62"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -22.86 180)
+          (length 5.08)
+          (name "GPIO_P6_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "63"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -27.94 180)
+          (length 5.08)
+          (name "GPIO_P6_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "64"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_27_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_27_1"
+        (pin bidirectional line
+          (at -36.83 27.94 0)
+          (length 5.08)
+          (name "GPIO_P6_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "65"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 22.86 0)
+          (length 5.08)
+          (name "GPIO_P6_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "66"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 17.78 0)
+          (length 5.08)
+          (name "GPIO_P6_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "67"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 12.7 0)
+          (length 5.08)
+          (name "GPIO_P6_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "68"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 7.62 0)
+          (length 5.08)
+          (name "GPIO_P6_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "69"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 2.54 0)
+          (length 5.08)
+          (name "GPIO_P7_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "70"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -2.54 0)
+          (length 5.08)
+          (name "GPIO_P7_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "71"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -7.62 0)
+          (length 5.08)
+          (name "GPIO_P7_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "72"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -12.7 0)
+          (length 5.08)
+          (name "GPIO_P7_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "73"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -17.78 0)
+          (length 5.08)
+          (name "GPIO_P7_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "74"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -22.86 0)
+          (length 5.08)
+          (name "GPIO_P7_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "75"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -27.94 0)
+          (length 5.08)
+          (name "GPIO_P7_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "76"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 27.94 180)
+          (length 5.08)
+          (name "GPIO_P7_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "77"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 22.86 180)
+          (length 5.08)
+          (name "GPIO_P8_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "80"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 17.78 180)
+          (length 5.08)
+          (name "EMMC_CMD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "88"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 12.7 180)
+          (length 5.08)
+          (name "EMMC_D5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "89"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 7.62 180)
+          (length 5.08)
+          (name "EMMC_D3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "90"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 2.54 180)
+          (length 5.08)
+          (name "EMMC_D4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "91"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -2.54 180)
+          (length 5.08)
+          (name "EMMC_D0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "92"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "EMMC_D1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "93"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
+          (length 5.08)
+          (name "EMMC_CLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "94"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -17.78 180)
+          (length 5.08)
+          (name "EMMC_D2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "95"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -22.86 180)
+          (length 5.08)
+          (name "EMMC_D7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "96"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -27.94 180)
+          (length 5.08)
+          (name "EMMC_D6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "97"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_28_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_28_1"
+        (pin bidirectional line
+          (at -36.83 27.94 0)
+          (length 5.08)
+          (name "USB0_VBUS_EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "100"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 22.86 0)
+          (length 5.08)
+          (name "USB1_VBUS_EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "101"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 17.78 0)
+          (length 5.08)
+          (name "JTAG_TDO_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "104"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 12.7 0)
+          (length 5.08)
+          (name "JTAG_RTCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "105"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 7.62 0)
+          (length 5.08)
+          (name "JTAG_TCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "106"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 2.54 0)
+          (length 5.08)
+          (name "JTAG_TMS_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "107"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -2.54 0)
+          (length 5.08)
+          (name "HDMITX_CN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "134"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -7.62 0)
+          (length 5.08)
+          (name "HDMITX_CP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "135"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -12.7 0)
+          (length 5.08)
+          (name "HDMITX_DN0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "137"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -17.78 0)
+          (length 5.08)
+          (name "HDMITX_DP0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "138"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -22.86 0)
+          (length 5.08)
+          (name "HDMITX_DN1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "139"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -27.94 0)
+          (length 5.08)
+          (name "HDMITX_DP1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "140"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 27.94 180)
+          (length 5.08)
+          (name "HDMITX_DN2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "141"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 22.86 180)
+          (length 5.08)
+          (name "HDMITX_DP2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "142"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 17.78 180)
+          (length 5.08)
+          (name "MIPI_D3N"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "143"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 12.7 180)
+          (length 5.08)
+          (name "MIPI_D3P"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "144"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 7.62 180)
+          (length 5.08)
+          (name "MIPI_D1N"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "145"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 2.54 180)
+          (length 5.08)
+          (name "MIPI_D1P"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "146"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -2.54 180)
+          (length 5.08)
+          (name "MIPI_SN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "147"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "MIPI_SP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "148"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
+          (length 5.08)
+          (name "MIPI_D0N"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "149"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -17.78 180)
+          (length 5.08)
+          (name "MIPI_D0P"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "150"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -22.86 180)
+          (length 5.08)
+          (name "MIPI_D2N"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "151"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -27.94 180)
+          (length 5.08)
+          (name "MIPI_D2P"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "152"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_29_0"
+        (rectangle
+          (start -31.75 10.16)
+          (end 31.75 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_29_1"
+        (pin bidirectional line
+          (at -36.83 2.54 0)
+          (length 5.08)
+          (name "GPIO_P0_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "175"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -36.83 -2.54 0)
+          (length 5.08)
+          (name "GPIO_P0_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "176"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:Y1"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Y"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "27MHz / CL20pF"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Y1_1_0"
+        (rectangle
+          (start -2.54 3.81)
+          (end 2.54 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.445 3.81)
+            (xy -4.445 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 4.445 3.81)
+            (xy 4.445 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Y1_1_1"
+        (pin passive line
+          (at -7.62 -0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 7.62 -0 180)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -2.54 -7.62 90)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 2.54 -7.62 90)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C74"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "33p / C0G"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C74_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C74_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C75"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "33p / C0G"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C75_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C75_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R4"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "4.7k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R4_1_0"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R4_1_1"
+        (pin passive line
+          (at -5.08 -0 0)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 5.08 -0 180)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:Y2"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Y"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "32.768kHz / CL12.5pF"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Y2_1_0"
+        (rectangle
+          (start -2.54 3.81)
+          (end 2.54 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.445 3.81)
+            (xy -4.445 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 4.445 3.81)
+            (xy 4.445 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Y2_1_1"
+        (pin passive line
+          (at -7.62 -0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 7.62 -0 180)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C76"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "18p / C0G"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C76_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C76_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C77"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "18p / C0G"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C77_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C77_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C78"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10u / 6.3V"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C78_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C78_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R5"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "0R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R5_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R5_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R6"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R6_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R6_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:TP20"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_EN"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "TP20_1_0"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -1.27)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TP20_1_1"
+        (pin passive line
+          (at -6.35 -0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:U4"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TLV803EA30DBZR"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "U4_1_0"
+        (rectangle
+          (start -17.78 10.16)
+          (end 17.78 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U4_1_1"
+        (pin power_in line
+          (at -22.86 2.54 0)
+          (length 5.08)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin power_in line
+          (at -22.86 -2.54 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin open_collector line
+          (at 22.86 -0 180)
+          (length 5.08)
+          (name "RESET_N"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C79"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "100n / 16V"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C79_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C79_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R7"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R7_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R7_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:SW1"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "RESET"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "SW1_1_0"
+        (circle
+          (center 0 1.905)
+          (radius 0.635)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 0 -1.905)
+          (radius 0.635)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.905)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.905 1.905)
+            (xy 1.905 -1.905))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.905 -0)
+            (xy 3.175 -0))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "SW1_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:TP21"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "RESET_N"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "TP21_1_0"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -1.27)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TP21_1_1"
+        (pin passive line
+          (at -6.35 -0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R8"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "2k / 1%"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R8_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R8_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R9"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "2k / 1%"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R9_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R9_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C80"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "100n / 16V"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C80_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C80_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:C81"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "100n / 16V"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "C81_1_0"
+        (polyline
+          (pts
+            (xy 0 2.54)
+            (xy 0 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 -1.016)
+            (xy 0 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.016)
+            (xy -2.54 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 -1.016)
+            (xy -2.54 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C81_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R10"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "240R / 1%"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R10_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R10_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:TP22"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "DDR_VREF"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "TP22_1_0"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -1.27)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TP22_1_1"
+        (pin passive line
+          (at -6.35 -0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R11"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R11_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R11_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R12"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R12_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R12_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R13"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R13_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R13_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R14"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R14_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R14_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R15"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R15_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R15_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R16"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "1k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R16_1_0"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R16_1_1"
+        (pin passive line
+          (at -5.08 -0 0)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 5.08 -0 180)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:J5"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SERVICE J5"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "J5_1_0"
+        (rectangle
+          (start -10.16 10.16)
+          (end 10.16 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "J5_1_1"
+        (pin passive line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "BOOT_MX5_SEL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "BOOT_MX5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R17"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "10k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R17_1_0"
+        (rectangle
+          (start 1.016 2.54)
+          (end -1.016 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R17_1_1"
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:R18"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "1k"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (pin_numbers
+        (hide yes))
+      (symbol "R18_1_0"
+        (rectangle
+          (start -2.54 1.016)
+          (end 2.54 -1.016)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R18_1_1"
+        (pin passive line
+          (at -5.08 -0 0)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at 5.08 -0 180)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:J6"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "SERVICE J6"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "J6_1_0"
+        (rectangle
+          (start -10.16 10.16)
+          (end 10.16 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "J6_1_1"
+        (pin passive line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "BOOT_MX6_SEL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin passive line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "BOOT_MX6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.016 1.016)))))))
+    (symbol "SP7021:GND"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (in_bom no)
+      (on_board no)
+      (property "Reference" "#PWR"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "GND"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.54 -1.27)
+            (xy 2.54 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -2.54)
+            (xy 1.778 -2.54))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.762 -3.81)
+            (xy 0.762 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "CLOCK, RESET, STRAPS AND DDR REFERENCES"
+    (at 15.24 12.7 0)
+    (effects
+      (font
+        (size 3.3 3.3)
+        (bold yes))
+      (justify left top))
+    (uuid a19d4716-c35f-5f2e-a6a6-3f1568efb53a))
+  (text "SD boot is the fitted default. UART ISP is unsupported. One reset domain; no battery or suspend mode."
+    (at 15.24 22.86 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left top))
+    (uuid 7a539af3-c3b2-5d0f-bbb2-57c679223438))
+  (symbol
+    (lib_id "SP7021:U1")
+    (at 88.9 104.14 0)
+    (unit 19)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f5c91349-d24a-5141-8e5d-f358e08d64b6)
+    (property "Reference" "U1"
+      (at 64.77 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SP7021-IF / 512 MB"
+      (at 64.77 80.01 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "SP7021-IF"
+      (at 88.9 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "SP7021:SP7021_LQFP176_EP"
+      (at 88.9 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579"
+      (at 88.9 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V."
+      (at 88.9 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "119"
+      (uuid 2d726dba-7d8d-5c74-aae1-e89ad07161bf))
+    (pin "120"
+      (uuid eebad1af-2230-5b08-8aa0-606f192b60cf))
+    (pin "122"
+      (uuid 13ff140d-2aaf-5d70-8e1c-193ddf3537a0))
+    (pin "173"
+      (uuid 19788b3b-9e0e-528f-ad05-28078504c8cb))
+    (pin "164"
+      (uuid 68a128d0-3056-561b-8663-13a96f498748))
+    (pin "165"
+      (uuid 86033cb2-a645-5539-8983-4708588051f9))
+    (pin "110"
+      (uuid 142363f4-8172-5467-9eca-22ab1a613922))
+    (pin "111"
+      (uuid 0fd6e65b-7765-5e58-b6b2-6527870495f2))
+    (pin "123"
+      (uuid 1243e3f0-41bf-5f2f-bc2f-55f24a2c10c2))
+    (pin "124"
+      (uuid 79995a9f-6def-5cef-9562-c1139c181d2c))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "U1")
+          (unit 19)))))
+  (symbol
+    (lib_id "SP7021:Y1")
+    (at 190.5 81.28 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3e3b8efb-dfd0-5e5e-a13e-d56dabaf7885)
+    (property "Reference" "Y1"
+      (at 185.42 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "27MHz / CL20pF"
+      (at 185.42 73.66 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "ABM8-27.000MHZ-20-D4Y-T"
+      (at 190.5 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+      (at 190.5 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://abracon.com/Resonators/ABM8.pdf"
+      (at 190.5 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release."
+      (at 190.5 81.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 3c86b3a9-d220-5d58-8711-7631dcc75b06))
+    (pin "3"
+      (uuid 00e037bd-a252-5cdc-a9c4-4bb4d153e7c8))
+    (pin "2"
+      (uuid e203d720-7ade-5b90-a0b1-21b24f45e082))
+    (pin "4"
+      (uuid 77e003fa-b928-525c-80c3-0b26921e38fa))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "Y1")
+          (unit 1)))))
+  (text "33p"
+    (at 173.99 101.1 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 31eaf03b-ff06-5200-8879-4600d68ce88a))
+  (symbol
+    (lib_id "SP7021:C74")
+    (at 170.18 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e7bb526a-d7ff-5833-8918-57a2ed9fbc18)
+    (property "Reference" "C74"
+      (at 173.99 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "33p / C0G"
+      (at 173.99 101.6 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 170.18 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 170.18 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 170.18 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 170.18 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ce432880-97b6-5b86-aff4-fad1873f0904))
+    (pin "2"
+      (uuid 0c0b7889-0aa6-50f4-9ae8-927e2b5a33ee))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C74")
+          (unit 1)))))
+  (text "33p"
+    (at 214.63 101.1 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 42001f91-9cdd-5d7c-8a12-6743b7440c4e))
+  (symbol
+    (lib_id "SP7021:C75")
+    (at 210.82 101.6 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4c363332-6d08-577e-8735-b276f5930272)
+    (property "Reference" "C75"
+      (at 214.63 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "33p / C0G"
+      (at 214.63 101.6 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 210.82 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 210.82 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 210.82 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 210.82 101.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6b840287-5ada-5360-8633-2102348769ca))
+    (pin "2"
+      (uuid a93420b2-29d9-5395-9dbe-84fd9b50fc80))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C75")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R4")
+    (at 190.5 66.04 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 5b113f19-9d51-5994-804b-ae7a4b1d3c54)
+    (property "Reference" "R4"
+      (at 187.96 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4.7k"
+      (at 187.96 59.69 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 190.5 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 190.5 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 190.5 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 190.5 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6abb8295-aa47-5ac3-8031-eda410f9bd31))
+    (pin "2"
+      (uuid 18e21bb4-090e-597a-9b53-cfce38851393))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R4")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:Y2")
+    (at 190.5 160.02 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid fc17cb96-7a6d-52a1-a646-dcc63925d74b)
+    (property "Reference" "Y2"
+      (at 185.42 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "32.768kHz / CL12.5pF"
+      (at 185.42 152.4 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "ABS07-32.768KHZ-T"
+      (at 190.5 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
+      (at 190.5 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://abracon.com/Resonators/ABS07.pdf"
+      (at 190.5 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release."
+      (at 190.5 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a72a854b-d327-5a55-9b0b-658b8d3c09ef))
+    (pin "2"
+      (uuid d2a2e0e7-eb22-5427-ad4a-092191e3221a))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "Y2")
+          (unit 1)))))
+  (text "18p"
+    (at 173.99 179.84 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 196e73e0-8550-535c-afc8-1e89221af66d))
+  (symbol
+    (lib_id "SP7021:C76")
+    (at 170.18 180.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 1f4e8705-9a9c-53bd-b240-38bb251fa9fb)
+    (property "Reference" "C76"
+      (at 173.99 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "18p / C0G"
+      (at 173.99 180.34 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 170.18 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 170.18 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 170.18 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 170.18 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4a00d6e8-22cb-5d0d-93cf-00d9955dcd11))
+    (pin "2"
+      (uuid 63e38b8b-c4c1-5283-a91f-e22152297684))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C76")
+          (unit 1)))))
+  (text "18p"
+    (at 214.63 179.84 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 9ae2470c-5c32-53bc-b33e-f27481c50e75))
+  (symbol
+    (lib_id "SP7021:C77")
+    (at 210.82 180.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid c75f5add-2a81-5224-b998-a9ba0fc95cec)
+    (property "Reference" "C77"
+      (at 214.63 177.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "18p / C0G"
+      (at 214.63 180.34 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 210.82 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 210.82 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 210.82 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 210.82 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 753070ad-39a0-5c4e-8cd1-b213be5958fe))
+    (pin "2"
+      (uuid d28bfbb6-407a-5e33-82f4-a82cc5a90b32))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C77")
+          (unit 1)))))
+  (text "10u"
+    (at 44.45 187.46 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 1d8de25c-4d87-5f40-b1d0-ff1ef14ef7ca))
+  (symbol
+    (lib_id "SP7021:C78")
+    (at 40.64 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 1356b2c6-e416-5403-8802-36cafe877791)
+    (property "Reference" "C78"
+      (at 44.45 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u / 6.3V"
+      (at 44.45 187.96 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 40.64 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 40.64 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 40.64 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 40.64 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0ce8477b-298d-546f-ab17-cc881fc2f935))
+    (pin "2"
+      (uuid 79d59cf3-a37b-519d-8458-25b863fc1edf))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C78")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R5")
+    (at 86.36 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b51ab884-969e-57c1-957b-9b37966c84a8)
+    (property "Reference" "R5"
+      (at 90.17 180.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "0R"
+      (at 90.17 182.88 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 86.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 86.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 86.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 86.36 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d1d825da-b269-50d4-ab2c-c2e222245b53))
+    (pin "2"
+      (uuid 007ab68c-93c8-5973-b1c0-45f11c38436f))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R5")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R6")
+    (at 132.08 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ce02edb8-4dca-5399-bb0b-6a2d7097bf95)
+    (property "Reference" "R6"
+      (at 135.89 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 135.89 187.96 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 132.08 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 132.08 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 132.08 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 132.08 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 4402044f-ad55-53a5-aed9-56fa3845fd0d))
+    (pin "2"
+      (uuid c48cecc0-a59f-5779-a202-b2d84174e0bf))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R6")
+          (unit 1)))))
+  (text "RTC_VBAT: decouple only, as V3; no external battery fitted.\nPWR_EN has a pull-up and test point; no shutdown switching.\nOTP pin 173 held at GND. No OTP programming voltage."
+    (at 20 229 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left top))
+    (uuid 7e452158-92d9-5065-8d69-41564934a605))
+  (symbol
+    (lib_id "SP7021:TP20")
+    (at 132.08 215.9 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d0770fcc-8250-5271-af88-fbce12f8ff56)
+    (property "Reference" "TP20"
+      (at 135.89 213.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "PWR_EN"
+      (at 135.89 215.9 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 132.08 215.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+      (at 132.08 215.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 132.08 215.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Top-side probe access, no via in test land."
+      (at 132.08 215.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5de25ee8-da7d-5d32-ae60-6c0134c16d13))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "TP20")
+          (unit 1)))))
+  (text "RESET SUPERVISION"
+    (at 284 43 0)
+    (effects
+      (font
+        (size 2.0 2.0)
+        (bold yes))
+      (justify left top))
+    (uuid 88c4cf85-fd87-51f4-bc0d-a9266bcd0553))
+  (symbol
+    (lib_id "SP7021:U4")
+    (at 330.2 88.9 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 751174bf-0935-55eb-b190-1ad1f224304d)
+    (property "Reference" "U4"
+      (at 312.42 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "TLV803EA30DBZR"
+      (at 312.42 74.93 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "TLV803EA30DBZR"
+      (at 330.2 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 330.2 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv803e.pdf"
+      (at 330.2 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix."
+      (at 330.2 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "3"
+      (uuid 280264fb-4413-5fcb-97cb-1811f6fecc15))
+    (pin "1"
+      (uuid 414a5ce6-3558-52e9-a360-a324863ff3fb))
+    (pin "2"
+      (uuid 219f1ebd-334a-5698-b8be-ad79ee5b3588))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "U4")
+          (unit 1)))))
+  (text "100n"
+    (at 283.21 113.8 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid a6d64d3a-6f02-50a6-b1c8-9ae076caac07))
+  (symbol
+    (lib_id "SP7021:C79")
+    (at 279.4 114.3 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 95d5c9e2-8089-5c0e-8d6a-6c4ae7678e30)
+    (property "Reference" "C79"
+      (at 283.21 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n / 16V"
+      (at 283.21 114.3 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 279.4 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 279.4 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 279.4 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 279.4 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 2a1c449d-245c-58f6-8d0a-c49019623f9a))
+    (pin "2"
+      (uuid a9b996da-d94c-5731-8608-c479b160def6))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C79")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R7")
+    (at 391.16 78.74 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 35ea879d-f10f-5928-9d0e-9551c6d7c487)
+    (property "Reference" "R7"
+      (at 394.97 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 394.97 78.74 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 391.16 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 391.16 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 391.16 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 391.16 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f495abb1-2a30-5985-8f72-144f5616019a))
+    (pin "2"
+      (uuid 93796bf0-8960-5e81-8055-bf35ffcf4a2c))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R7")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:SW1")
+    (at 424.18 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 72cb491f-6cbb-5e13-a181-77e5f24a0521)
+    (property "Reference" "SW1"
+      (at 427.99 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "RESET"
+      (at 427.99 111.76 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "EVQP7A01P"
+      (at 424.18 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP7A"
+      (at 424.18 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 424.18 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 424.18 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c9a2a422-5397-5f08-adc1-21e171936a9d))
+    (pin "2"
+      (uuid e32ed0d1-aea1-5b8d-9f2f-3461de8f7b2d))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "SW1")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:TP21")
+    (at 466.09 88.9 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 7afc51ff-2195-57b6-ae30-c73935ff436d)
+    (property "Reference" "TP21"
+      (at 469.9 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "RESET_N"
+      (at 469.9 88.9 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 466.09 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+      (at 466.09 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 466.09 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Top-side probe access, no via in test land."
+      (at 466.09 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7b747636-de28-528e-b364-acda11d2f3d0))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "TP21")
+          (unit 1)))))
+  (text "RESET_N release follows stable AO supply with >=130 ms delay.\nInternal SoC LVD remains responsible for core/DDR faults.\n3.08 V nominal supervisor is not a precision 3.13 V rail monitor."
+    (at 284 145 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left top))
+    (uuid c126c795-7cfe-5d64-9a74-3185512b6f99))
+  (text "DDR REFERENCES: KEEP AT PINS 164 / 165"
+    (at 284 188 0)
+    (effects
+      (font
+        (size 2.0 2.0)
+        (bold yes))
+      (justify left top))
+    (uuid 187d855b-0440-534f-a084-c04824d28aab))
+  (symbol
+    (lib_id "SP7021:R8")
+    (at 309.88 219.71 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid f83718cb-704a-5000-8496-aa55c2b3888a)
+    (property "Reference" "R8"
+      (at 313.69 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2k / 1%"
+      (at 313.69 219.71 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 309.88 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 309.88 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 309.88 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 309.88 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c62d9e7d-b88f-5a80-8a19-3c8904984b2a))
+    (pin "2"
+      (uuid 6780db0e-0636-505c-b418-7597af997de1))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R8")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R9")
+    (at 309.88 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 39015f2e-ad74-5cf3-99fc-c2d6ae89b37a)
+    (property "Reference" "R9"
+      (at 313.69 242.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "2k / 1%"
+      (at 313.69 245.11 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 309.88 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 309.88 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 309.88 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 309.88 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 742157f9-64eb-5ca3-a604-980b044a3f2e))
+    (pin "2"
+      (uuid d3554a49-5373-506e-bd75-1f6681f8015c))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R9")
+          (unit 1)))))
+  (text "100n"
+    (at 349.25 219.21 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid 03d968ff-08a8-5c6b-aac9-185cf1be9982))
+  (symbol
+    (lib_id "SP7021:C80")
+    (at 345.44 219.71 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b750584a-aad4-58d9-b0a7-2ef8d3319b26)
+    (property "Reference" "C80"
+      (at 349.25 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n / 16V"
+      (at 349.25 219.71 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 345.44 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 345.44 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 345.44 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 345.44 219.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 12944ad9-2f61-50c0-a887-10dfde91874d))
+    (pin "2"
+      (uuid 5bab907b-cc56-5175-a83e-d2202cbe5380))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C80")
+          (unit 1)))))
+  (text "100n"
+    (at 349.25 244.61 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left top))
+    (uuid a7c55d51-3d5a-5cb5-8fbe-6ac610d78bb8))
+  (symbol
+    (lib_id "SP7021:C81")
+    (at 345.44 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3034083c-b5cc-5118-85c7-bf0d5b5d4623)
+    (property "Reference" "C81"
+      (at 349.25 242.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n / 16V"
+      (at 349.25 245.11 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)
+        (hide yes)))
+    (property "MPN" ""
+      (at 345.44 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 345.44 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 345.44 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 345.44 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 07641931-a809-5373-ba50-c4130d506fdc))
+    (pin "2"
+      (uuid ebaa746e-48f7-5a55-afc0-fa15f888efcb))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "C81")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R10")
+    (at 410.21 229.87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e29b33c6-1bc9-588f-b813-5ba660f17262)
+    (property "Reference" "R10"
+      (at 414.02 227.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "240R / 1%"
+      (at 414.02 229.87 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 410.21 229.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 410.21 229.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 410.21 229.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 410.21 229.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 799d24df-3994-566e-bd40-83e2c0316f10))
+    (pin "2"
+      (uuid d965c477-0323-52f9-9207-2d9ebe6d25a1))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R10")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:TP22")
+    (at 389.89 267.97 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ff22dbd5-ab1c-53ec-b02a-2dc97d80f653)
+    (property "Reference" "TP22"
+      (at 393.7 265.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "DDR_VREF"
+      (at 393.7 267.97 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 389.89 267.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+      (at 389.89 267.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 389.89 267.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Top-side probe access, no via in test land."
+      (at 389.89 267.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid dbe994a9-0108-5092-91ca-720d6b0e8944))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "TP22")
+          (unit 1)))))
+  (text "FITTED BOOT STRAPS: MX6..2 = 0 0 1 1 1 (SD)"
+    (at 20 278 0)
+    (effects
+      (font
+        (size 2.0 2.0)
+        (bold yes))
+      (justify left top))
+    (uuid 64fa6fc1-0726-5724-a96c-74271181a71b))
+  (symbol
+    (lib_id "SP7021:U1")
+    (at 91.44 337.82 0)
+    (unit 20)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b8199594-9b41-5f50-8c2a-abb1f1cf44e2)
+    (property "Reference" "U1"
+      (at 69.85 311.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SP7021-IF / 512 MB"
+      (at 69.85 313.69 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" "SP7021-IF"
+      (at 91.44 337.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "SP7021:SP7021_LQFP176_EP"
+      (at 91.44 337.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579"
+      (at 91.44 337.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V."
+      (at 91.44 337.82 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "114"
+      (uuid 23ceee6d-836b-5e5e-b907-4ac834564998))
+    (pin "112"
+      (uuid c4ba2469-803e-547a-b657-f424d29bdef7))
+    (pin "113"
+      (uuid f1117d80-303b-5f4f-93b6-597ad1ff5888))
+    (pin "115"
+      (uuid ec01da00-7401-52e7-afd3-f94d73d7b803))
+    (pin "116"
+      (uuid 271d1c55-dff1-5274-86e0-9472ee16bc3b))
+    (pin "117"
+      (uuid 0c7c64d1-f9c5-539e-80d2-e81cd1137595))
+    (pin "118"
+      (uuid f350f672-c903-57ad-9322-2fe9aea77963))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "U1")
+          (unit 20)))))
+  (symbol
+    (lib_id "SP7021:R11")
+    (at 160.02 312.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3e6e7cfc-c6b8-5ee4-a5fa-3f3f7a6bef3e)
+    (property "Reference" "R11"
+      (at 163.83 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 163.83 312.42 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 160.02 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 160.02 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 160.02 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 160.02 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b698d366-024e-538d-9a9d-40ff10dd6dac))
+    (pin "2"
+      (uuid 4b2cac19-bdbe-5f62-9653-de80a8d0b3b4))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R11")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R12")
+    (at 198.12 312.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 4c747a39-9d23-5cfc-8e2d-dd00f1690b72)
+    (property "Reference" "R12"
+      (at 201.93 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 201.93 312.42 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 198.12 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 198.12 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 198.12 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 198.12 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f86b1415-7f3f-52c3-978b-17d4b5a70a74))
+    (pin "2"
+      (uuid 9ff80396-7fcb-5d48-84fa-63db9c6d6940))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R12")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R13")
+    (at 236.22 312.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3b77887c-505a-50cd-b62c-61ce72479510)
+    (property "Reference" "R13"
+      (at 240.03 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 240.03 312.42 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 236.22 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 236.22 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 236.22 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 236.22 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid efdab677-df39-5181-8ba0-02a3f47ef51c))
+    (pin "2"
+      (uuid 34e8da98-1559-539c-8fb3-036222650d41))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R13")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R14")
+    (at 274.32 312.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid e9bbf10b-c6e7-54d5-9811-4f7d6d4d767b)
+    (property "Reference" "R14"
+      (at 278.13 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 278.13 312.42 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 274.32 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 274.32 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 274.32 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 274.32 312.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a2b8938d-3c2f-5d2b-b143-ec802c42aea3))
+    (pin "2"
+      (uuid 5f6d713d-eabd-59d8-91b0-c2bab4b3420f))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R14")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R15")
+    (at 350.52 322.58 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 7f7dce20-69bb-5a9c-b298-a7513b0b99ae)
+    (property "Reference" "R15"
+      (at 354.33 320.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 354.33 322.58 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 350.52 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 350.52 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 350.52 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 350.52 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 31607663-7ee8-573f-ba6a-46f400cf415e))
+    (pin "2"
+      (uuid 35b1ac21-a919-5e16-9d21-b4b23273c5e0))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R15")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R16")
+    (at 350.52 292.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 9e008369-e859-5d79-9e32-595a213a13a9)
+    (property "Reference" "R16"
+      (at 347.98 283.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1k"
+      (at 347.98 285.75 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 350.52 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 350.52 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 350.52 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 350.52 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f2f03dae-bda4-59a0-9d39-fe355c354e14))
+    (pin "2"
+      (uuid 299acccc-43f1-5dcc-9457-d8d7a1332353))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R16")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:J5")
+    (at 388.62 307.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 3c5ad226-ff1a-510a-84be-401ad5a5ea38)
+    (property "Reference" "J5"
+      (at 378.46 290.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SERVICE J5"
+      (at 378.46 293.37 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 388.62 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      (at 388.62 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 388.62 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Pin labels are from board viewpoint; no unlabelled power output."
+      (at 388.62 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 023f704b-d802-5a47-8b1c-abc437689e19))
+    (pin "2"
+      (uuid a4cade9b-bdc2-5c8a-851f-7200f2699c3f))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "J5")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R17")
+    (at 434.34 322.58 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 504a21bb-9e50-54f6-9ede-74ebb9bac1c7)
+    (property "Reference" "R17"
+      (at 438.15 320.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 438.15 322.58 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 434.34 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 434.34 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 434.34 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 434.34 322.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid cd0d7fba-8cf8-5117-b159-e2cbb53957b9))
+    (pin "2"
+      (uuid 6d7e430e-8c3a-573c-89eb-99634546f0e7))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R17")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:R18")
+    (at 434.34 292.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid d84e7d63-9548-5c25-8d9f-dadf4bde9762)
+    (property "Reference" "R18"
+      (at 431.8 283.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1k"
+      (at 431.8 285.75 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 434.34 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 434.34 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 434.34 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" ""
+      (at 434.34 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fe44c789-9d44-5c21-81a4-8af7affc9558))
+    (pin "2"
+      (uuid e2084a14-8964-5f01-9b84-907530219df9))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "R18")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:J6")
+    (at 472.44 307.34 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 90b4dc9b-9ec4-5151-a6c3-6242d2139f8a)
+    (property "Reference" "J6"
+      (at 462.28 290.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SERVICE J6"
+      (at 462.28 293.37 0)
+      (effects
+        (font
+          (size 1.016 1.016))
+        (justify left)))
+    (property "MPN" ""
+      (at 472.44 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+      (at 472.44 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 472.44 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Review" "Pin labels are from board viewpoint; no unlabelled power output."
+      (at 472.44 307.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 530c4d4e-cb26-509d-bfb9-a465ebe60dca))
+    (pin "2"
+      (uuid fde62d1b-7948-5ec7-a05b-7f454c3500d0))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "J6")
+          (unit 1)))))
+  (text "No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares straps and is deliberately not exposed."
+    (at 270 365 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left top))
+    (uuid bb22860b-4d0f-5cca-b64f-f266679926fa))
+  (no_connect
+    (at 64.77 337.82)
+    (uuid d68b9d52-01ed-5f97-954b-dade3d97de34))
+  (wire
+    (pts
+      (xy 170.18 81.28)
+      (xy 182.88 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8d365a32-357c-5ccd-bd11-8c74a9725f43))
+  (wire
+    (pts
+      (xy 170.18 66.04)
+      (xy 170.18 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e7f905a9-0e4c-5295-bcd1-f8f7cdcbe10c))
+  (wire
+    (pts
+      (xy 198.12 81.28)
+      (xy 210.82 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a918dba5-1492-517d-bd40-b7ba48d357e0))
+  (wire
+    (pts
+      (xy 210.82 66.04)
+      (xy 210.82 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 600f4f8c-a34b-5d77-8722-b31474699479))
+  (wire
+    (pts
+      (xy 170.18 111.76)
+      (xy 210.82 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5cd8ec44-f498-5108-b95c-4d6faf8b806e))
+  (wire
+    (pts
+      (xy 170.18 106.68)
+      (xy 170.18 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f68c3db6-0450-5743-828a-2f7dfb353fbe))
+  (wire
+    (pts
+      (xy 170.18 185.42)
+      (xy 170.18 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 349e8265-15b3-5cc5-8fc7-8e94a043f329))
+  (wire
+    (pts
+      (xy 210.82 106.68)
+      (xy 210.82 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a437eab3-1ccd-59e3-bec6-f4088c826547))
+  (wire
+    (pts
+      (xy 210.82 185.42)
+      (xy 210.82 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0f0d49e3-d55b-5b2c-a42c-eb5594e9a9c0))
+  (wire
+    (pts
+      (xy 170.18 66.04)
+      (xy 171.45 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid be5640ce-facf-52c2-a01e-c507b921e374))
+  (wire
+    (pts
+      (xy 171.45 66.04)
+      (xy 185.42 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3c532391-aaeb-5dc9-8150-3ce0fff457fe))
+  (wire
+    (pts
+      (xy 195.58 66.04)
+      (xy 196.85 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ed322d16-3ea5-5367-a77a-15246152f119))
+  (wire
+    (pts
+      (xy 196.85 66.04)
+      (xy 210.82 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid bfa73c89-5b2f-52a0-a47e-f444c3f74f42))
+  (wire
+    (pts
+      (xy 187.96 91.44)
+      (xy 193.04 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f4fa630e-c448-550f-a596-ce36551c0175))
+  (wire
+    (pts
+      (xy 187.96 88.9)
+      (xy 187.96 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b690fe12-9aa0-5511-94a5-05b3a8f5a42e))
+  (wire
+    (pts
+      (xy 193.04 88.9)
+      (xy 193.04 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 754d5acd-7af6-5a17-aa19-4a4b289971fc))
+  (wire
+    (pts
+      (xy 170.18 160.02)
+      (xy 171.45 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 720d3ecd-5ca3-566f-8d9d-4ffe20bd25f1))
+  (wire
+    (pts
+      (xy 171.45 160.02)
+      (xy 182.88 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid fb512bef-02d3-5b92-9341-4065be7be847))
+  (wire
+    (pts
+      (xy 170.18 160.02)
+      (xy 170.18 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4a65a7e1-dc7b-50f0-bb8b-f241554a4a2b))
+  (wire
+    (pts
+      (xy 198.12 160.02)
+      (xy 199.39 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 941d6fd3-b1f4-557c-8e46-a7220e6d6b62))
+  (wire
+    (pts
+      (xy 199.39 160.02)
+      (xy 210.82 160.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 90baf468-0987-542c-a0d7-0fe7cf582a32))
+  (wire
+    (pts
+      (xy 210.82 160.02)
+      (xy 210.82 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f73bb654-573f-569c-87d0-4fe767bd5283))
+  (wire
+    (pts
+      (xy 170.18 190.5)
+      (xy 210.82 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 76c15d22-abcd-5635-ac94-4bbaebe3d48f))
+  (wire
+    (pts
+      (xy 35.56 177.8)
+      (xy 40.64 177.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 38624425-cc3b-58a3-aafc-769eb755c495))
+  (wire
+    (pts
+      (xy 40.64 177.8)
+      (xy 40.64 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7fa89517-c9f3-5c2f-aac2-a11a08917685))
+  (wire
+    (pts
+      (xy 40.64 193.04)
+      (xy 40.64 196.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 854eb06d-a877-5200-9de2-48de86da051f))
+  (wire
+    (pts
+      (xy 274.32 104.14)
+      (xy 279.4 104.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4b56f1d4-eca9-542a-b584-f350834420df))
+  (wire
+    (pts
+      (xy 279.4 104.14)
+      (xy 279.4 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d07b0a44-1582-576a-81d0-926b56cfe36e))
+  (wire
+    (pts
+      (xy 279.4 119.38)
+      (xy 279.4 123.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7336e86e-ce96-52a1-ae1c-297303d69911))
+  (wire
+    (pts
+      (xy 353.06 88.9)
+      (xy 354.33 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid fdf2c926-1576-5a21-aa4d-0fb0471327ce))
+  (wire
+    (pts
+      (xy 354.33 88.9)
+      (xy 424.18 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d4c27f03-63c7-5926-88e9-6cd41d3b6491))
+  (wire
+    (pts
+      (xy 424.18 88.9)
+      (xy 424.18 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b14b1711-3757-5c4a-b54f-6cd68d43ebd9))
+  (wire
+    (pts
+      (xy 391.16 83.82)
+      (xy 391.16 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ac0491f9-8fe6-5a4f-841a-e7ef545d5e6a))
+  (wire
+    (pts
+      (xy 309.88 209.55)
+      (xy 345.44 209.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 94ce9142-3eee-5840-8797-b837203e911e))
+  (wire
+    (pts
+      (xy 309.88 209.55)
+      (xy 309.88 214.63))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4224667f-07ef-530c-9589-07c46211dc0d))
+  (wire
+    (pts
+      (xy 345.44 209.55)
+      (xy 345.44 214.63))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3bae3f76-7c04-5f70-a0bf-66994f790177))
+  (wire
+    (pts
+      (xy 309.88 232.41)
+      (xy 345.44 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0fb8c256-8603-5a83-a530-82486615e8b4))
+  (wire
+    (pts
+      (xy 309.88 224.79)
+      (xy 309.88 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 28972b67-fff6-5e0b-9649-777442d4ab31))
+  (wire
+    (pts
+      (xy 309.88 232.41)
+      (xy 309.88 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ac5a1a67-d96c-51c3-a1d3-5a918aa491c3))
+  (wire
+    (pts
+      (xy 345.44 224.79)
+      (xy 345.44 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid be8fb1a5-9bc5-5af3-9bc8-7086cf3f283f))
+  (wire
+    (pts
+      (xy 309.88 257.81)
+      (xy 345.44 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8489c0cb-6891-5438-b322-97e8b06bc20b))
+  (wire
+    (pts
+      (xy 309.88 250.19)
+      (xy 309.88 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid df116369-c809-5a41-a318-a4a1f16c9597))
+  (wire
+    (pts
+      (xy 345.44 250.19)
+      (xy 345.44 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d0e697a0-79c5-56b4-918c-76aedd1fa5dc))
+  (wire
+    (pts
+      (xy 46.99 91.44)
+      (xy 59.69 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a3f9a5f6-691a-5aba-9e7f-5bfdfe79d6e5))
+  (wire
+    (pts
+      (xy 46.99 96.52)
+      (xy 59.69 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a4ecb3d6-5804-5db8-abef-a2a4e0c9fe94))
+  (wire
+    (pts
+      (xy 46.99 101.6)
+      (xy 59.69 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 26d22e32-4fae-5b08-bab2-dfdc3189920d))
+  (wire
+    (pts
+      (xy 46.99 106.68)
+      (xy 59.69 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid eb1627de-e3f9-5a65-959e-f4aa9fa5e90d))
+  (wire
+    (pts
+      (xy 46.99 111.76)
+      (xy 59.69 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7245b3c0-86cb-5e47-a880-037bb9e73fec))
+  (wire
+    (pts
+      (xy 46.99 116.84)
+      (xy 59.69 116.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9b56b08d-75b3-5d52-b6a6-d89e1b4d6f9f))
+  (wire
+    (pts
+      (xy 118.11 96.52)
+      (xy 130.81 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 40ec6b49-b42a-572c-baa1-5a33e45fd100))
+  (wire
+    (pts
+      (xy 118.11 101.6)
+      (xy 130.81 101.6))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a04238af-bf1f-50e6-b605-1cdd52387720))
+  (wire
+    (pts
+      (xy 118.11 106.68)
+      (xy 130.81 106.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c3bc25d7-f1d3-56b8-92e1-13e195cbfba9))
+  (wire
+    (pts
+      (xy 118.11 111.76)
+      (xy 130.81 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 120c3216-ef27-5b5d-8a4d-78a3ff4d7cd5))
+  (wire
+    (pts
+      (xy 86.36 170.18)
+      (xy 86.36 177.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6d3a6e3b-71a7-5d65-9b45-236dec52c6bb))
+  (wire
+    (pts
+      (xy 86.36 187.96)
+      (xy 86.36 191.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 43332011-d591-5e1b-9ae1-3ae7c384e697))
+  (wire
+    (pts
+      (xy 132.08 175.26)
+      (xy 132.08 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3e186d90-f906-5cfe-8423-7ebe76e9f1bd))
+  (wire
+    (pts
+      (xy 132.08 193.04)
+      (xy 132.08 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 99583105-3d07-5d4b-abf5-74d24be81f0a))
+  (wire
+    (pts
+      (xy 113.03 215.9)
+      (xy 125.73 215.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 19950751-5642-5035-a37f-709329e98d79))
+  (wire
+    (pts
+      (xy 294.64 86.36)
+      (xy 307.34 86.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5bbba5a1-1ea9-51f5-88d1-c47557139634))
+  (wire
+    (pts
+      (xy 304.8 91.44)
+      (xy 307.34 91.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 652edc2e-8829-501e-acb6-871a869bf05d))
+  (wire
+    (pts
+      (xy 391.16 66.04)
+      (xy 391.16 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 96dce7fc-41fb-5e04-8e4f-f7cec4efaf6e))
+  (wire
+    (pts
+      (xy 424.18 116.84)
+      (xy 424.18 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid bd214c12-79b4-5b33-b346-cf0b166a078f))
+  (wire
+    (pts
+      (xy 447.04 88.9)
+      (xy 459.74 88.9))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c9a73b85-7fe9-5cca-9be1-20d7e7f4c58f))
+  (wire
+    (pts
+      (xy 410.21 217.17)
+      (xy 410.21 224.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 93f41a66-acc8-5b6e-91f8-1710ec6ae642))
+  (wire
+    (pts
+      (xy 410.21 234.95)
+      (xy 410.21 238.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 510b86b2-e54f-5330-be0e-10f73cc964fb))
+  (wire
+    (pts
+      (xy 370.84 267.97)
+      (xy 383.54 267.97))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 66281f38-cc8f-5450-b6d8-797154615519))
+  (wire
+    (pts
+      (xy 118.11 325.12)
+      (xy 130.81 325.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5738876c-6062-59c1-b45e-3b80bfaccfc8))
+  (wire
+    (pts
+      (xy 118.11 330.2)
+      (xy 130.81 330.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3788a24b-1ca2-5138-a143-f46aab27fc20))
+  (wire
+    (pts
+      (xy 118.11 335.28)
+      (xy 130.81 335.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid dfa90e8d-9d8f-5d0e-875d-5887af2605f7))
+  (wire
+    (pts
+      (xy 118.11 340.36)
+      (xy 130.81 340.36))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1a2d4e7b-a578-5ee0-9481-d7d27562b872))
+  (wire
+    (pts
+      (xy 118.11 345.44)
+      (xy 130.81 345.44))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 424baee4-d8c4-508f-9c64-45e5282c6d5b))
+  (wire
+    (pts
+      (xy 118.11 350.52)
+      (xy 130.81 350.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 173993aa-ebaf-5706-842e-bb1c066a0088))
+  (wire
+    (pts
+      (xy 160.02 299.72)
+      (xy 160.02 307.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 53aad914-f965-5425-b9d9-d030ed2e6901))
+  (wire
+    (pts
+      (xy 160.02 317.5)
+      (xy 160.02 325.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c97706c7-b754-5850-bf84-06355205e3ca))
+  (wire
+    (pts
+      (xy 198.12 299.72)
+      (xy 198.12 307.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 440ff0a4-9107-5d29-9fdb-e22bae940a92))
+  (wire
+    (pts
+      (xy 198.12 317.5)
+      (xy 198.12 325.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2b38abd3-f813-5455-9732-61f1c3853683))
+  (wire
+    (pts
+      (xy 236.22 299.72)
+      (xy 236.22 307.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4b96eebd-0014-5c2c-98b7-8219413ec477))
+  (wire
+    (pts
+      (xy 236.22 317.5)
+      (xy 236.22 325.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 41c39f4e-7627-52db-a5d0-48a3473e62d5))
+  (wire
+    (pts
+      (xy 274.32 299.72)
+      (xy 274.32 307.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid cfbd517c-357c-571e-8265-f43fc7219f7e))
+  (wire
+    (pts
+      (xy 274.32 317.5)
+      (xy 274.32 325.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 877cebf5-a821-5861-9ac3-6b11699a5ff1))
+  (wire
+    (pts
+      (xy 350.52 309.88)
+      (xy 350.52 317.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a77668b1-5137-543d-8c39-190f1d1fb5d2))
+  (wire
+    (pts
+      (xy 350.52 327.66)
+      (xy 350.52 331.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b3ebaa60-f2b8-5bee-83f1-3a3a2dcdd6fa))
+  (wire
+    (pts
+      (xy 332.74 292.1)
+      (xy 345.44 292.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ef2c0cf7-b9c8-533e-bd50-e12b8b017361))
+  (wire
+    (pts
+      (xy 355.6 292.1)
+      (xy 368.3 292.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d4a30461-f780-56e0-9009-21dbd661817e))
+  (wire
+    (pts
+      (xy 360.68 304.8)
+      (xy 373.38 304.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f21005db-0300-59b3-9e97-d5eb5d0c79c9))
+  (wire
+    (pts
+      (xy 360.68 309.88)
+      (xy 373.38 309.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 817c4e93-a2d6-5b5a-81a7-07874747e17c))
+  (wire
+    (pts
+      (xy 434.34 309.88)
+      (xy 434.34 317.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0a970e5c-0b4c-547a-b3a1-06059b5157c1))
+  (wire
+    (pts
+      (xy 434.34 327.66)
+      (xy 434.34 331.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4961c302-9ff1-5d33-beae-82da35c2c8b5))
+  (wire
+    (pts
+      (xy 416.56 292.1)
+      (xy 429.26 292.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f0b5b268-9015-5235-b97d-cbb766de1436))
+  (wire
+    (pts
+      (xy 439.42 292.1)
+      (xy 452.12 292.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 596d05a8-a53f-5c3c-aaf4-be9fdc291c81))
+  (wire
+    (pts
+      (xy 444.5 304.8)
+      (xy 457.2 304.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d3a82580-b761-5f07-be2b-e8a52b3366bc))
+  (wire
+    (pts
+      (xy 444.5 309.88)
+      (xy 457.2 309.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c97cf24b-43d6-545b-ab3b-32414a41e3ec))
+  (junction
+    (at 309.88 232.41)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 0e6e3310-80b4-54a5-a816-e91cd96f8961))
+  (junction
+    (at 210.82 81.28)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 8705c6f6-0584-567a-a1c5-682e47c16604))
+  (junction
+    (at 345.44 232.41)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 07681486-eaff-5de4-90f2-2b8ceb484db1))
+  (junction
+    (at 391.16 88.9)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid f10e7d18-3433-5ec6-9117-e70ad4b36fa3))
+  (junction
+    (at 170.18 81.28)
+    (diameter 0)
+    (color 0 0 0 0)
+    (uuid 280cd43a-857c-59c6-a78d-45814c3db4f8))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 170.18 111.76 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid d1e1f1df-c4eb-5480-bd8b-e02d102b4526)
+    (property "Reference" "#PWR03000"
+      (at 170.18 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 170.18 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7dd89f8e-7664-53b5-8d98-bf43aa812ecf))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03000")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 187.96 91.44 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid a2922d06-3399-5453-a6cd-cb26f41dd7b7)
+    (property "Reference" "#PWR03001"
+      (at 187.96 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 187.96 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 2ee30af6-1a9a-5b52-8441-41cdc611568a))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03001")
+          (unit 1)))))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 170.18 190.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 7afbca37-4fb1-5ab4-8046-8035e1d8efde)
+    (property "Reference" "#PWR03002"
+      (at 170.18 190.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 170.18 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid bc7148fc-7e40-5d94-a5c0-9a2472041e91))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03002")
+          (unit 1)))))
+  (label "RTC_VBAT"
+    (at 35.56 177.8 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 5f8174c5-b6ad-5622-8df6-8038614b46b6))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 40.64 196.85 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid b3cf8d71-caa0-5b12-a552-7e905998e1db)
+    (property "Reference" "#PWR03004"
+      (at 40.64 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 40.64 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid e8eabdcf-99db-52c5-b526-9375403f4276))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03004")
+          (unit 1)))))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 274.32 104.14 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 577549e7-91fb-56b6-a2cb-2002fe2cfce1)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 279.4 123.19 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid fd2209e3-6180-5d11-b905-115a1ee06014)
+    (property "Reference" "#PWR03006"
+      (at 279.4 123.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 279.4 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 39696337-055e-5f1c-a453-8904ce12f21b))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03006")
+          (unit 1)))))
+  (global_label "DDR_PHY_1V5"
+    (shape bidirectional)
+    (at 309.88 209.55 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 5a060619-cfd3-5cd0-b6d6-d0441efda573)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 309.88 209.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "DDR_VREF"
+    (at 309.88 232.41 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 1c9bfcfc-fcf3-5945-8019-31596ccfbdca))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 309.88 257.81 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 63386b89-889f-5b70-91e7-3e76e5c6d8f1)
+    (property "Reference" "#PWR03009"
+      (at 309.88 257.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 309.88 262.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ef99d758-d989-51be-9622-3b173c8ff007))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03009")
+          (unit 1)))))
+  (global_label "RESET_N"
+    (shape bidirectional)
+    (at 46.99 91.44 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 80d8c83d-9bb9-5a6e-befe-6a634a6fd9a7)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 46.99 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "PWR_EN"
+    (at 46.99 96.52 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 5b789a4e-6e90-52d4-a742-7a0910b7956d))
+  (label "RTC_VBAT"
+    (at 46.99 101.6 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 274e330e-8ab1-555a-a8e2-a6538dd203b6))
+  (label "OTP_GND"
+    (at 46.99 106.68 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 8b1d344a-7ba9-5605-9de8-d321a2a9f5a1))
+  (label "DDR_VREF"
+    (at 46.99 111.76 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 3156c8c9-51e4-597b-a71f-8de3aac6c326))
+  (label "DDR_ZQ"
+    (at 46.99 116.84 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 9d6aeab5-a6e4-5bf1-8e5c-149ba2e5129d))
+  (label "XTAL_IN"
+    (at 130.81 96.52 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 27c8bf96-bb9c-597f-b2e7-95d7823fb4e0))
+  (label "XTAL_OUT"
+    (at 130.81 101.6 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 4127dec1-5f40-54b6-9117-ab1fb2a49835))
+  (label "RTC_IN"
+    (at 130.81 106.68 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 432b40cd-b82a-5923-8c85-09cd9d21cb74))
+  (label "RTC_OUT"
+    (at 130.81 111.76 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid ceb8d748-6ae4-5935-bb29-88ffea6cd4ab))
+  (label "OTP_GND"
+    (at 86.36 170.18 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 0f32d2ba-7655-53d3-b24e-47a426e50dd0))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 86.36 191.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid eff889a6-e92a-54c8-9748-860039d5c558)
+    (property "Reference" "#PWR03021"
+      (at 86.36 191.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 86.36 196.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1f77990f-9056-582c-8cec-cb96537ceff3))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03021")
+          (unit 1)))))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 132.08 175.26 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid b3932035-9224-5818-a2cd-db614526cc7a)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 132.08 175.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "PWR_EN"
+    (at 132.08 200.66 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid d4e5f213-288e-5d48-bd48-3ab7300bfda2))
+  (label "PWR_EN"
+    (at 113.03 215.9 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid eea3b04a-e98c-5b65-9897-2c3e43cb4b3d))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 294.64 86.36 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid a329e620-3bfe-5db9-b5f1-2cc5af5d7d09)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 294.64 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 304.8 91.44 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 67e89c7d-565e-5581-bca0-7ab97e7ad3e5)
+    (property "Reference" "#PWR03026"
+      (at 304.8 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 304.8 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 935794aa-f099-512c-b4f6-661f6c24e589))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03026")
+          (unit 1)))))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 391.16 66.04 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid ba89badb-6640-5f31-92c5-5e8dfeb63d69)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 391.16 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 424.18 120.65 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 8c5c2249-0fe3-58dc-bbad-b6091bd54084)
+    (property "Reference" "#PWR03028"
+      (at 424.18 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 424.18 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ca789136-a388-5ba5-9b20-c566694fb543))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03028")
+          (unit 1)))))
+  (global_label "RESET_N"
+    (shape bidirectional)
+    (at 447.04 88.9 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 12291d63-de58-5b3f-8207-b18458979257)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 447.04 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "DDR_ZQ"
+    (at 410.21 217.17 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 348e52bc-a12f-53c6-8347-4107cae6f0b7))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 410.21 238.76 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 58e52ea8-032e-5414-bb0d-2fc7c31dcadd)
+    (property "Reference" "#PWR03031"
+      (at 410.21 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 410.21 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6e73cd80-53a2-53b4-af55-aaec0046aaa9))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03031")
+          (unit 1)))))
+  (label "DDR_VREF"
+    (at 370.84 267.97 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 01833fbd-c4ec-5469-bc92-b4c1be556c8f))
+  (label "BOOT_MX2"
+    (at 130.81 325.12 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid bbd9f6d1-c4d7-55c6-9ee7-81d60f91287f))
+  (label "BOOT_MX6"
+    (at 130.81 330.2 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 1cff8d3e-7ca6-551a-a490-f7e7a0ae06c2))
+  (label "WAKE_IN"
+    (at 130.81 335.28 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid af29b22c-075f-5b00-983f-0f0317adc901))
+  (label "BOOT_MX3"
+    (at 130.81 340.36 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid e7d4475f-e2c1-57b4-9971-2d9891c9d18f))
+  (label "BOOT_MX4"
+    (at 130.81 345.44 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid c6b83885-9390-5fcc-9cec-06bfdc6ea500))
+  (label "BOOT_MX5"
+    (at 130.81 350.52 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 4d89d6ad-5056-58cb-9c71-5a65a4a2b1b3))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 160.02 299.72 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 36f286df-0dc7-55b8-8f5b-f00c7c833f14)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 160.02 299.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "WAKE_IN"
+    (at 160.02 325.12 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid b142afac-e0a9-544c-929b-3ddff1149120))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 198.12 299.72 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid de9410c7-a61c-59ac-a9d7-1b81db209119)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 198.12 299.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "BOOT_MX2"
+    (at 198.12 325.12 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid dfcd446d-cc4d-57db-ae87-2bf3345470c4))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 236.22 299.72 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 1aebd13c-a81e-5536-b212-1d03d33a1c72)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 236.22 299.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "BOOT_MX3"
+    (at 236.22 325.12 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 41daf0a9-9a51-5579-a2f7-23246374f96c))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 274.32 299.72 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 76c93382-46d3-5f6f-8fc0-4c520ce84655)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 274.32 299.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "BOOT_MX4"
+    (at 274.32 325.12 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 043ef9af-9cd0-528c-844d-e58c3837e723))
+  (label "BOOT_MX5"
+    (at 350.52 309.88 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 1a5d376b-7320-5540-853e-6e2ad67ce374))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 350.52 331.47 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid 27c6500a-a3ca-5466-94e8-dcec4b5dfca9)
+    (property "Reference" "#PWR03048"
+      (at 350.52 331.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 350.52 336.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9bd8361b-0120-5d89-ad37-04b7c4b11a21))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03048")
+          (unit 1)))))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 332.74 292.1 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid 7fd792a1-a630-5e4c-b645-e934c5125316)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 332.74 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "BOOT_MX5_SEL"
+    (at 368.3 292.1 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid b2ba88d9-076c-58fa-9356-e875c149d362))
+  (label "BOOT_MX5_SEL"
+    (at 360.68 304.8 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 1d49bf1e-3377-5361-b695-5dbfb87d56e1))
+  (label "BOOT_MX5"
+    (at 360.68 309.88 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 149c32f8-f6c7-5c4e-98d2-0800d6ee1e26))
+  (label "BOOT_MX6"
+    (at 434.34 309.88 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid e5081cb4-928c-584d-b30d-0ea8850bea85))
+  (symbol
+    (lib_id "SP7021:GND")
+    (at 434.34 331.47 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid e1c9810b-fa9f-5c6d-bc97-4dd7b6e45710)
+    (property "Reference" "#PWR03054"
+      (at 434.34 331.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 434.34 336.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6e88e2b9-5d44-52e3-b73f-88f7e8bcbbd8))
+    (instances
+      (project "sp7021"
+        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
+          (reference "#PWR03054")
+          (unit 1)))))
+  (global_label "AO_3V3"
+    (shape bidirectional)
+    (at 416.56 292.1 180)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify right))
+    (uuid d4cde9d0-a417-5ae1-8cdd-a6518cae466b)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 416.56 292.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "BOOT_MX6_SEL"
+    (at 452.12 292.1 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 4c667d25-aef1-5565-9f02-2d71f4335105))
+  (label "BOOT_MX6_SEL"
+    (at 444.5 304.8 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid fa801d53-38d0-51a0-8c09-333814caf4c1))
+  (label "BOOT_MX6"
+    (at 444.5 309.88 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 4347cfd8-874a-5d51-a6ab-6b535f6e616f))
+  (global_label "RESET_N"
+    (shape bidirectional)
+    (at 354.33 88.9 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left))
+    (uuid 16d36c02-5753-5de4-9062-b42f75cb913d)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 354.33 88.9 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (label "RTC_IN"
+    (at 171.45 160.02 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid ee6358e0-3397-51f1-91a1-6dd6de02b36f))
+  (label "RTC_OUT"
+    (at 199.39 160.02 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 77d9771f-559b-5d3c-b1e3-fb25ba082432))
+  (label "XTAL_IN"
+    (at 171.45 66.04 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid e4751dfb-18f8-5c29-a7fd-0128c57c9fff))
+  (label "XTAL_OUT"
+    (at 196.85 66.04 0)
+    (effects
+      (font
+        (size 1.016 1.016))
+      (justify left bottom))
+    (uuid 2c51cdb3-5898-572f-9095-6b6caabf114f)))

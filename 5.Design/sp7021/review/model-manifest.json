@@ -1,0 +1,8 @@
+{
+  "missing": [],
+  "approximations": [
+    "F1 conservative 4.5x3.2x1.2mm envelope; supplier model unavailable.",
+    "U1 stock KiCad LQFP176 body/lead envelope; exact Sunplus EP height not represented.",
+    "L1/L2/L5/L6 dimensioned 7.3x6.6x3mm envelope, not supplier STEP."
+  ]
+}

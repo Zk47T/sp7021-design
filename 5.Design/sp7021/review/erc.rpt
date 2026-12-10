@@ -1,0 +1,20 @@
+ERC report (2026-12-10T23:41:52, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /SoC supply domains and decoupling/
+
+***** Sheet /Clock, reset, straps and DDR references/
+
+***** Sheet /SD boot, UART console, USB recovery and SWD/
+
+***** Sheet /Unused SoC pins and placement requirements/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

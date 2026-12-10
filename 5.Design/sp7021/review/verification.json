@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "errors": [],
+  "physical_parts": 192,
+  "soc_package_pins": 177,
+  "critical_pins_independently_asserted": 37,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "peripheral_setpoint_V": 1.2490322580645161,
+  "peripheral_reference_and_resistor_extremes_V": [
+    1.2356537398085787,
+    1.262430533759566
+  ],
+  "usb_boot_high_V_nominal": 3.0,
+  "limitations": [
+    "Static connectivity and pin coverage only; no operating hardware test.",
+    "Voltage-limit conflict requires applicable silicon documentation.",
+    "Placement reviewed separately; no routed signal-integrity or thermal signoff.",
+    "Native pcbnew footprint loading succeeded with three KiCad enum initialization assertions on stderr."
+  ]
+}

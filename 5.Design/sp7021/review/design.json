@@ -1,0 +1,6456 @@
+[
+  {
+    "ref": "U1",
+    "value": "SP7021-IF / 512 MB",
+    "pins": [
+      [
+        "1",
+        "GPIO_P0_03",
+        "bidirectional"
+      ],
+      [
+        "2",
+        "GPIO_P0_04",
+        "bidirectional"
+      ],
+      [
+        "3",
+        "GPIO_P0_05",
+        "bidirectional"
+      ],
+      [
+        "4",
+        "VDD33_0",
+        "power_in"
+      ],
+      [
+        "5",
+        "GPIO_P0_06",
+        "bidirectional"
+      ],
+      [
+        "6",
+        "GPIO_P0_07",
+        "bidirectional"
+      ],
+      [
+        "7",
+        "GPIO_P1_00",
+        "bidirectional"
+      ],
+      [
+        "8",
+        "GPIO_P1_01",
+        "bidirectional"
+      ],
+      [
+        "9",
+        "GPIO_P1_02",
+        "bidirectional"
+      ],
+      [
+        "10",
+        "GPIO_P1_03",
+        "bidirectional"
+      ],
+      [
+        "11",
+        "GPIO_P1_04",
+        "bidirectional"
+      ],
+      [
+        "12",
+        "GPIO_P1_05",
+        "bidirectional"
+      ],
+      [
+        "13",
+        "GPIO_P1_06",
+        "bidirectional"
+      ],
+      [
+        "14",
+        "GPIO_P1_07",
+        "bidirectional"
+      ],
+      [
+        "15",
+        "GPIO_P2_00",
+        "bidirectional"
+      ],
+      [
+        "16",
+        "GPIO_P2_01",
+        "bidirectional"
+      ],
+      [
+        "17",
+        "GPIO_P2_02",
+        "bidirectional"
+      ],
+      [
+        "18",
+        "GPIO_P2_03",
+        "bidirectional"
+      ],
+      [
+        "19",
+        "GPIO_P2_04",
+        "bidirectional"
+      ],
+      [
+        "20",
+        "GPIO_P2_05",
+        "bidirectional"
+      ],
+      [
+        "21",
+        "GPIO_P2_06",
+        "bidirectional"
+      ],
+      [
+        "22",
+        "GPIO_P2_07",
+        "bidirectional"
+      ],
+      [
+        "23",
+        "CVDD12",
+        "power_in"
+      ],
+      [
+        "24",
+        "VDD33_1",
+        "power_in"
+      ],
+      [
+        "25",
+        "GPIO_P3_00",
+        "bidirectional"
+      ],
+      [
+        "26",
+        "GPIO_P3_01",
+        "bidirectional"
+      ],
+      [
+        "27",
+        "GPIO_P3_02",
+        "bidirectional"
+      ],
+      [
+        "28",
+        "GPIO_P3_03",
+        "bidirectional"
+      ],
+      [
+        "29",
+        "GPIO_P3_04",
+        "bidirectional"
+      ],
+      [
+        "30",
+        "GPIO_P3_05",
+        "bidirectional"
+      ],
+      [
+        "31",
+        "GPIO_P3_06",
+        "bidirectional"
+      ],
+      [
+        "32",
+        "GPIO_P3_07",
+        "bidirectional"
+      ],
+      [
+        "33",
+        "VDD09_A",
+        "power_in"
+      ],
+      [
+        "34",
+        "VDD12_STH",
+        "power_in"
+      ],
+      [
+        "35",
+        "VDD12_A",
+        "power_in"
+      ],
+      [
+        "36",
+        "VDD09_A",
+        "power_in"
+      ],
+      [
+        "37",
+        "GPIO_P4_00",
+        "bidirectional"
+      ],
+      [
+        "38",
+        "GPIO_P4_01",
+        "bidirectional"
+      ],
+      [
+        "39",
+        "GPIO_P4_02",
+        "bidirectional"
+      ],
+      [
+        "40",
+        "GPIO_P4_03",
+        "bidirectional"
+      ],
+      [
+        "41",
+        "GPIO_P4_04",
+        "bidirectional"
+      ],
+      [
+        "42",
+        "GPIO_P4_05",
+        "bidirectional"
+      ],
+      [
+        "43",
+        "GPIO_P4_06",
+        "bidirectional"
+      ],
+      [
+        "44",
+        "GPIO_P4_07",
+        "bidirectional"
+      ],
+      [
+        "45",
+        "VDD33_2",
+        "power_in"
+      ],
+      [
+        "46",
+        "CVDD12",
+        "power_in"
+      ],
+      [
+        "47",
+        "GPIO_P5_00",
+        "bidirectional"
+      ],
+      [
+        "48",
+        "GPIO_P5_01",
+        "bidirectional"
+      ],
+      [
+        "49",
+        "GPIO_P5_02",
+        "bidirectional"
+      ],
+      [
+        "50",
+        "GPIO_P5_03",
+        "bidirectional"
+      ],
+      [
+        "51",
+        "GPIO_P5_04",
+        "bidirectional"
+      ],
+      [
+        "52",
+        "GPIO_P5_05",
+        "bidirectional"
+      ],
+      [
+        "53",
+        "GPIO_P5_06",
+        "bidirectional"
+      ],
+      [
+        "54",
+        "GPIO_P5_07",
+        "bidirectional"
+      ],
+      [
+        "55",
+        "VDD12_EST",
+        "power_in"
+      ],
+      [
+        "56",
+        "VDD12_A",
+        "power_in"
+      ],
+      [
+        "57",
+        "VDD09_A",
+        "power_in"
+      ],
+      [
+        "58",
+        "DCDC09_FB",
+        "input"
+      ],
+      [
+        "59",
+        "DCDC09_VI_VDD33",
+        "power_in"
+      ],
+      [
+        "60",
+        "DCDC09_VO",
+        "power_out"
+      ],
+      [
+        "61",
+        "DCDC09_GND",
+        "power_in"
+      ],
+      [
+        "62",
+        "GPIO_P6_00",
+        "bidirectional"
+      ],
+      [
+        "63",
+        "GPIO_P6_01",
+        "bidirectional"
+      ],
+      [
+        "64",
+        "GPIO_P6_02",
+        "bidirectional"
+      ],
+      [
+        "65",
+        "GPIO_P6_03",
+        "bidirectional"
+      ],
+      [
+        "66",
+        "GPIO_P6_04",
+        "bidirectional"
+      ],
+      [
+        "67",
+        "GPIO_P6_05",
+        "bidirectional"
+      ],
+      [
+        "68",
+        "GPIO_P6_06",
+        "bidirectional"
+      ],
+      [
+        "69",
+        "GPIO_P6_07",
+        "bidirectional"
+      ],
+      [
+        "70",
+        "GPIO_P7_00",
+        "bidirectional"
+      ],
+      [
+        "71",
+        "GPIO_P7_01",
+        "bidirectional"
+      ],
+      [
+        "72",
+        "GPIO_P7_02",
+        "bidirectional"
+      ],
+      [
+        "73",
+        "GPIO_P7_03",
+        "bidirectional"
+      ],
+      [
+        "74",
+        "GPIO_P7_04",
+        "bidirectional"
+      ],
+      [
+        "75",
+        "GPIO_P7_05",
+        "bidirectional"
+      ],
+      [
+        "76",
+        "GPIO_P7_06",
+        "bidirectional"
+      ],
+      [
+        "77",
+        "GPIO_P7_07",
+        "bidirectional"
+      ],
+      [
+        "78",
+        "VDD33_3",
+        "power_in"
+      ],
+      [
+        "79",
+        "CVDD12",
+        "power_in"
+      ],
+      [
+        "80",
+        "GPIO_P8_00",
+        "bidirectional"
+      ],
+      [
+        "81",
+        "SD_D1 / GPIO_P8_01",
+        "bidirectional"
+      ],
+      [
+        "82",
+        "SD_D0 / GPIO_P8_02",
+        "bidirectional"
+      ],
+      [
+        "83",
+        "SD_CLK / GPIO_P8_03",
+        "output"
+      ],
+      [
+        "84",
+        "SD_CMD / GPIO_P8_04",
+        "bidirectional"
+      ],
+      [
+        "85",
+        "SD_D3 / GPIO_P8_05",
+        "bidirectional"
+      ],
+      [
+        "86",
+        "SD_D2 / GPIO_P8_06",
+        "bidirectional"
+      ],
+      [
+        "87",
+        "SD_SEN / GPIO_P8_07",
+        "input"
+      ],
+      [
+        "88",
+        "EMMC_CMD",
+        "bidirectional"
+      ],
+      [
+        "89",
+        "EMMC_D5",
+        "bidirectional"
+      ],
+      [
+        "90",
+        "EMMC_D3",
+        "bidirectional"
+      ],
+      [
+        "91",
+        "EMMC_D4",
+        "bidirectional"
+      ],
+      [
+        "92",
+        "EMMC_D0",
+        "bidirectional"
+      ],
+      [
+        "93",
+        "EMMC_D1",
+        "bidirectional"
+      ],
+      [
+        "94",
+        "EMMC_CLK",
+        "bidirectional"
+      ],
+      [
+        "95",
+        "EMMC_D2",
+        "bidirectional"
+      ],
+      [
+        "96",
+        "EMMC_D7",
+        "bidirectional"
+      ],
+      [
+        "97",
+        "EMMC_D6",
+        "bidirectional"
+      ],
+      [
+        "98",
+        "UA0_TX",
+        "output"
+      ],
+      [
+        "99",
+        "UA0_RX",
+        "input"
+      ],
+      [
+        "100",
+        "USB0_VBUS_EN",
+        "bidirectional"
+      ],
+      [
+        "101",
+        "USB1_VBUS_EN",
+        "bidirectional"
+      ],
+      [
+        "102",
+        "SWD_CLK",
+        "input"
+      ],
+      [
+        "103",
+        "SWD_DAT",
+        "bidirectional"
+      ],
+      [
+        "104",
+        "JTAG_TDO_A926",
+        "bidirectional"
+      ],
+      [
+        "105",
+        "JTAG_RTCK_A926",
+        "bidirectional"
+      ],
+      [
+        "106",
+        "JTAG_TCK_A926",
+        "bidirectional"
+      ],
+      [
+        "107",
+        "JTAG_TMS_A926",
+        "bidirectional"
+      ],
+      [
+        "108",
+        "CVDD12",
+        "power_in"
+      ],
+      [
+        "109",
+        "VDD33_4",
+        "power_in"
+      ],
+      [
+        "110",
+        "XTAL_IN",
+        "input"
+      ],
+      [
+        "111",
+        "XTAL_OUT",
+        "output"
+      ],
+      [
+        "112",
+        "BOOT_MX2 / JTAG_TDI_A926",
+        "bidirectional"
+      ],
+      [
+        "113",
+        "BOOT_MX6 / JTAG_TRST_A926",
+        "bidirectional"
+      ],
+      [
+        "114",
+        "IV_MX[0]",
+        "bidirectional"
+      ],
+      [
+        "115",
+        "WAKE_IN / WAKE_IN",
+        "input"
+      ],
+      [
+        "116",
+        "BOOT_MX3 / IV_MX[3]",
+        "bidirectional"
+      ],
+      [
+        "117",
+        "BOOT_MX4 / IV_MX[4]",
+        "bidirectional"
+      ],
+      [
+        "118",
+        "BOOT_MX5 / IV_MX[5]",
+        "bidirectional"
+      ],
+      [
+        "119",
+        "RESET",
+        "input"
+      ],
+      [
+        "120",
+        "PWR_EN",
+        "output"
+      ],
+      [
+        "121",
+        "AO33V",
+        "power_in"
+      ],
+      [
+        "122",
+        "RTC_VBAT",
+        "passive"
+      ],
+      [
+        "123",
+        "XTAL32K_IN",
+        "input"
+      ],
+      [
+        "124",
+        "XTAL32K_OUT",
+        "output"
+      ],
+      [
+        "125",
+        "USB0_VBUS",
+        "input"
+      ],
+      [
+        "126",
+        "USB0_ID",
+        "input"
+      ],
+      [
+        "127",
+        "USB0_DM",
+        "bidirectional"
+      ],
+      [
+        "128",
+        "USB0_DP",
+        "bidirectional"
+      ],
+      [
+        "129",
+        "USB_VDD33",
+        "power_in"
+      ],
+      [
+        "130",
+        "USB1_DP",
+        "bidirectional"
+      ],
+      [
+        "131",
+        "USB1_DM",
+        "bidirectional"
+      ],
+      [
+        "132",
+        "USB1_ID",
+        "input"
+      ],
+      [
+        "133",
+        "USB1_VBUS",
+        "input"
+      ],
+      [
+        "134",
+        "HDMITX_CN",
+        "bidirectional"
+      ],
+      [
+        "135",
+        "HDMITX_CP",
+        "bidirectional"
+      ],
+      [
+        "136",
+        "HDMITX_PLL_AVDD12",
+        "power_in"
+      ],
+      [
+        "137",
+        "HDMITX_DN0",
+        "bidirectional"
+      ],
+      [
+        "138",
+        "HDMITX_DP0",
+        "bidirectional"
+      ],
+      [
+        "139",
+        "HDMITX_DN1",
+        "bidirectional"
+      ],
+      [
+        "140",
+        "HDMITX_DP1",
+        "bidirectional"
+      ],
+      [
+        "141",
+        "HDMITX_DN2",
+        "bidirectional"
+      ],
+      [
+        "142",
+        "HDMITX_DP2",
+        "bidirectional"
+      ],
+      [
+        "143",
+        "MIPI_D3N",
+        "bidirectional"
+      ],
+      [
+        "144",
+        "MIPI_D3P",
+        "bidirectional"
+      ],
+      [
+        "145",
+        "MIPI_D1N",
+        "bidirectional"
+      ],
+      [
+        "146",
+        "MIPI_D1P",
+        "bidirectional"
+      ],
+      [
+        "147",
+        "MIPI_SN",
+        "bidirectional"
+      ],
+      [
+        "148",
+        "MIPI_SP",
+        "bidirectional"
+      ],
+      [
+        "149",
+        "MIPI_D0N",
+        "bidirectional"
+      ],
+      [
+        "150",
+        "MIPI_D0P",
+        "bidirectional"
+      ],
+      [
+        "151",
+        "MIPI_D2N",
+        "bidirectional"
+      ],
+      [
+        "152",
+        "MIPI_D2P",
+        "bidirectional"
+      ],
+      [
+        "153",
+        "MIPIAVDD",
+        "power_in"
+      ],
+      [
+        "154",
+        "CVDD12",
+        "power_in"
+      ],
+      [
+        "155",
+        "PLL_AVDD33",
+        "power_in"
+      ],
+      [
+        "156",
+        "PLL_CVDD12",
+        "power_in"
+      ],
+      [
+        "157",
+        "DDR3-K-VDDQ",
+        "power_in"
+      ],
+      [
+        "158",
+        "DDR3-PHY-VDDQ",
+        "power_in"
+      ],
+      [
+        "159",
+        "DDR3-PHY-12Core",
+        "power_in"
+      ],
+      [
+        "160",
+        "DDR3-PHY-VDDQ",
+        "power_in"
+      ],
+      [
+        "161",
+        "DDR3-PHY-1.2Core",
+        "power_in"
+      ],
+      [
+        "162",
+        "DDR3-PHY-VDDQ",
+        "power_in"
+      ],
+      [
+        "163",
+        "DDR3-PHY-3.3PLL",
+        "power_in"
+      ],
+      [
+        "164",
+        "DDR3-PHY-VREF",
+        "input"
+      ],
+      [
+        "165",
+        "DDR3-PHY-PZQ",
+        "passive"
+      ],
+      [
+        "166",
+        "DDR3-K-VDDQ",
+        "power_in"
+      ],
+      [
+        "167",
+        "DCDC15_VI_VDD33",
+        "power_in"
+      ],
+      [
+        "168",
+        "DCDC15_VO",
+        "power_out"
+      ],
+      [
+        "169",
+        "DCDC15_GND",
+        "power_in"
+      ],
+      [
+        "170",
+        "DCDC12_GND",
+        "power_in"
+      ],
+      [
+        "171",
+        "DCDC12_VO",
+        "no_connect"
+      ],
+      [
+        "172",
+        "DCDC12_VI_VDD33",
+        "passive"
+      ],
+      [
+        "173",
+        "OTP_AVDDQ",
+        "input"
+      ],
+      [
+        "174",
+        "USB_OC_N / GPIO_P0_00",
+        "input"
+      ],
+      [
+        "175",
+        "GPIO_P0_01",
+        "bidirectional"
+      ],
+      [
+        "176",
+        "GPIO_P0_02",
+        "bidirectional"
+      ],
+      [
+        "177",
+        "EP_GND",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": "IO_3V3",
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": null,
+      "9": null,
+      "10": null,
+      "11": null,
+      "12": null,
+      "13": null,
+      "14": null,
+      "15": null,
+      "16": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": null,
+      "22": null,
+      "23": "PERIPH_1V25",
+      "24": "IO_3V3",
+      "25": null,
+      "26": null,
+      "27": null,
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": null,
+      "32": null,
+      "33": "CORE_0V9",
+      "34": "STH_1V25",
+      "35": "A_1V25",
+      "36": "CORE_0V9",
+      "37": null,
+      "38": null,
+      "39": null,
+      "40": null,
+      "41": null,
+      "42": null,
+      "43": null,
+      "44": null,
+      "45": "IO_3V3",
+      "46": "PERIPH_1V25",
+      "47": null,
+      "48": null,
+      "49": null,
+      "50": null,
+      "51": null,
+      "52": null,
+      "53": null,
+      "54": null,
+      "55": "EST_1V25",
+      "56": "A_1V25",
+      "57": "CORE_0V9",
+      "58": "CORE_FB",
+      "59": "DCDC09_VIN",
+      "60": "SW_CORE",
+      "61": "GND",
+      "62": null,
+      "63": null,
+      "64": null,
+      "65": null,
+      "66": null,
+      "67": null,
+      "68": null,
+      "69": null,
+      "70": null,
+      "71": null,
+      "72": null,
+      "73": null,
+      "74": null,
+      "75": null,
+      "76": null,
+      "77": null,
+      "78": "IO_3V3",
+      "79": "PERIPH_1V25",
+      "80": null,
+      "81": "SD_D1",
+      "82": "SD_D0",
+      "83": "SD_CLK",
+      "84": "SD_CMD",
+      "85": "SD_D3",
+      "86": "SD_D2",
+      "87": "SD_SEN",
+      "88": null,
+      "89": null,
+      "90": null,
+      "91": null,
+      "92": null,
+      "93": null,
+      "94": null,
+      "95": null,
+      "96": null,
+      "97": null,
+      "98": "UART_TX",
+      "99": "UART_RX",
+      "100": null,
+      "101": null,
+      "102": "SWCLK",
+      "103": "SWDIO",
+      "104": null,
+      "105": null,
+      "106": null,
+      "107": null,
+      "108": "PERIPH_1V25",
+      "109": "IO_3V3",
+      "110": "XTAL_IN",
+      "111": "XTAL_OUT",
+      "112": "BOOT_MX2",
+      "113": "BOOT_MX6",
+      "114": null,
+      "115": "WAKE_IN",
+      "116": "BOOT_MX3",
+      "117": "BOOT_MX4",
+      "118": "BOOT_MX5",
+      "119": "RESET_N",
+      "120": "PWR_EN",
+      "121": "AO_3V3",
+      "122": "RTC_VBAT",
+      "123": "RTC_IN",
+      "124": "RTC_OUT",
+      "125": "USB_VBUS",
+      "126": "GND",
+      "127": "USB_DM",
+      "128": "USB_DP",
+      "129": "USB_3V3",
+      "130": null,
+      "131": null,
+      "132": "USB1_ID",
+      "133": "GND",
+      "134": null,
+      "135": null,
+      "136": "HDMI_1V25",
+      "137": null,
+      "138": null,
+      "139": null,
+      "140": null,
+      "141": null,
+      "142": null,
+      "143": null,
+      "144": null,
+      "145": null,
+      "146": null,
+      "147": null,
+      "148": null,
+      "149": null,
+      "150": null,
+      "151": null,
+      "152": null,
+      "153": "MIPI_1V25",
+      "154": "PERIPH_1V25",
+      "155": "PLL_3V3",
+      "156": "PLL_1V25",
+      "157": "DDR_K_1V5",
+      "158": "DDR_PHY_1V5",
+      "159": "DDR_PHY_1V25",
+      "160": "DDR_PHY_1V5",
+      "161": "DDR_PHY_1V25",
+      "162": "DDR_PHY_1V5",
+      "163": "DDR_PLL_3V3",
+      "164": "DDR_VREF",
+      "165": "DDR_ZQ",
+      "166": "DDR_K_1V5",
+      "167": "DCDC15_VIN",
+      "168": "SW_DDR",
+      "169": "GND",
+      "170": "GND",
+      "171": null,
+      "172": "DCDC12_DISABLED",
+      "173": "OTP_GND",
+      "174": "USB_OC_N",
+      "175": null,
+      "176": null,
+      "177": "GND"
+    },
+    "footprint": "SP7021:SP7021_LQFP176_EP",
+    "mpn": "SP7021-IF",
+    "source": "https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579",
+    "note": "One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.",
+    "dnp": false
+  },
+  {
+    "ref": "J1",
+    "value": "SERVICE J1",
+    "pins": [
+      [
+        "1",
+        "+5V_IN",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V_IN",
+      "2": "GND"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
+    "dnp": false
+  },
+  {
+    "ref": "F1",
+    "value": "3A / 6V resettable",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V_IN",
+      "2": "5V"
+    },
+    "footprint": "Fuse:Fuse_1812_4532Metric",
+    "mpn": "1812L300MR",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C1",
+    "value": "22u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C2",
+    "value": "100n / 16V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP1",
+    "value": "5V",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "U2",
+    "value": "AP63203WU-7",
+    "pins": [
+      [
+        "1",
+        "FB",
+        "input"
+      ],
+      [
+        "2",
+        "EN",
+        "input"
+      ],
+      [
+        "3",
+        "VIN",
+        "power_in"
+      ],
+      [
+        "4",
+        "GND",
+        "power_in"
+      ],
+      [
+        "5",
+        "SW",
+        "power_out"
+      ],
+      [
+        "6",
+        "BST",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "5V",
+      "3": "5V",
+      "4": "GND",
+      "5": "SW_U2",
+      "6": "BST_U2"
+    },
+    "footprint": "Package_TO_SOT_SMD:TSOT-23-6",
+    "mpn": "AP63203WU-7",
+    "source": "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C3",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BST_U2",
+      "2": "SW_U2"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L1",
+    "value": "4.7u / Isat>=3.5A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SW_U2",
+      "2": "3V3"
+    },
+    "footprint": "SP7021:WE_LHMI_7030",
+    "mpn": "74437346047",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C4",
+    "value": "22u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C5",
+    "value": "22u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C6",
+    "value": "10u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C7",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP2",
+    "value": "3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "U3",
+    "value": "AP63201WU-7",
+    "pins": [
+      [
+        "1",
+        "FB",
+        "input"
+      ],
+      [
+        "2",
+        "EN",
+        "input"
+      ],
+      [
+        "3",
+        "VIN",
+        "power_in"
+      ],
+      [
+        "4",
+        "GND",
+        "power_in"
+      ],
+      [
+        "5",
+        "SW",
+        "power_out"
+      ],
+      [
+        "6",
+        "BST",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "FB_1V25",
+      "2": "3V3",
+      "3": "5V",
+      "4": "GND",
+      "5": "SW_U3",
+      "6": "BST_U3"
+    },
+    "footprint": "Package_TO_SOT_SMD:TSOT-23-6",
+    "mpn": "AP63201WU-7",
+    "source": "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C8",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BST_U3",
+      "2": "SW_U3"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L2",
+    "value": "2.2u / Isat>=3.5A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SW_U3",
+      "2": "1V25"
+    },
+    "footprint": "SP7021:WE_LHMI_7030",
+    "mpn": "74437346022",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C9",
+    "value": "22u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C10",
+    "value": "22u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C11",
+    "value": "10u / 10V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C12",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R1",
+    "value": "34.8k / 0.1%",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "FB_1V25"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R2",
+    "value": "62k / 0.1%",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "FB_1V25",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP3",
+    "value": "1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L3",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "DCDC09_VIN"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C13",
+    "value": "10u / 10V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC09_VIN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C14",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC09_VIN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L4",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "DCDC15_VIN"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C15",
+    "value": "10u / 10V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC15_VIN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C16",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC15_VIN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L5",
+    "value": "4.7u / Isat>=3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SW_CORE",
+      "2": "CORE_RAW"
+    },
+    "footprint": "SP7021:WE_LHMI_7030",
+    "mpn": "74437346047",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R3",
+    "value": "0R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "CORE_FB"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C17",
+    "value": "22u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C18",
+    "value": "22u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C19",
+    "value": "1u / 10V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C20",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L6",
+    "value": "4.7u / Isat>=3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SW_DDR",
+      "2": "DDR_RAW"
+    },
+    "footprint": "SP7021:WE_LHMI_7030",
+    "mpn": "74437346047",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C21",
+    "value": "22u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C22",
+    "value": "10u / 6.3V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C23",
+    "value": "1u / 10V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C24",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C25",
+    "value": "10u / 10V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC12_DISABLED",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C26",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC12_DISABLED",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "L7",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "IO_3V3"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C27",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C28",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C29",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C30",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C31",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C32",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP4",
+    "value": "IO_3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L8",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_RAW",
+      "2": "CORE_0V9"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C33",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C34",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C35",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C36",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP5",
+    "value": "CORE_0V9",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L9",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "PERIPH_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C37",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C38",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C39",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C40",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C41",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C42",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP6",
+    "value": "PERIPH_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L10",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "A_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C43",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "A_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C44",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "A_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C45",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "A_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP7",
+    "value": "A_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "A_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L11",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "STH_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C46",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "STH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C47",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "STH_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP8",
+    "value": "STH_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "STH_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L12",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "EST_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C48",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "EST_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C49",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "EST_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP9",
+    "value": "EST_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "EST_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L13",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "HDMI_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C50",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "HDMI_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C51",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "HDMI_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP10",
+    "value": "HDMI_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "HDMI_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L14",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "MIPI_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C52",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "MIPI_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C53",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "MIPI_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP11",
+    "value": "MIPI_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "MIPI_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L15",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "PLL_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C54",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C55",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP12",
+    "value": "PLL_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L16",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "1V25",
+      "2": "DDR_PHY_1V25"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C56",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C57",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C58",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V25",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP13",
+    "value": "DDR_PHY_1V25",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V25"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L17",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "DDR_K_1V5"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C59",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_K_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C60",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_K_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C61",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_K_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP14",
+    "value": "DDR_K_1V5",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_K_1V5"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L18",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_RAW",
+      "2": "DDR_PHY_1V5"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C62",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C63",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C64",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C65",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP15",
+    "value": "DDR_PHY_1V5",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L19",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "DDR_PLL_3V3"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C66",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PLL_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C67",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PLL_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP16",
+    "value": "DDR_PLL_3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PLL_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L20",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "PLL_3V3"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C68",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C69",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP17",
+    "value": "PLL_3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L21",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "USB_3V3"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C70",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C71",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP18",
+    "value": "USB_3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "L22",
+    "value": "60R@100MHz / 3A",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "AO_3V3"
+    },
+    "footprint": "Inductor_SMD:L_0603_1608Metric",
+    "mpn": "ACMS160808A600",
+    "source": "",
+    "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
+    "dnp": false
+  },
+  {
+    "ref": "C72",
+    "value": "10u / 6.3V X7R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C73",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP19",
+    "value": "AO_3V3",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "Y1",
+    "value": "27MHz / CL20pF",
+    "pins": [
+      [
+        "1",
+        "XTAL",
+        "passive"
+      ],
+      [
+        "2",
+        "CASE",
+        "passive"
+      ],
+      [
+        "3",
+        "XTAL",
+        "passive"
+      ],
+      [
+        "4",
+        "CASE",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "XTAL_IN",
+      "2": "GND",
+      "3": "XTAL_OUT",
+      "4": "GND"
+    },
+    "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "mpn": "ABM8-27.000MHZ-20-D4Y-T",
+    "source": "https://abracon.com/Resonators/ABM8.pdf",
+    "note": "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.",
+    "dnp": false
+  },
+  {
+    "ref": "C74",
+    "value": "33p / C0G",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "XTAL_IN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C75",
+    "value": "33p / C0G",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "XTAL_OUT",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R4",
+    "value": "4.7k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "XTAL_IN",
+      "2": "XTAL_OUT"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "Y2",
+    "value": "32.768kHz / CL12.5pF",
+    "pins": [
+      [
+        "1",
+        "XTAL",
+        "passive"
+      ],
+      [
+        "2",
+        "XTAL",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RTC_IN",
+      "2": "RTC_OUT"
+    },
+    "footprint": "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm",
+    "mpn": "ABS07-32.768KHZ-T",
+    "source": "https://abracon.com/Resonators/ABS07.pdf",
+    "note": "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.",
+    "dnp": false
+  },
+  {
+    "ref": "C76",
+    "value": "18p / C0G",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RTC_IN",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C77",
+    "value": "18p / C0G",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RTC_OUT",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C78",
+    "value": "10u / 6.3V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RTC_VBAT",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R5",
+    "value": "0R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "OTP_GND",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R6",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "PWR_EN"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP20",
+    "value": "PWR_EN",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "PWR_EN"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "U4",
+    "value": "TLV803EA30DBZR",
+    "pins": [
+      [
+        "1",
+        "GND",
+        "power_in"
+      ],
+      [
+        "2",
+        "RESET_N",
+        "open_collector"
+      ],
+      [
+        "3",
+        "VDD",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": "GND",
+      "2": "RESET_N",
+      "3": "AO_3V3"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "TLV803EA30DBZR",
+    "source": "https://www.ti.com/lit/ds/symlink/tlv803e.pdf",
+    "note": "3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix.",
+    "dnp": false
+  },
+  {
+    "ref": "C79",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R7",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "RESET_N"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "SW1",
+    "value": "RESET",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RESET_N",
+      "2": "GND"
+    },
+    "footprint": "Button_Switch_SMD:SW_SPST_EVQP7A",
+    "mpn": "EVQP7A01P",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP21",
+    "value": "RESET_N",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RESET_N"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "R8",
+    "value": "2k / 1%",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "DDR_VREF"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R9",
+    "value": "2k / 1%",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_VREF",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C80",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5",
+      "2": "DDR_VREF"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C81",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_VREF",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R10",
+    "value": "240R / 1%",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_ZQ",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "TP22",
+    "value": "DDR_VREF",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_VREF"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "R11",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "WAKE_IN"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R12",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "BOOT_MX2"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R13",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "BOOT_MX3"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R14",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "BOOT_MX4"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R15",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BOOT_MX5",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R16",
+    "value": "1k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "BOOT_MX5_SEL"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "J5",
+    "value": "SERVICE J5",
+    "pins": [
+      [
+        "1",
+        "BOOT_MX5_SEL",
+        "passive"
+      ],
+      [
+        "2",
+        "BOOT_MX5",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BOOT_MX5_SEL",
+      "2": "BOOT_MX5"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
+    "dnp": false
+  },
+  {
+    "ref": "R17",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BOOT_MX6",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R18",
+    "value": "1k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3",
+      "2": "BOOT_MX6_SEL"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "J6",
+    "value": "SERVICE J6",
+    "pins": [
+      [
+        "1",
+        "BOOT_MX6_SEL",
+        "passive"
+      ],
+      [
+        "2",
+        "BOOT_MX6",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "BOOT_MX6_SEL",
+      "2": "BOOT_MX6"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
+    "dnp": false
+  },
+  {
+    "ref": "R19",
+    "value": "22R",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SD_CLK",
+      "2": "SD_CLK_CARD"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "J2",
+    "value": "microSD DM3D-SF",
+    "pins": [
+      [
+        "1",
+        "DAT2",
+        "passive"
+      ],
+      [
+        "2",
+        "DAT3",
+        "passive"
+      ],
+      [
+        "3",
+        "CMD",
+        "passive"
+      ],
+      [
+        "4",
+        "VDD",
+        "passive"
+      ],
+      [
+        "5",
+        "CLK",
+        "passive"
+      ],
+      [
+        "6",
+        "VSS",
+        "passive"
+      ],
+      [
+        "7",
+        "DAT0",
+        "passive"
+      ],
+      [
+        "8",
+        "DAT1",
+        "passive"
+      ],
+      [
+        "9",
+        "DETECT",
+        "passive"
+      ],
+      [
+        "10",
+        "DETECT_GND",
+        "passive"
+      ],
+      [
+        "SH",
+        "SHIELD",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SD_D2",
+      "2": "SD_D3",
+      "3": "SD_CMD",
+      "4": "3V3",
+      "5": "SD_CLK_CARD",
+      "6": "GND",
+      "7": "SD_D0",
+      "8": "SD_D1",
+      "9": "SD_SEN",
+      "10": "GND",
+      "SH": "GND"
+    },
+    "footprint": "Connector_Card:microSD_HC_Hirose_DM3D-SF",
+    "mpn": "DM3D-SF",
+    "source": "https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf",
+    "note": "Hirose EDC3-156814: switch A/B closes on insertion. KiCad assigns 9/10 to these interchangeable switch contacts.",
+    "dnp": false
+  },
+  {
+    "ref": "R20",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D0"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R21",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D1"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R22",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D2"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R23",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_D3"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R24",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_CMD"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R25",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SD_SEN"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C82",
+    "value": "10u / 6.3V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C83",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "U5",
+    "value": "SN74LVC1T45DBVR",
+    "pins": [
+      [
+        "1",
+        "VCCA",
+        "power_in"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "A",
+        "bidirectional"
+      ],
+      [
+        "4",
+        "B",
+        "bidirectional"
+      ],
+      [
+        "5",
+        "DIR",
+        "input"
+      ],
+      [
+        "6",
+        "VCCB",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "UART_TX",
+      "4": "ADAPTER_RX",
+      "5": "3V3",
+      "6": "UART_ADAPTER_3V3"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "SN74LVC1T45DBVR",
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf",
+    "note": "VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.",
+    "dnp": false
+  },
+  {
+    "ref": "C84",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C85",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "U6",
+    "value": "SN74LVC1T45DBVR",
+    "pins": [
+      [
+        "1",
+        "VCCA",
+        "power_in"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "A",
+        "bidirectional"
+      ],
+      [
+        "4",
+        "B",
+        "bidirectional"
+      ],
+      [
+        "5",
+        "DIR",
+        "input"
+      ],
+      [
+        "6",
+        "VCCB",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND",
+      "3": "UART_RX",
+      "4": "ADAPTER_TX",
+      "5": "GND",
+      "6": "UART_ADAPTER_3V3"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "SN74LVC1T45DBVR",
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf",
+    "note": "VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.",
+    "dnp": false
+  },
+  {
+    "ref": "C86",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C87",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "J3",
+    "value": "SERVICE J3",
+    "pins": [
+      [
+        "1",
+        "GND",
+        "passive"
+      ],
+      [
+        "2",
+        "ADAPTER_3V3_IN",
+        "passive"
+      ],
+      [
+        "3",
+        "TO_ADAPTER_RX",
+        "passive"
+      ],
+      [
+        "4",
+        "FROM_ADAPTER_TX",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND",
+      "2": "UART_ADAPTER_3V3",
+      "3": "ADAPTER_RX",
+      "4": "ADAPTER_TX"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
+    "dnp": false
+  },
+  {
+    "ref": "R26",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R27",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "ADAPTER_TX"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R28",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "UART_RX"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R29",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "USB1_ID"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "U7",
+    "value": "TPS2051BD",
+    "pins": [
+      [
+        "1",
+        "GND",
+        "power_in"
+      ],
+      [
+        "2",
+        "IN",
+        "power_in"
+      ],
+      [
+        "3",
+        "IN",
+        "power_in"
+      ],
+      [
+        "4",
+        "EN",
+        "input"
+      ],
+      [
+        "5",
+        "OC_N",
+        "open_collector"
+      ],
+      [
+        "6",
+        "OUT",
+        "power_out"
+      ],
+      [
+        "7",
+        "OUT",
+        "passive"
+      ],
+      [
+        "8",
+        "OUT",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND",
+      "2": "5V",
+      "3": "5V",
+      "4": "3V3",
+      "5": "USB_OC_N",
+      "6": "USB_VBUS",
+      "7": "USB_VBUS",
+      "8": "USB_VBUS"
+    },
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "mpn": "TPS2051BD",
+    "source": "https://www.ti.com/lit/ds/symlink/tps2051b.pdf",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C88",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "C89",
+    "value": "150u / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_VBUS",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:CP_Elec_6.3x5.8",
+    "mpn": "EEEFT1C151AP",
+    "source": "https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFT1C151AP",
+    "note": "Polarized: pin 1 positive, pin 2 GND; 6.3mm diameter, 5.8mm height.",
+    "dnp": false
+  },
+  {
+    "ref": "C90",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_VBUS",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "R30",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "USB_OC_N"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false
+  },
+  {
+    "ref": "U8",
+    "value": "USBLC6-2SC6",
+    "pins": [
+      [
+        "1",
+        "IO1",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "IO2",
+        "passive"
+      ],
+      [
+        "4",
+        "IO2",
+        "passive"
+      ],
+      [
+        "5",
+        "VBUS",
+        "passive"
+      ],
+      [
+        "6",
+        "IO1",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_DM",
+      "2": "GND",
+      "3": "USB_DP",
+      "4": "USB_DP",
+      "5": "USB_VBUS",
+      "6": "USB_DM"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "USBLC6-2SC6",
+    "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "note": "USB2.0 high-speed rated by ST; 3.5pF max. Verify complete channel in layout.",
+    "dnp": false
+  },
+  {
+    "ref": "J4",
+    "value": "USB-A HOST",
+    "pins": [
+      [
+        "1",
+        "VBUS",
+        "passive"
+      ],
+      [
+        "2",
+        "D-",
+        "passive"
+      ],
+      [
+        "3",
+        "D+",
+        "passive"
+      ],
+      [
+        "4",
+        "GND",
+        "passive"
+      ],
+      [
+        "SH",
+        "SHIELD",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "USB_VBUS",
+      "2": "USB_DM",
+      "3": "USB_DP",
+      "4": "GND",
+      "SH": "GND"
+    },
+    "footprint": "Connector_USB:USB_A_Molex_67643_Horizontal",
+    "mpn": "67643-3910",
+    "source": "",
+    "note": "Host-only; no PC-to-PC A-A cable. Shield grounded at connector.",
+    "dnp": false
+  },
+  {
+    "ref": "J7",
+    "value": "SERVICE J7",
+    "pins": [
+      [
+        "1",
+        "VTREF_ONLY",
+        "passive"
+      ],
+      [
+        "2",
+        "SWCLK",
+        "passive"
+      ],
+      [
+        "3",
+        "GND",
+        "passive"
+      ],
+      [
+        "4",
+        "SWDIO",
+        "passive"
+      ],
+      [
+        "5",
+        "RESET_N",
+        "passive"
+      ],
+      [
+        "6",
+        "GND",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "3V3",
+      "2": "SWCLK",
+      "3": "GND",
+      "4": "SWDIO",
+      "5": "RESET_N",
+      "6": "GND"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
+    "dnp": false
+  },
+  {
+    "ref": "U9",
+    "value": "USBLC6-2SC6",
+    "pins": [
+      [
+        "1",
+        "IO1",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "IO2",
+        "passive"
+      ],
+      [
+        "4",
+        "IO2",
+        "passive"
+      ],
+      [
+        "5",
+        "VDD",
+        "passive"
+      ],
+      [
+        "6",
+        "IO1",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SD_D0",
+      "2": "GND",
+      "3": "SD_D1",
+      "4": "SD_D1",
+      "5": "3V3",
+      "6": "SD_D0"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "USBLC6-2SC6",
+    "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
+    "dnp": false
+  },
+  {
+    "ref": "U10",
+    "value": "USBLC6-2SC6",
+    "pins": [
+      [
+        "1",
+        "IO1",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "IO2",
+        "passive"
+      ],
+      [
+        "4",
+        "IO2",
+        "passive"
+      ],
+      [
+        "5",
+        "VDD",
+        "passive"
+      ],
+      [
+        "6",
+        "IO1",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SD_D2",
+      "2": "GND",
+      "3": "SD_D3",
+      "4": "SD_D3",
+      "5": "3V3",
+      "6": "SD_D2"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "USBLC6-2SC6",
+    "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
+    "dnp": false
+  },
+  {
+    "ref": "U11",
+    "value": "USBLC6-2SC6",
+    "pins": [
+      [
+        "1",
+        "IO1",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "power_in"
+      ],
+      [
+        "3",
+        "IO2",
+        "passive"
+      ],
+      [
+        "4",
+        "IO2",
+        "passive"
+      ],
+      [
+        "5",
+        "VDD",
+        "passive"
+      ],
+      [
+        "6",
+        "IO1",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SD_CLK_CARD",
+      "2": "GND",
+      "3": "SD_CMD",
+      "4": "SD_CMD",
+      "5": "3V3",
+      "6": "SD_CLK_CARD"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "USBLC6-2SC6",
+    "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
+    "dnp": false
+  },
+  {
+    "ref": "TP23",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "TP24",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "TP25",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "TP26",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "TP27",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "TP28",
+    "value": "GND",
+    "pins": [
+      [
+        "1",
+        "~",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "source": "",
+    "note": "Top-side probe access, no via in test land.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG1",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG2",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "5V"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG3",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "AO_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG4",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "A_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG5",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "CORE_0V9"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG6",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC09_VIN"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG7",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DCDC15_VIN"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG8",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_K_1V5"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG9",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG10",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PHY_1V5"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG11",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "DDR_PLL_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG12",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "EST_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG13",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "GND"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG14",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "HDMI_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG15",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG16",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "MIPI_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG17",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "PERIPH_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG18",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG19",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "PLL_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG20",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "STH_1V25"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG21",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  },
+  {
+    "ref": "#FLG22",
+    "value": "PWR_FLAG",
+    "pins": [
+      [
+        "1",
+        "pwr",
+        "power_out"
+      ]
+    ],
+    "nets": {
+      "1": "USB_3V3"
+    },
+    "footprint": "",
+    "mpn": "",
+    "source": "",
+    "note": "Source assertion at connector / regulator / passive filter; see power tree.",
+    "dnp": false
+  }
+]
