@@ -1,0 +1,146 @@
+{
+  "project_root": "/home/zk47/Project/4.sp7021",
+  "inherited_git_root": "/home/zk47",
+  "repositories": [
+    {
+      "path": "2.Tool/KiCadRoutingTools",
+      "root": "/home/zk47/Project/4.sp7021/2.Tool/KiCadRoutingTools",
+      "head": "e8c72feefdf999e3c15a6dae85e56df3fa98ac63",
+      "status": "",
+      "remotes": "origin\thttps://github.com/drandyhaas/KiCadRoutingTools.git (fetch)\norigin\thttps://github.com/drandyhaas/KiCadRoutingTools.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021",
+      "head": "11ed99f288f5637c54ee3bcce392dd076a616667",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/SP7021.git (fetch)\norigin\thttps://github.com/sunplus-plus1/SP7021.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/boot/draminit",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/boot/draminit",
+      "head": "04a3a5e2903e5b21d13de08dc7b5933330ac08b2",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/draminit.git (fetch)\norigin\thttps://github.com/sunplus-plus1/draminit.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/boot/trusted-firmware-a",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/boot/trusted-firmware-a",
+      "head": "82aef175fcce32dc62c3fd757965409bec2247f1",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/trusted-firmware.git (fetch)\norigin\thttps://github.com/sunplus-plus1/trusted-firmware.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/boot/uboot",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/boot/uboot",
+      "head": "97a7586fb1e626caf524c2f8495fb56b5f18161d",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/u-boot.git (fetch)\norigin\thttps://github.com/sunplus-plus1/u-boot.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/boot/xboot",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/boot/xboot",
+      "head": "0405123ed31a037574b009b74446beb741204f02",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/x-boot.git (fetch)\norigin\thttps://github.com/sunplus-plus1/x-boot.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/build",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/build",
+      "head": "9a15f477f3c2cdffcaf9b7220c810771a85e178d",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/build.git (fetch)\norigin\thttps://github.com/sunplus-plus1/build.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/firmware/arduino_core_sunplus",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/firmware/arduino_core_sunplus",
+      "head": "e47f7b37a41321ab83f07ecf5f540ad9ff6da39b",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/arduino_core_sunplus.git (fetch)\norigin\thttps://github.com/sunplus-plus1/arduino_core_sunplus.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/firmware/iop",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/firmware/iop",
+      "head": "621fc23a770839174f6836f33f2d2295b336312b",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/iop.git (fetch)\norigin\thttps://github.com/sunplus-plus1/iop.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/freertos",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/freertos",
+      "head": "af52b91023014e06709ae90e21ec3f1f87685b8b",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/freertos (fetch)\norigin\thttps://github.com/sunplus-plus1/freertos (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/ipack",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/ipack",
+      "head": "36322068309bff6b8c1b1ed8e9821c54c33c4ab3",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/ipack.git (fetch)\norigin\thttps://github.com/sunplus-plus1/ipack.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/linux/kernel",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/linux/kernel",
+      "head": "1adee32390473cd078b6e29a2871175c04a83c1a",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/linux.git (fetch)\norigin\thttps://github.com/sunplus-plus1/linux.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/nonos/Achip-non-os",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/nonos/Achip-non-os",
+      "head": "fcf891b794970eeb2e82097e8d4c408bab094f05",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/Achip-non-os.git (fetch)\norigin\thttps://github.com/sunplus-plus1/Achip-non-os.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/nonos/Bchip-non-os",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/nonos/Bchip-non-os",
+      "head": "730b5ba271b8e3a3148fb1cce52bd73ef9d137cc",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/Bchip-non-os.git (fetch)\norigin\thttps://github.com/sunplus-plus1/Bchip-non-os.git (push)"
+    },
+    {
+      "path": "3.Repo/SP7021/optee",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/SP7021/optee",
+      "head": "a85b42444e8f91d1cd655edfd035872092970ccc",
+      "status": "",
+      "remotes": "origin\thttps://github.com/sunplus-plus1/optee.git (fetch)\norigin\thttps://github.com/sunplus-plus1/optee.git (push)"
+    },
+    {
+      "path": "3.Repo/meta-sunplus",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/meta-sunplus",
+      "head": "8e9d52495f68203cee6ded8dbc9707a6d523aa9e",
+      "status": "",
+      "remotes": "origin\thttps://github.com/tibbotech/meta-sunplus.git (fetch)\norigin\thttps://github.com/tibbotech/meta-sunplus.git (push)"
+    },
+    {
+      "path": "3.Repo/repo-manifests",
+      "root": "/home/zk47/Project/4.sp7021/3.Repo/repo-manifests",
+      "head": "8c7b5caba8b1bc1e22f0af9be3fb82c4600dcdca",
+      "status": "",
+      "remotes": "origin\thttps://github.com/tibbotech/repo-manifests.git (fetch)\norigin\thttps://github.com/tibbotech/repo-manifests.git (push)"
+    },
+    {
+      "path": "5.Design/SP7021_KICAD",
+      "root": "/home/zk47/Project/4.sp7021/5.Design/SP7021_KICAD",
+      "head": "8fdd988291f8217f3d4020830e438e13bb8b4861",
+      "status": "",
+      "remotes": "origin\thttps://github.com/ccadic/SP7021_KICAD.git (fetch)\norigin\thttps://github.com/ccadic/SP7021_KICAD.git (push)"
+    },
+    {
+      "path": "5.Design/kicad-happy",
+      "root": "/home/zk47/Project/4.sp7021/5.Design/kicad-happy",
+      "head": "fc94a3dc74628e54e193b25670a23b4ee4a75930",
+      "status": "",
+      "remotes": "origin\thttps://github.com/aklofas/kicad-happy.git (fetch)\norigin\thttps://github.com/aklofas/kicad-happy.git (push)"
+    },
+    {
+      "path": "5.Design/sp7021/.history",
+      "root": "/home/zk47/Project/4.sp7021/5.Design/sp7021/.history",
+      "head": "e5c2d2a698ac522fdaaa3f5019f5f247f8b26066",
+      "status": "D sp7021.kicad_pcb\n D sp7021.kicad_pro\n D sp7021.kicad_sch",
+      "remotes": ""
+    }
+  ]
+}

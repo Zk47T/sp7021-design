@@ -1,0 +1,27 @@
+{
+  "commit": "ddb50d58ee013903c11cb9a8f066cfe0b845b842",
+  "truncated": false,
+  "paths": [
+    "dts/upstream/Bindings/arm/sunplus,sp7021.yaml",
+    "dts/upstream/Bindings/clock/sunplus,sp7021-clkc.yaml",
+    "dts/upstream/Bindings/interrupt-controller/sunplus,sp7021-intc.yaml",
+    "dts/upstream/Bindings/mmc/sunplus,mmc.yaml",
+    "dts/upstream/Bindings/net/sunplus,sp7021-emac.yaml",
+    "dts/upstream/Bindings/nvmem/sunplus,sp7021-ocotp.yaml",
+    "dts/upstream/Bindings/phy/sunplus,sp7021-usb2-phy.yaml",
+    "dts/upstream/Bindings/pinctrl/sunplus,sp7021-pinctrl.yaml",
+    "dts/upstream/Bindings/pwm/sunplus,sp7021-pwm.yaml",
+    "dts/upstream/Bindings/reset/sunplus,reset.yaml",
+    "dts/upstream/Bindings/rtc/sunplus,sp7021-rtc.yaml",
+    "dts/upstream/Bindings/serial/sunplus,sp7021-uart.yaml",
+    "dts/upstream/Bindings/spi/spi-sunplus-sp7021.yaml",
+    "dts/upstream/Bindings/watchdog/sunplus,sp7021-wdt.yaml",
+    "dts/upstream/include/dt-bindings/clock/sunplus,sp7021-clkc.h",
+    "dts/upstream/include/dt-bindings/pinctrl/sppctl-sp7021.h",
+    "dts/upstream/include/dt-bindings/reset/sunplus,sp7021-reset.h",
+    "dts/upstream/src/arm/sunplus",
+    "dts/upstream/src/arm/sunplus/sunplus-sp7021-achip.dtsi",
+    "dts/upstream/src/arm/sunplus/sunplus-sp7021-demo-v3.dts",
+    "dts/upstream/src/arm/sunplus/sunplus-sp7021.dtsi"
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "drivers/usb/gadget/udc/Kconfig",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/drivers/usb/gadget/udc/Kconfig",
+    "sha256": "82098e62a2a0c9f0fc10f9a53146ae2e363f6874710aa6677abd54c08484f790"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "drivers/mmc/host/sunplus-mmc.c",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/drivers/mmc/host/sunplus-mmc.c",
+    "sha256": "ff383c810caeed8bc8b4e320bbd5a3e122644557b53410858f6e058828c0087c"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "drivers/mmc/host/Kconfig",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/drivers/mmc/host/Kconfig",
+    "sha256": "310dd53b36afdf448c827c1b095a2ee8feabe9e71d0abd12f34ba958ce3f2865"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "Documentation/devicetree/bindings/mmc/sunplus,mmc.yaml",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/Documentation/devicetree/bindings/mmc/sunplus,mmc.yaml",
+    "sha256": "3057ff55cb6e01b8851ae96ca4d38ea52d03be644e5868f5120126ae3b05d215"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "arch/arm/boot/dts/sunplus/sunplus-sp7021.dtsi",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/arch/arm/boot/dts/sunplus/sunplus-sp7021.dtsi",
+    "sha256": "638d923ecfd24d5ca72cb5264eee0b27e678a58f6cd6f35da4698b83831cb65d"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "arch/arm/boot/dts/sunplus/sunplus-sp7021-demo-v3.dts",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/arch/arm/boot/dts/sunplus/sunplus-sp7021-demo-v3.dts",
+    "sha256": "4eae85c971b14afc6fcf29ef73390163e2c280f593d1b13d9d3f32bcc976906e"
+  },
+  {
+    "repo": "torvalds/linux",
+    "commit": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "path": "arch/arm/boot/dts/sunplus/sunplus-sp7021-achip.dtsi",
+    "url": "https://github.com/torvalds/linux/blob/07aa4b02beee4a457f4d96b3a26d1a51faa2538f/arch/arm/boot/dts/sunplus/sunplus-sp7021-achip.dtsi",
+    "sha256": "92e2cfd37ba33adc64c514a2f6c49fe14c09e43d9ba2e1a62af8ef4f45528c60"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "README.md",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/README.md",
+    "sha256": "cdc80d70fbda25ca6c641fa91019a58df4d235b50863a951114b2d4ff50393e6"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "recipes-kernel/linux/linux-sp_6.12.bb",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/recipes-kernel/linux/linux-sp_6.12.bb",
+    "sha256": "baf101f82e6a50223047ebde449e16dd27a12a872f9d4895cb3312810c622eae"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "recipes-kernel/linux/linux-sp_6.12.bbappend",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/recipes-kernel/linux/linux-sp_6.12.bbappend",
+    "sha256": "947a43d8acddde3f9a2c610eb1a964b101a05d42ce9e2af8b89172ac73cc6e68"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "recipes-kernel/linux/linux-sp-6.x.inc",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/recipes-kernel/linux/linux-sp-6.x.inc",
+    "sha256": "df4a913e3e003166faab2730e0de807aa89a41705f30b60c16cdd88f56b7839c"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "conf/layer.conf",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/conf/layer.conf",
+    "sha256": "80d300dbfe86af6cffeb8d8ff4ca69892b88c2885533dde7e7a480de040d7dea"
+  },
+  {
+    "repo": "tibbotech/meta-sunplus",
+    "commit": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "path": "conf/machine/sp7021.conf",
+    "url": "https://github.com/tibbotech/meta-sunplus/blob/874c60059c1452f7bf596e8c1a3c590633cc5d93/conf/machine/sp7021.conf",
+    "sha256": "3b4a5699fbcf52813f96284d60f6fe69cfd854322e354efa95762bb3f0738f9a"
+  }
+]

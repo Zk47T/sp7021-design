@@ -1,0 +1,154 @@
+# SP7021 Documentation — Page Index
+
+Local mirror of the Sunplus Confluence space **SP7021 Released Document** (key `doc`). 146 pages.
+
+Hierarchy is curated: the numbered register chapters (6–31) are grouped under **SP7021 Registers and the Technical Manual** in order. Each entry links to that page's readable Markdown (`page.md`); raw HTML, images (`media/`) and file attachments (`files/`) sit beside it.
+
+> Prefer one document? See the compiled **[manual/manual.pdf](manual/manual.pdf)** (whole space in a single searchable PDF, same hierarchy).
+
+- [SP7021 Datasheet Main Page](pages/000_sp7021-datasheet-main-page/page.md)  _( 6 img )_
+  - [SP7021 Datasheet](pages/001_sp7021-datasheet/page.md)  _( 1 file )_
+    - [1. Overview](pages/003_1-overview/page.md)  _( 1 img )_
+    - [2. Features](pages/004_2-features/page.md)
+    - [3. Diagrams](pages/008_3-diagrams/page.md)  _( 2 img )_
+    - [4. Pin Description](pages/009_4-pin-description/page.md)  _( 6 img )_
+    - [5. Pin Multiplex Function](pages/005_5-pin-multiplex-function/page.md)  _( 2 img )_
+    - [7. SP7021 Reference Circuit](pages/002_7-sp7021-reference-circuit/page.md)  _( 38 img )_
+    - [8.	Electrical Characteristics](pages/006_8-electrical-characteristics/page.md)  _( 14 img )_
+    - [9. Power On/Down Reset Sequence](pages/007_9-power-ondown-reset-sequence/page.md)  _( 5 img )_
+    - [10. Physical Dimension](pages/010_10-physical-dimension/page.md)  _( 9 img )_
+  - [SP7021 Application Note](pages/011_sp7021-application-note/page.md)  _( 1 img )_
+    - [OTP Tool user guide](pages/012_otp-tool-user-guide/page.md)  _( 13 img, 1 file )_
+    - [Secure Boot User Guide](pages/013_secure-boot-user-guide/page.md)  _( 13 img )_
+    - [Opencv +QT+GTK compile](pages/014_opencv-qtgtk-compile/page.md)  _( 5 img )_
+    - [Sdcard boot user guide](pages/015_sdcard-boot-user-guide/page.md)  _( 38 img )_
+    - [Selection of boot devices of SP7021](pages/016_selection-of-boot-devices-of-sp7021/page.md)  _( 11 img )_
+    - [How to build and install SP7021 Linux image to run Raspbian on SD card](pages/017_how-to-build-and-install-sp7021-linux-image-to-run-raspbian/page.md)  _( 34 img, 1 file )_
+    - [How to setup to mount/unmount USB drives automatically on SP7021](pages/018_how-to-setup-to-mountunmount-usb-drives-automatically-on-sp7/page.md)  _( 1 file )_
+    - [Install Sunplus RTL8189ETV WiFi module on SP7021 demo board V2](pages/019_install-sunplus-rtl8189etv-wifi-module-on-sp7021-demo-board/page.md)  _( 40 img )_
+    - [Layout of storage devices and ISPBOOOT.BIN of SP7021](pages/020_layout-of-storage-devices-and-ispboootbin-of-sp7021/page.md)  _( 2 files )_
+    - [How to setup and enable TPM of SP7021 demo board V3](pages/021_how-to-setup-and-enable-tpm-of-sp7021-demo-board-v3/page.md)  _( 16 img )_
+    - [How to setup operation modes of Ethernet of SP7021](pages/022_how-to-setup-operation-modes-of-ethernet-of-sp7021/page.md)  _( 16 img )_
+    - [Setup system-LED of SP7021 demo board V3 to heartbeat-trigger mode](pages/023_setup-system-led-of-sp7021-demo-board-v3-to-heartbeat-trigge/page.md)  _( 9 img )_
+    - [Install Edimax EW-7611ULB WiFi/Bluetooth USB Dongle on SP7021 Demo Board](pages/024_install-edimax-ew-7611ulb-wifibluetooth-usb-dongle-on-sp7021/page.md)  _( 26 img )_
+    - [Build Chocolate Doom on Raspbian for SP7021 Platforms](pages/025_build-chocolate-doom-on-raspbian-for-sp7021-platforms/page.md)  _( 30 img )_
+    - [Install Sunplus WiFi & BT module (AP6256) on SP7021 demo board V3](pages/026_install-sunplus-wifi-bt-module-ap6256-on-sp7021-demo-board-v/page.md)  _( 26 img, 1 file )_
+    - [Install video sensor OV5647 module on SP7021 demo board V3](pages/027_install-video-sensor-ov5647-module-on-sp7021-demo-board-v3/page.md)  _( 13 img )_
+    - [Install BOSCH digital pressure sensor BMP280 on SP7021 demo board V3](pages/028_install-bosch-digital-pressure-sensor-bmp280-on-sp7021-demo/page.md)  _( 25 img )_
+    - [Install Analog Devices 3-axis digital accelerometer ADXL345 on SP7021 demo board V3](pages/029_install-analog-devices-3-axis-digital-accelerometer-adxl345/page.md)  _( 42 img )_
+    - [How to use I/O processor (8051) of SP7021](pages/030_how-to-use-io-processor-8051-of-sp7021/page.md)  _( 23 img, 5 files )_
+    - [How to install GRUB 2 on SP7021 platforms](pages/031_how-to-install-grub-2-on-sp7021-platforms/page.md)  _( 17 img, 3 files )_
+    - [How to build SP7021 Linux image for booting from SD card](pages/032_how-to-build-sp7021-linux-image-for-booting-from-sd-card/page.md)  _( 19 img )_
+    - [How to boot SP7021 Linux from TFTP server](pages/033_how-to-boot-sp7021-linux-from-tftp-server/page.md)  _( 21 img )_
+    - [How to build SP7021 Linux image for booting from SPI-NAND flash](pages/034_how-to-build-sp7021-linux-image-for-booting-from-spi-nand-fl/page.md)  _( 17 img )_
+    - [How to build SP7021 Linux image for booting from SPI-NOR flash](pages/035_how-to-build-sp7021-linux-image-for-booting-from-spi-nor-fla/page.md)  _( 28 img )_
+    - [How to build SP7021 Linux image for booting from eMMC device](pages/036_how-to-build-sp7021-linux-image-for-booting-from-emmc-device/page.md)  _( 17 img )_
+    - [Measuring temperature and current of SP7021 for many cases](pages/037_measuring-temperature-and-current-of-sp7021-for-many-cases/page.md)  _( 3 img )_
+    - [How to build SP7021 Linux image for booting from an USB flash drive](pages/038_how-to-build-sp7021-linux-image-for-booting-from-an-usb-flas/page.md)  _( 11 img )_
+    - [How to setup and use RS-485 interfaces on SP7021 BPi-F2P board of Banana Pi](pages/039_how-to-setup-and-use-rs-485-interfaces-on-sp7021-bpi-f2p-boa/page.md)  _( 15 img )_
+    - [How to setup and use RS-232 interface on SP7021 BPi-F2P board of Banana Pi](pages/040_how-to-setup-and-use-rs-232-interface-on-sp7021-bpi-f2p-boar/page.md)  _( 11 img )_
+    - [How to install and use the linux virtual machine image](pages/041_how-to-install-and-use-the-linux-virtual-machine-image/page.md)  _( 13 img )_
+    - [How to setup and use PWM on SP7021 demo board V3](pages/042_how-to-setup-and-use-pwm-on-sp7021-demo-board-v3/page.md)  _( 11 img )_
+    - [How to build and install SP7021 Linux image to run Raspbian on eMMC](pages/043_how-to-build-and-install-sp7021-linux-image-to-run-raspbian/page.md)  _( 8 img )_
+    - [Porting siemens jailhouse to SP7021](pages/044_porting-siemens-jailhouse-to-sp7021/page.md)  _( 3 img )_
+    - [Transplant Opencv to SP7021+Raspbian](pages/045_transplant-opencv-to-sp7021raspbian/page.md)
+    - [How to configure SP7021 board as an USB mass storage device](pages/046_how-to-configure-sp7021-board-as-an-usb-mass-storage-device/page.md)  _( 12 img )_
+    - [How to install and boot SP7021 Linux from NFS server](pages/047_how-to-install-and-boot-sp7021-linux-from-nfs-server/page.md)  _( 14 img )_
+    - [How to mount network file system (NFS) on SP7021](pages/048_how-to-mount-network-file-system-nfs-on-sp7021/page.md)
+    - [Install SPI CAN bus module MCP2515 on SP7021 demo board V3](pages/049_install-spi-can-bus-module-mcp2515-on-sp7021-demo-board-v3/page.md)  _( 31 img )_
+    - [How to enable USB keyboard and video console (HDMI display) of U-Boot](pages/050_how-to-enable-usb-keyboard-and-video-console-hdmi-display-of/page.md)  _( 9 img, 1 file )_
+    - [Install Honeywell 3-axis digital compass IC HMC5883L on SP7021 BPI-F2S board](pages/051_install-honeywell-3-axis-digital-compass-ic-hmc5883l-on-sp70/page.md)  _( 31 img )_
+    - [How to connect to SP7021 boards using VNC server](pages/052_how-to-connect-to-sp7021-boards-using-vnc-server/page.md)  _( 5 img )_
+    - [Install Rohm digital ambient light sensor IC BH1750 on SP7021 BPI-F2S board](pages/053_install-rohm-digital-ambient-light-sensor-ic-bh1750-on-sp702/page.md)  _( 23 img )_
+    - [How to connect to SP7021 boards using X server](pages/054_how-to-connect-to-sp7021-boards-using-x-server/page.md)  _( 30 img )_
+    - [How to setup logo of U-Boot on SP7021 platform](pages/055_how-to-setup-logo-of-u-boot-on-sp7021-platform/page.md)  _( 10 img )_
+    - [How to setup pins of SP7021 in device-tree source](pages/056_how-to-setup-pins-of-sp7021-in-device-tree-source/page.md)
+    - [How to compile the code for ARM926](pages/057_how-to-compile-the-code-for-arm926/page.md)
+    - [How to enable USB audio device with SP7021 boards](pages/058_how-to-enable-usb-audio-device-with-sp7021-boards/page.md)  _( 8 img )_
+    - [How to enable and use watchdog of SP7021](pages/059_how-to-enable-and-use-watchdog-of-sp7021/page.md)  _( 3 img )_
+    - [Install Realtek 802.11n (RTL8188E) WiFi USB dongle on SP7021 demo board](pages/060_install-realtek-80211n-rtl8188e-wifi-usb-dongle-on-sp7021-de/page.md)  _( 29 img )_
+    - [How to setup and use HDMI Type TFT-LCD on SP7021 EV Board](pages/061_how-to-setup-and-use-hdmi-type-tft-lcd-on-sp7021-ev-board/page.md)  _( 28 img )_
+    - [How to setup and use LVDS Type TFT-LCD on SP7021 EV Board](pages/062_how-to-setup-and-use-lvds-type-tft-lcd-on-sp7021-ev-board/page.md)  _( 7 img, 2 files )_
+    - [How to setup and use TTL Type TFT-LCD on SP7021 EV Board](pages/063_how-to-setup-and-use-ttl-type-tft-lcd-on-sp7021-ev-board/page.md)  _( 13 img, 1 file )_
+    - [How to complie ARM926 Arduino Framework](pages/064_how-to-complie-arm926-arduino-framework/page.md)  _( 3 img )_
+    - [Use DMABUF memory method to operate a MIPI device](pages/065_use-dmabuf-memory-method-to-operate-a-mipi-device/page.md)
+    - [Create Linux kernel headers of SP7021](pages/066_create-linux-kernel-headers-of-sp7021/page.md)  _( 4 img )_
+    - [How to use wiringPi function in SP7021 platform](pages/067_how-to-use-wiringpi-function-in-sp7021-platform/page.md)  _( 7 img )_
+    - [How to build Advancemame/Dgen/Dosbox](pages/068_how-to-build-advancemamedgendosbox/page.md)  _( 4 img )_
+    - [SP7021 SimpleFOC](pages/069_sp7021-simplefoc/page.md)  _( 17 img, 2 files )_
+  - [SP7021 Board Support Package](pages/070_sp7021-board-support-package/page.md)
+    - [Peripheral Component Support List](pages/071_peripheral-component-support-list/page.md)  _( 2 img, 2 files )_
+    - [Hardware Development Board Introduce](pages/072_hardware-development-board-introduce/page.md)
+      - [Demo Board](pages/073_demo-board/page.md)
+        - [SP7021 Schematic](pages/074_sp7021-schematic/page.md)  _( 3 files )_
+      - [Evaluation Board](pages/075_evaluation-board/page.md)
+        - [EVB User Guide](pages/076_evb-user-guide/page.md)  _( 2 img, 2 files )_
+      - [SP7021 on Tibbo Project System](pages/077_sp7021-on-tibbo-project-system/page.md)  _( 3 img )_
+      - [SP7021 on Banana-Pi F2S/F2P board](pages/078_sp7021-on-banana-pi-f2sf2p-board/page.md)  _( 2 img )_
+  - [SP7021 Software UserGuide](pages/079_sp7021-software-userguide/page.md)  _( 2 img )_
+    - [1. GENERAL INTRODUCTION](pages/081_1-general-introduction/page.md)
+    - [2. HOW TO GET SOURCE FILE AND IMAGE](pages/088_2-how-to-get-source-file-and-image/page.md)  _( 34 img )_
+    - [3. CONFIGURATION](pages/082_3-configuration/page.md)  _( 1 img )_
+    - [4. HOW TO ENABLE DRIVER](pages/083_4-how-to-enable-driver/page.md)  _( 2 img )_
+    - [5. EXAMPLE CODE OF MODULE USAGE BY USER LAYER](pages/087_5-example-code-of-module-usage-by-user-layer/page.md)
+    - [6. OPEN SOURCE APPLICATION AND HOW TO CROSS COMPILE AND INSTALL](pages/084_6-open-source-application-and-how-to-cross-compile-and-insta/page.md)  _( 1 img )_
+    - [7. DISCLAIMER](pages/085_7-disclaimer/page.md)
+    - [8. REVISION HISTORY](pages/086_8-revision-history/page.md)
+    - [SP7021 Linux Architecture](pages/080_sp7021-linux-architecture/page.md)  _( 4 img )_
+    - [Linux Drivers Submitted to Main-line](pages/089_linux-drivers-submitted-to-main-line/page.md)
+  - [File lists](pages/112_file-lists/page.md)
+  - [Technical files](pages/113_technical-files/page.md)  _( 1 file )_
+  - [Purchasing Information](pages/115_purchasing-information/page.md)  _( 7 img )_
+    - [Product Life Cycle](pages/116_product-life-cycle/page.md)
+  - [SP7021 Quick Start](pages/117_sp7021-quick-start/page.md)  _( 3 img, 2 files )_
+  - [SP7021 AI Demo And Use Case](pages/118_sp7021-ai-demo-and-use-case/page.md)
+    - [Gesture Recognition](pages/119_gesture-recognition/page.md)  _( 6 img, 2 files )_
+    - [Face Tracking](pages/120_face-tracking/page.md)  _( 5 img, 2 files )_
+    - [ArmNN and TensorFlow base mnist-draw](pages/121_armnn-and-tensorflow-base-mnist-draw/page.md)  _( 1 img )_
+    - [ArmNN and TensorFlow Lite base mobilenet](pages/122_armnn-and-tensorflow-lite-base-mobilenet/page.md)  _( 2 img )_
+    - [Face tracking base on opencv and python](pages/123_face-tracking-base-on-opencv-and-python/page.md)  _( 1 img )_
+    - [Infrared Gesture Detection](pages/124_infrared-gesture-detection/page.md)  _( 19 img, 1 file )_
+    - [F2S Board SP7021 GPIO Control LED](pages/125_f2s-board-sp7021-gpio-control-led/page.md)  _( 3 img )_
+  - [20200826 Maker Workshop Slide](pages/126_20200826-maker-workshop-slide/page.md)  _( 8 files )_
+  - [FPGA INFORMATION](pages/127_fpga-information/page.md)
+  - [ArmNN examples](pages/128_armnn-examples/page.md)
+    - [Caffe](pages/129_caffe/page.md)
+      - [Deploy a Caffe MNIST model using the Arm NN SDK](pages/130_deploy-a-caffe-mnist-model-using-the-arm-nn-sdk/page.md)  _( 2 img )_
+      - [Deploy a Caffe Mobilenetv2 model on Arm NN](pages/131_deploy-a-caffe-mobilenetv2-model-on-arm-nn/page.md)  _( 2 img )_
+    - [Onnx](pages/132_onnx/page.md)
+      - [Deploy a Onnx MNIST model using the Arm NN SDK](pages/133_deploy-a-onnx-mnist-model-using-the-arm-nn-sdk/page.md)  _( 2 img )_
+    - [TensorflowLite](pages/134_tensorflowlite/page.md)
+      - [Deploy a TfLite Mobilenet quant model on Arm NN](pages/135_deploy-a-tflite-mobilenet-quant-model-on-arm-nn/page.md)  _( 2 img )_
+    - [Tensorflow](pages/136_tensorflow/page.md)
+      - [Deploy a TensorFlow MNIST model using the Arm NN SDK](pages/137_deploy-a-tensorflow-mnist-model-using-the-arm-nn-sdk/page.md)  _( 2 img )_
+    - [Apply ArmNN SDK Test example in SP7021](pages/138_apply-armnn-sdk-test-example-in-sp7021/page.md)  _( 20 img, 1 file )_
+  - [ArmNN test example apply in SP7021](pages/139_armnn-test-example-apply-in-sp7021/page.md)  _( 15 img )_
+- [6. Functional Description](pages/144_6-functional-description/page.md)  _( 5 img )_
+- [SP7021 Registers and the Technical Manual](pages/145_sp7021-registers-and-the-technical-manual/page.md)
+  - [6. Memory Map](pages/095_6-memory-map/page.md)
+  - [7. System Control](pages/111_7-system-control/page.md)  _( 22 img )_
+  - [8. Real Time Clock (RTC)](pages/090_8-real-time-clock-rtc/page.md)  _( 2 img )_
+  - [9. Interrupt Controller](pages/091_9-interrupt-controller/page.md)  _( 2 img )_
+  - [10. General Purpose Timers](pages/092_10-general-purpose-timers/page.md)  _( 10 img )_
+  - [11. Input Capture Module (ICM)](pages/093_11-input-capture-module-icm/page.md)  _( 10 img )_
+  - [12. Pulse Width Modulation (PWM)](pages/094_12-pulse-width-modulation-pwm/page.md)  _( 1 img )_
+  - [13. Universal Asynchronous Receiver Transmitter (UART)](pages/141_13-universal-asynchronous-receiver-transmitter-uart/page.md)  _( 20 img )_
+  - [14. Universal Serial Bus (USB)](pages/100_14-universal-serial-bus-usb/page.md)  _( 28 img )_
+  - [15. Ethernet Switch](pages/096_15-ethernet-switch/page.md)  _( 13 img )_
+  - [16. SDRAM](pages/098_16-sdram/page.md)  _( 2 img )_
+  - [17. SPI NOR](pages/097_17-spi-nor/page.md)  _( 4 img )_
+  - [18. SPI NAND](pages/099_18-spi-nand/page.md)  _( 4 img )_
+  - [19. MIPI CSI](pages/101_19-mipi-csi/page.md)  _( 4 img )_
+  - [20. HDMI TX](pages/102_20-hdmi-tx/page.md)  _( 6 img )_
+  - [21. DISPLAY](pages/103_21-display/page.md)  _( 7 img )_
+  - [22. CARD_CTL (eMMC, SD, SDIO)](pages/104_22-card-ctl-emmc-sd-sdio/page.md)  _( 10 img )_
+  - [23. BCH](pages/105_23-bch/page.md)  _( 5 img )_
+  - [24. SECURITY](pages/106_24-security/page.md)  _( 7 img )_
+  - [25. CBDMA](pages/107_25-cbdma/page.md)  _( 7 img )_
+  - [26. IOP8051](pages/108_26-iop8051/page.md)  _( 9 img, 1 file )_
+    - [8051 Development Tips](pages/109_8051-development-tips/page.md)  _( 25 img )_
+  - [27. FPGA Interface](pages/110_27-fpga-interface/page.md)  _( 2 img, 1 file )_
+  - [28. Audio](pages/114_28-audio/page.md)  _( 4 img )_
+  - [29. MailBox](pages/140_29-mailbox/page.md)  _( 5 img )_
+  - [30. Serial Peripheral Interface (SPI)](pages/142_30-serial-peripheral-interface-spi/page.md)  _( 26 img )_
+  - [31. Inter-Integrated Circuit (I2C)](pages/143_31-inter-integrated-circuit-i2c/page.md)  _( 12 img )_

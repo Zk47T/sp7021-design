@@ -1,0 +1,570 @@
+[
+  {
+    "path": "4.Docs/page/001_sp7021-datasheet/page.html",
+    "sha256": "d463c36640e56a4f2196fffcebd8f1d37edaabafea905f69973d905ba5a986e1"
+  },
+  {
+    "path": "4.Docs/page/001_sp7021-datasheet/page.md",
+    "sha256": "22d08faffd2bcd32fd47c18af3eb765fb67f4ee29dd7bd163176bbf4d46df8ea"
+  },
+  {
+    "path": "4.Docs/page/001_sp7021-datasheet/files/PLUS1 SP7021 Datasheet.pdf",
+    "sha256": "d67c027f995e6b9d04a1e2a36c2ee9237561033cd6d9ee5b5e3013bba4acfb6e"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/page.html",
+    "sha256": "5d63f428f74899c401eddbb59e0b3569837e9816b29974e944a5da1e3a749e9d"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/page.md",
+    "sha256": "35187b9ae37539edf2c22f5beaee413140c0872de587a01b6807274fbabd21c0"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-081855.png",
+    "sha256": "f25357c98ef9e5d68bb53a26fb3f7b2b651ff01022c03bf7f59ef0c4919e1c4f"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-084116.png",
+    "sha256": "ae4f8c2f84afed0bb7a62fdf3e0ba60a31fa0646a7db73ae8848cb1582e577c7"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-080735.png",
+    "sha256": "fd456cea9298e014541dd16678a823a5e238c658d4085029cb751513a542d35f"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-082650.png",
+    "sha256": "bbac58fe44878b479eef820d5d60a3454fd45f70e14d242f3148aa46e07984e3"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190605-091454.png",
+    "sha256": "87cc9d4c7d6fb86e7ffbee4bf42158e934b485b0fbac33c9c0252d2a65c74c2d"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-095613.png",
+    "sha256": "572044c16d688df9976090cfcd9b18a44795786b11cba32e694d0ca1d60b4c83"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-031431.png",
+    "sha256": "947eff95afd63dbb924fba39a9e62bd7c513993385807a0612950439c933e09a"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/SPI NOR X1.png",
+    "sha256": "57f4a0e3968d6a12e06dceb4c661eb9c9abac430432c704c3f13674d0c8a4f7d"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-091559.png",
+    "sha256": "92b2d8311c0d29c160782dc7baa7f9a1f8f26132fdb451fdd52853ee0e245190"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-084539.png",
+    "sha256": "5bbc230293421a6faadf6379b1604219bb7f2ffa71104109d927457e6482a849"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-070209.png",
+    "sha256": "d969e50f68f607f895bfc0ec5a7002410e147e7ccf139b2623a914c4a71f4dcc"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-093744.png",
+    "sha256": "448ee196e8b81eb9279b6c85d47f4bb37dd204dbef2703ccd6eede28abb076db"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-104854.png",
+    "sha256": "3645ad1ea4cade6166398d9b462da022b9fa593a88144e2862701a978b0eeb26"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-071700.png",
+    "sha256": "da35110f878e29ff61a41cc5831d0b6434f11b5e07dd1d85f6324e11cebb4fb1"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-070435.png",
+    "sha256": "efe660c186d791cd83e35ea5419672690970a127bb3ad404d7e60645df158aba"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-030231.png",
+    "sha256": "80cc7233cb65cbaeb667c47423d9d64d78d93fcf8015522eb9c885089550788d"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-052802.png",
+    "sha256": "f968c16e0b7787ce35636fc6c8991125eb77199d3d310b8bf44d74d54bfb4d41"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/SPI NAND 1.png",
+    "sha256": "6eb90b954e1d983a6f36a5a45d2d0f36829dfcd4b528a057cb10bd355c8a2957"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-035523.png",
+    "sha256": "75887a8bec033ddfecc483ae68af22bdd6cb11ce19852d74783a06fb213533d5"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-075528.png",
+    "sha256": "012647cc58178a1a8db0186ed3a104039b09e732f3e9f5cd783db11f5ff060dc"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/SDcard.png",
+    "sha256": "9c60317dde1b28eb3b07a62d0ba3b2fbd1d743580ad4cead9ac2c488b333b6c3"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-063809.png",
+    "sha256": "89bcc07226d02f3d72780050b32e7859793f844f1b0fd095e561de1ad3b18811"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-112704.png",
+    "sha256": "b69d62eea683e2b7df58f6ed1663e20d27cc5381e220e47bf7500d174fea50c5"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-073026.png",
+    "sha256": "67c82419374ccca996fc5b6ba8efbd054018ebb609c1e623957367ffd2bbfbb1"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190711-091602.png",
+    "sha256": "bf3a9a2854a5f75d44915c91377dd3f2bf8b54249e5b70044291acfda987f595"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20231225-164318.png",
+    "sha256": "2cdf1e7c27f44bc793891fc8673c8dd61ce6977277653aa0d6de5829e4f3b6fd"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190610-065748.png",
+    "sha256": "f9470d77590be8493ef9a066981bd912810d4285f1a0f17d0f89c2036c17eb6c"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-040507.png",
+    "sha256": "fed844b270162819c9e8c8dccf48ea9a24a03dc07e709c310ff485f48fb0785c"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-070320.png",
+    "sha256": "e2be1ec4563363f460f6f05bac0b2528d2180c08597b6cf18892f719c8e6ccc9"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190611-031838.png",
+    "sha256": "7a7c7360984548491e9d54f47b6672dff04ff727a4df209952bba0261b346d5c"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20191227-064241.png",
+    "sha256": "2321176e88464db104baa130949aa6638e038f73661149de3e3709f47ebd92cd"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20231226-020020.png",
+    "sha256": "7dffdb09fbd77b58701e1fc2ef67bd344aed7c5d5692bd8d1cee6c4f9ef0444f"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-095704.png",
+    "sha256": "b1952569764c9f3873abe4d5b2547dbecd942aabfc640f5f344d84ea17a7f5df"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190604-084711.png",
+    "sha256": "82019960e47bc120d53736b937564ab85195d2ea787af6e77bc228f3b8822518"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190612-011618.png",
+    "sha256": "3dc300ad1b1682b99444cba609b2102ba15bf5ef8df2f5d30cc27e5fe9d06930"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/image-20190610-074536.png",
+    "sha256": "42787ecb9560298a074c4538fe447e1b5208e126931c2863ed04046ee8b9b6aa"
+  },
+  {
+    "path": "4.Docs/page/002_7-sp7021-reference-circuit/media/UA2.png",
+    "sha256": "05855e9370b3e13b36743051a3392d21bfc37a63e798ffc611ee94884556f766"
+  },
+  {
+    "path": "4.Docs/page/004_2-features/page.html",
+    "sha256": "673d7e9a0fe5e8a152d6c9ca03a76ad3f1c8dc9929e07b06dd49223b513982e9"
+  },
+  {
+    "path": "4.Docs/page/004_2-features/page.md",
+    "sha256": "84d112e98ba0d514d2e456cc681416b94ccf1cafa54875238eda89762e2a9726"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/page.html",
+    "sha256": "11ae9b99b04d02504c7a22842e97f0fb02a0604d11f04e8294994903061d66e1"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/page.md",
+    "sha256": "c0356d1b50d42cd93c5e9cc8c8aa3e0667f531991afd387ac84f4f22d0483975"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-12.png",
+    "sha256": "3e5a0b9405da199d12cc977516a5fdf2be19d48191eec6b470d2e468748c37c1"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-8.png",
+    "sha256": "e124232d24447e14f9eae59e32ddd1389433ecca16ceb9bde857606acf6e4f96"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-9.png",
+    "sha256": "7d5295d27be8506f53cbf289a6f70eed1806443c6b7e638683d33882d5304193"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/image-20250606-072112.png",
+    "sha256": "6c2d3f43c04f4b4a8ac1419f842c4ca45c6aaff13183b43bbf98923a81dba661"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-6.png",
+    "sha256": "4e328e9ea69a07d8225924c51167d1a94b10ece9f1b817e551da577a4052dcd6"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-7.png",
+    "sha256": "2e3796719be05ad8ad22557c4382b48f2cfa7d1e204159f7fb0d33651e5a1a67"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-4.png",
+    "sha256": "d1837ebce23a901da1af18204a39c63f67f28c8327e6a9d689328cc4f5d69483"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-2.png",
+    "sha256": "f62769c0f2e31e5682d427908181b3abc297d55a4044086298905ab8bcc54489"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-3.png",
+    "sha256": "357d7b504d9afac58b1247f04db04f7edda70c4064735563ab9b024cd80939e9"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-11.png",
+    "sha256": "95225736fea41f2c50a96b53c27985fc6c66e31581c0ba6223e9a99ad6983579"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-10.png",
+    "sha256": "757b8d4a417cfcf0adbad229c1f710360956d21318a993d933d74e6f7799c4a6"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-1.png",
+    "sha256": "ba051efa13e1eca5652fc7e4e69ddb538f8684c39aa16b6d9d331decc9346709"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-5.png",
+    "sha256": "8444fb02880c76c84fac5624d79964debd73042e5256ee407c56a9c297eb484f"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/media/9-1-1.png",
+    "sha256": "f6be7cbb3dafc29161e2be9911892c59ccbd1748f45327ffb112c126c4823178"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/page.html",
+    "sha256": "f59bb7255b66829a59816d9f766f2aa30955bbf553ff95bdf604dbb2d36eabe4"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/page.md",
+    "sha256": "dbdda0493b3f7ae42f58804fe1d79899b095c339060640b1c6ed1a052e8c2c7c"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/media/10-2.png",
+    "sha256": "d0b527bd195ecc6e711051362bca95205b49108ef124311b86f9dfbeee5c2053"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/media/10-1.png",
+    "sha256": "4edb53ac4257205ee282ee0d22dce6fd468a6ebef9a9bc970d7799654b1b1b36"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/media/10-5.png",
+    "sha256": "5cf09bebcfd8c9e27cd03badd50a96cb6b5b4f8136d41f8a0b95f5f28e729442"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/media/10-4.png",
+    "sha256": "c49a27c7abee322243a8f53f3a1d98b28e772c8a81b055af59a7a4899d64cafa"
+  },
+  {
+    "path": "4.Docs/page/007_9-power-ondown-reset-sequence/media/10-3.png",
+    "sha256": "cb1412c85f0c78393ec1c4538946dd05818a11f41d6c1c04f0de3b160aee1f41"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/page.html",
+    "sha256": "ce7c4b429228387981fd69d72b5caa518f2e1de2a6f0fc77bb783aa3de3910eb"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/page.md",
+    "sha256": "55301ccede6ce2cdee2374f4602e741c49234946e9818b472f86a540fb59353d"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/chip pinout diff.png",
+    "sha256": "21a9b5390da665bdfadd4857bad511fbffbbef72a452ba3af1026f1a5c8ef220"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/pin.png",
+    "sha256": "968ed0816f73cb3b520a5358f5cd621826c300d54d6933f6149a1280fb7e1227"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/image-20190625-085818.png",
+    "sha256": "523def03398fed19b2b15fd1c434c916df3b2cca1247d2631015948934444a28"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/chip pinout figure.png",
+    "sha256": "2a66fc38a69e2650415bb06aa329e45d6dadb8795b4ae7d9c1a6ff5dc3c647b5"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/pin lable.png",
+    "sha256": "9233f0c8f1f4389bb076847484b1067861b8fa7f0e2b8778d6f71c4300828fed"
+  },
+  {
+    "path": "4.Docs/page/009_4-pin-description/media/image-20190625-085826.png",
+    "sha256": "1e33271278c7d5eeea14b770721b2bbdf965f87b608b4599c0a4b2a8f3724b92"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/page.html",
+    "sha256": "bb9639ec0049dde945ee3814436c4ab4ca1093a55772fe4a30e1e011fbb139f7"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/page.md",
+    "sha256": "1109f51f52c6c2375d1cb3c64a20f32ce1d369a44d8fb3333a4bba0ccf542da4"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/image-20190625-093830.png",
+    "sha256": "e1ef284b8a320f60d1500cfa14bb1301a14782f5196fe0a3cd30f118b255bebe"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/3.jpg",
+    "sha256": "d979654f167c6066ab0c36b36522debc8775ec6e213395cacadde4b9d9bddcd1"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/image-20190625-093815.png",
+    "sha256": "df22f5a57d4ea93731986b0d3ea87f94173122b7f292cdae12bdecd7ffed5342"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/image-20190625-093746.png",
+    "sha256": "348ae68598cee86eda806bcbc44f1268e4c012aa3cbb223917a72e1fa9044c22"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/image-20190625-093727.png",
+    "sha256": "1e5d56265ef7e5dbee3e9641f9bdacb6381161672cb41b50c9bc5e951cf0d04b"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/2.jpg",
+    "sha256": "b43a1ea295bcfa18524e60a81e398d23be9da9545a6146da097aa55488d172c0"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/1.jpg",
+    "sha256": "fc3971981db277e5f0aaa79ecee90686006ff516e5cdd6eb61df873f76c860c7"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/4.jpg",
+    "sha256": "7ea3e61584f72a8988f62714d7089c4ba599328f3ef97a87d85bd33b57c63545"
+  },
+  {
+    "path": "4.Docs/page/010_10-physical-dimension/media/image-20190625-093806.png",
+    "sha256": "e094eb2a55cade7189a435fde3fb1f35bfde7cdff3a23052b2dc1f552de8072b"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/page.html",
+    "sha256": "5f7644e83dd2d98843f42c2606e96a9d297f24e08b119d101021dfdceb9b4bfd"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/page.md",
+    "sha256": "15d32e023384da3e5012f67e1c26a90d6a044242870bf5b2351f0449d9c3fab9"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav3d98f0d066fc133dd3e0a37c91cc56f9.png",
+    "sha256": "1354c55ae8f8da9434d152df67110ced3796e82ae8e6fc4ed7fca6823f49bd0f"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102729.png",
+    "sha256": "2ad5721831def4885ab007a1d696c9ea436c3eebb8db91d2557e2ba2aa56f926"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-075832.png",
+    "sha256": "c140b1fe4930481a16418bda6a7305f66decd27fe77fe753aae6f2f4df867004"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddavbec592e22aad06867e604e026f0932cb.png",
+    "sha256": "c699d1bb341e6f7698a22c7928fbd2dd073979343990e52aaf7b782f7e78903c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-103743.png",
+    "sha256": "a8f491a9311ba7f9fcc9fbd1d1240dfd424f15d9717afb77a7204acbd3b0deec"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-103352.png",
+    "sha256": "3dc68af25f8a828d5686c1ce7ca18ab6015573a6d125de24aec98876e8c0edcb"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-071211.png",
+    "sha256": "2b0a96834796f362d7c82d9b1951c9d6449fb8a12bf427c0f7af1a7881f9a27b"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-080247.png",
+    "sha256": "e80a4fc2a55c16182b1fd500ce5a4673a6d1d4d94f51f795fb522cc06df47968"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102754.png",
+    "sha256": "ab05f9de4322e155a4edfabc00d2ae921aa1f11e71f07059845011cab0ef88eb"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190521-032349.png",
+    "sha256": "af76cd29616c38fae7f19296f9f9ec525aaf91a104f665c650269ee7f73bb57c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddavbd37c95d833c08fdf3124ea50b0004ae.png",
+    "sha256": "209f5a5a250d91dc4c751051e230d2120b869780f184f623db4239304d20be0c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddavbf0c629411d3603d2744aec47c91a431.png",
+    "sha256": "2ed480db3943365f142003ad698b43e33bfe86c78d22092d25be00a3fa2938d0"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102618.png",
+    "sha256": "55d3e39a7e5293eb788236ba66b1225c810f896f0c8137c0552c7968da094017"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav68311b8002607fd27062f86466ca465c.png",
+    "sha256": "255411c42d68094f68425170a460044850cb1200c7a54cf5a2c25b1680650f68"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102443.png",
+    "sha256": "6092f72166394c1a893071e4e1b65f7bd496601b90e8b8a5c636cd6e22c66867"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-084047.png",
+    "sha256": "fba9c3060de1f7df311af3824db961462166169a6d650b5ce5e34e4bdd111e5c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image2019-7-12_13-31-14.png",
+    "sha256": "0cd5c078d5592d1376d0fa58af10aa48b8ff3d7b6ddf3081b11672687697beb7"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190521-034105.png",
+    "sha256": "a42456bb48a5460d549d1ddd4cb38dd74ec528138075f0ef8b6a96e98cdbe98d"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102039.png",
+    "sha256": "ab18a690f532dc3079562f286cd41e47281a50719d1cb621f73c8bd857eebc3c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav46eca92e0bd51203424035b94ae8d182.png",
+    "sha256": "cc102dd7d8df85a859bfc3acb873df920beed622ddf7821202a0d1c90ce031da"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-082839.png",
+    "sha256": "a3e6711d188b3f89cccc2cca19fddc1dc2465219312203531ab0d398ccb90f34"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-072107.png",
+    "sha256": "799e47687c37a89be4ab074bf8722199df9d22cdbba7ef694ec69bb54e47996a"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-074719.png",
+    "sha256": "d1973a403ee437fdd6fbc5d9519b822b5829faf72ae219bdc437477c648fef15"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image2019-7-12_13-32-29.png",
+    "sha256": "0cd5c078d5592d1376d0fa58af10aa48b8ff3d7b6ddf3081b11672687697beb7"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-100221.png",
+    "sha256": "3c1ba714870eb0164d0f7c8ebd6216590ba7bfa8769b3349e213b592f68ccd25"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190521-025642.png",
+    "sha256": "8cbfb492f1f1463157a16dc2a31db0d4fe4a14ef29aa2868de823f8f726c53f4"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddave9821abd3a35f334622314a3b0f6ef22.png",
+    "sha256": "5d8e7f8e5495f111819fd317c355c221165961baa2c1af3fd67ebdf00c28729c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102052.png",
+    "sha256": "ab18a690f532dc3079562f286cd41e47281a50719d1cb621f73c8bd857eebc3c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-100244.png",
+    "sha256": "9452323351112d5f60206bfa4b095d4d012ea285b434291d01d36561905e1225"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-072014.png",
+    "sha256": "799e47687c37a89be4ab074bf8722199df9d22cdbba7ef694ec69bb54e47996a"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-102347.png",
+    "sha256": "6dcfc241267fcce4c3cf116966f0a49bd9decc336ead97917175936810fed9d3"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20200416-065623.png",
+    "sha256": "67ad9f2d5eedee55157199badac736af0205538dab0cd075023b22ea744df85b"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-101751.png",
+    "sha256": "9a6f629385fa4004ba56d6dafc82dc5390102aa3b08f7eb7dbe292c8cf7393c4"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-103036.png",
+    "sha256": "6d3759608e393ee76d56fa2a3c46da738b94fa86271ad48cecab020f2e6fb143"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav82f62da1f3b85d1b679c18e5ed1d0fce.png",
+    "sha256": "252b7e2dfda97973b28a1896abc4373337956af965e096e4171a069669bab47c"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/image-20190524-101901.png",
+    "sha256": "abef3bda6c29da004602c691aac46eceb3840a916d57a89c5224e4de6917481e"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav539bc88f1a8d3b19f140a45696490965.png",
+    "sha256": "ecd4dd40059a073f0937044aa9736a93ba4daa694405210fea8a8a0933e08c46"
+  },
+  {
+    "path": "4.Docs/page/015_sdcard-boot-user-guide/media/worddav0f1be12c036eabf6a1d4b2e264134952.png",
+    "sha256": "4cb8fd0da97569d5e8e72d2d4033766a2081eeb2d0e841bdf9ef871936dd7e2d"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/page.html",
+    "sha256": "17aea41392f56db29406b9d9e9745cabf0c322e85ecf496774d4c64e84ddb567"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/page.md",
+    "sha256": "4c7d3eee28b491f9f62c2873cbfc0c46d73e543cdbe14e9e30053605b9e24791"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-080722.png",
+    "sha256": "b3fcb6bc2128561b1365bf1e268ac85c283a4e2f183e7d6660c516487a01039c"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-080211.png",
+    "sha256": "aba0636f8117b73a95399602cb7228cfbd135c92858a3c22dda53b8e77772e03"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-082933.png",
+    "sha256": "c9e9029a6b24b032852a33b2f6c99114799a932c182cb2ecec8fedd37502c7ae"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-071450.png",
+    "sha256": "7456ecaab77fc42a1d9a2aeb8c5eb3e585d3f44c35126dbfd6f16121daa9de4c"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-074834.png",
+    "sha256": "4bedd06f7466209c087cbbf6879ecdc122cdc7639194d3fe6f13c116a6118c84"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-083137.png",
+    "sha256": "233d0f1a22f4b8127f347254370c92c0c2f0ad4326d51c69408ce0474015307b"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-075617.png",
+    "sha256": "3ed16c93006a70393aeadc6df36ff36c64c11332c08eafcc416c081232f1d212"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-081439.png",
+    "sha256": "747131278e6b620c1d899f098565eb90803d868bbe41891c16fa3dffca266517"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-081541.png",
+    "sha256": "5dc9ccfc55e96b51ee8bd039f3b46c6f84d6e104439402dfef465b8f6855f72e"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-065800.png",
+    "sha256": "c25bf4b651090860176eb777ba6b912bdf235866a1033ef718e395a2e460dcfb"
+  },
+  {
+    "path": "4.Docs/page/016_selection-of-boot-devices-of-sp7021/media/image-20190821-084213.png",
+    "sha256": "54ebc5b3af6922aa5037f48a0c1ef7a0669d70c447f409a8b0b52fe89ac6e7c1"
+  },
+  {
+    "path": "4.Docs/page/074_sp7021-schematic/page.html",
+    "sha256": "174c079ea7ec99e40c756d64b9a47fa35fd18bc49ffc3fde6d2ccbe5d63fb874"
+  },
+  {
+    "path": "4.Docs/page/074_sp7021-schematic/page.md",
+    "sha256": "5cb672acfff3fd660a396676f80e14a304855429a9a213acea13ea43c6fc28b4"
+  },
+  {
+    "path": "4.Docs/page/074_sp7021-schematic/files/plus1 sp7021 176 demo board mp1484 V3_191119.pdf",
+    "sha256": "e43a6bfd16d51a0fa640a7fe372694c41becf2f0c1c511a58a2d2f8c1625d9d5"
+  }
+]

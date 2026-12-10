@@ -1,0 +1,32 @@
+{
+  "torvalds/linux": {
+    "status": 200,
+    "sha": "07aa4b02beee4a457f4d96b3a26d1a51faa2538f",
+    "date": "2026-12-10T00:29:24Z",
+    "message": "Merge tag 'wq-for-7.4-rc6-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/tj/wq"
+  },
+  "u-boot/u-boot": {
+    "status": 200,
+    "sha": "ddb50d58ee013903c11cb9a8f066cfe0b845b842",
+    "date": "2026-12-07T23:51:58Z",
+    "message": "Prepare v2027.01-rc4"
+  },
+  "tibbotech/meta-sunplus": {
+    "status": 200,
+    "sha": "874c60059c1452f7bf596e8c1a3c590633cc5d93",
+    "date": "2026-10-19T14:21:56Z",
+    "message": "shared sstate company name"
+  },
+  "tibbotech/repo-manifests": {
+    "status": 200,
+    "sha": "77c61325df980175539c829b3211774e14d31889",
+    "date": "2026-10-17T15:15:55Z",
+    "message": "+ old EMTS Kirkstone for test"
+  },
+  "sunplus-plus1/SP7021": {
+    "status": 200,
+    "sha": "11ed99f288f5637c54ee3bcce392dd076a616667",
+    "date": "2025-03-04T08:51:08Z",
+    "message": "2025-3-4"
+  }
+}

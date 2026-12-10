@@ -1,0 +1,178 @@
+pin,vendor_name,vendor_type,vendor_description,community_name,community_type,name_check
+1,GPIO_P0_03/ FBIO_1,I/O I/O,"General purpose I/O Port 0 bit 3 FPGA Bus IO Interface bit 1 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_03,U,name contained in vendor aliases
+2,GPIO_P0_04/ FBIO_2,I/O I/O,"General purpose I/O Port 0 bit 4 FPGA Bus IO Interface bit 2 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_04,U,name contained in vendor aliases
+3,GPIO_P0_05/ FBIO_3,I/O I/O,"General purpose I/O Port 0 bit 5 FPGA Bus IO Interface bit 3 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_05,U,name contained in vendor aliases
+4,VDD33_0,S,3.3V I/O power supply pin,VDD33_0,W,name contained in vendor aliases
+5,GPIO_P0_06/ FBIO_4,I/O I/O,"General purpose I/O Port 0 bit 6 FPGA Bus IO Interface bit 4 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_06,U,name contained in vendor aliases
+6,GPIO_P0_07/ FBIO_5,I/O I/O,"General purpose I/O Port 0 bit 7 FPGA Bus IO Interface bit 5 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_07,U,name contained in vendor aliases
+7,GPIO_P1_00 / Multiplex Peripheral Pin/ FBIO_6,I/O I/O I/O,"General purpose I/O Port 1 bit 0 Multiplex Peripheral Pin FPGA Bus IO Interface bit 6 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_00,U,name contained in vendor aliases
+8,GPIO_P1_01 / Multiplex Peripheral Pin/ FBIO_7,I/O I/O I/O,"General purpose I/O Port 1 bit 1 Multiplex Peripheral Pin FPGA Bus IO Interface bit 7 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_01,U,name contained in vendor aliases
+9,GPIO_P1_02 / Multiplex Peripheral Pin/ FBIO_8,I/O I/O I/O,"General purpose I/O Port 1 bit 2 Multiplex Peripheral Pin FPGA Bus IO Interface bit 8 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_02,U,name contained in vendor aliases
+10,GPIO_P1_03 / Multiplex Peripheral Pin/ FBIO_9,I/O I/O I/O,"General purpose I/O Port 1 bit 3 Multiplex Peripheral Pin FPGA Bus IO Interface bit 9 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_03,U,name contained in vendor aliases
+11,GPIO_P1_04 / Multiplex Peripheral Pin/ FBIO_10,I/O I/O I/O,"General purpose I/O Port 1 bit 4 Multiplex Peripheral Pin FPGA Bus IO Interface bit 10 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_04,U,name contained in vendor aliases
+12,GPIO_P1_05 / Multiplex Peripheral Pin/ FBIO_11,I/O I/O I/O,"General purpose I/O Port 1 bit 5 Multiplex Peripheral Pin FPGA Bus IO Interface bit 11 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_05,U,name contained in vendor aliases
+13,GPIO_P1_06 / Multiplex Peripheral Pin/ FBIO_12,I/O I/O I/O,"General purpose I/O Port 1 bit 6 Multiplex Peripheral Pin FPGA Bus IO Interface bit 12 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_06,U,name contained in vendor aliases
+14,GPIO_P1_07 / Multiplex Peripheral Pin/ FBIO_13,I/O I/O I/O,"General purpose I/O Port 1 bit 7 Multiplex Peripheral Pin FPGA Bus IO Interface bit 13 For pin Multiplex function, please refer to Chapter 5.",GPIO_P1_07,U,name contained in vendor aliases
+15,GPIO_P2_00 / Multiplex Peripheral Pin/ FBIO_14,I/O I/O I/O,"General purpose I/O Port 2 bit 0 Multiplex Peripheral Pin FPGA Bus IO Interface bit 14 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_00,U,name contained in vendor aliases
+16,GPIO_P2_01 / Multiplex Peripheral Pin/ FBIO_15,I/O I/O I/O,"General purpose I/O Port 2 bit 1 Multiplex Peripheral Pin FPGA Bus IO Interface bit 15 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_01,U,name contained in vendor aliases
+17,GPIO_P2_02 / Multiplex Peripheral Pin/ FBIO_16,I/O I/O I/O,"General purpose I/O Port 2 bit 2 Multiplex Peripheral Pin FPGA Bus IO Interface bit 16 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_02,U,name contained in vendor aliases
+18,GPIO_P2_03 / Multiplex Peripheral Pin/ FBIO_TCLK,I/O I/O I/O,"General purpose I/O Port 2 bit 3 Multiplex Peripheral Pin FPGA Bus IO Interface TCLK For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_03,U,name contained in vendor aliases
+19,GPIO_P2_04 / Multiplex Peripheral Pin/ FBIO_RCLK,I/O I/O I/O,"General purpose I/O Port 2 bit 4 Multiplex Peripheral Pin FPGA Bus IO Interface RCLK For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_04,U,name contained in vendor aliases
+20,GPIO_P2_05 / Multiplex Peripheral Pin/ FBIO_17,I/O I/O I/O,"General purpose I/O Port 2 bit 5 Multiplex Peripheral Pin FPGA Bus IO Interface bit 17 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_05,U,name contained in vendor aliases
+21,GPIO_P2_06 / Multiplex Peripheral Pin/ FBIO_18,I/O I/O I/O,"General purpose I/O Port 2 bit 6 Multiplex Peripheral Pin FPGA Bus IO Interface bit 18 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_06,U,name contained in vendor aliases
+22,GPIO_P2_07 / Multiplex Peripheral Pin/ FBIO_19,I/O I/O I/O,"General purpose I/O Port 2 bit 7 Multiplex Peripheral Pin FPGA Bus IO Interface bit 19 For pin Multiplex function, please refer to Chapter 5.",GPIO_P2_07,U,name contained in vendor aliases
+23,CVDD12,S,Core power 1.2V,CVDD12,W,name contained in vendor aliases
+24,VDD33_1,S,I/O power supply pin,VDD33_1,W,name contained in vendor aliases
+25,GPIO_P3_00 / Multiplex Peripheral Pin/ FBIO_20,I/O I/O I/O,"General purpose I/O Port 3 bit 0 Multiplex Peripheral Pin FPGA Bus IO Interface bit 20 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_00,U,name contained in vendor aliases
+26,GPIO_P3_01 / Multiplex Peripheral Pin/ FBIO_21,I/O I/O I/O,"General purpose I/O Port 3 bit 1 Multiplex Peripheral Pin FPGA Bus IO Interface bit 21 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_01,U,name contained in vendor aliases
+27,GPIO_P3_02 / Multiplex Peripheral Pin/ FBIO_22,I/O I/O I/O,"General purpose I/O Port 3 bit 2 Multiplex Peripheral Pin FPGA Bus IO Interface bit 22 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_02,U,name contained in vendor aliases
+28,GPIO_P3_03 / Multiplex Peripheral Pin/ FBIO_23,I/O I/O I/O,"General purpose I/O Port 3 bit 3 Multiplex Peripheral Pin FPGA Bus IO Interface bit 23 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_03,U,name contained in vendor aliases
+29,GPIO_P3_04 / Multiplex Peripheral Pin/ FBIO_24,I/O I/O I/O,"General purpose I/O Port 3 bit 4 Multiplex Peripheral Pin FPGA Bus IO Interface bit 24 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_04,U,name contained in vendor aliases
+30,GPIO_P3_05 / Multiplex Peripheral Pin/ FBIO_25,I/O I/O I/O,"General purpose I/O Port 3 bit 5 Multiplex Peripheral Pin FPGA Bus IO Interface bit 25 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_05,U,name contained in vendor aliases
+31,GPIO_P3_06 / Multiplex Peripheral Pin/ FBIO_26,I/O I/O I/O,"General purpose I/O Port 3 bit 6 Multiplex Peripheral Pin FPGA Bus IO Interface bit 26 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_06,U,name contained in vendor aliases
+32,GPIO_P3_07 / Multiplex Peripheral Pin/ FBIO_27,I/O I/O I/O,"General purpose I/O Port 3 bit 7 Multiplex Peripheral Pin FPGA Bus IO Interface bit 27 For pin Multiplex function, please refer to Chapter 5.",GPIO_P3_07,U,name contained in vendor aliases
+33,VDD09_A,S,0.9V core power for C-chip,VDD09_A,W,name contained in vendor aliases
+34,VDD12_STH,S,,VDD12_STH,W,name contained in vendor aliases
+35,VDD12_A,S,1.2V core power for C-chip,VDD12_A,W,name contained in vendor aliases
+36,VDD09_A,S,0.9V core power for C-chip,VDD09_A,W,name contained in vendor aliases
+37,GPIO_P4_00 / Multiplex Peripheral Pin/ FBIO_28,I/O I/O I/O,"General purpose I/O Port 4 bit 0 Multiplex Peripheral Pin FPGA Bus IO Interface bit 28 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_00,U,name contained in vendor aliases
+38,GPIO_P4_01 / Multiplex Peripheral Pin/ FBIO_29,I/O I/O I/O,"General purpose I/O Port 4 bit 1 Multiplex Peripheral Pin FPGA Bus IO Interface bit 29 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_01,U,name contained in vendor aliases
+39,GPIO_P4_02 / Multiplex Peripheral Pin/ FBIO_30,I/O I/O I/O,"General purpose I/O Port 4 bit 2 Multiplex Peripheral Pin FPGA Bus IO Interface bit 30 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_02,U,name contained in vendor aliases
+40,GPIO_P4_03 / Multiplex Peripheral Pin/ FBIO_31,I/O I/O I/O,"General purpose I/O Port 4 bit 3 Multiplex Peripheral Pin FPGA Bus IO Interface bit 31 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_03,U,name contained in vendor aliases
+41,GPIO_P4_04 / Multiplex Peripheral Pin/ FBIO_32,I/O I/O I/O,"General purpose I/O Port 4 bit 4 Multiplex Peripheral Pin FPGA Bus IO Interface bit 32 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_04,U,name contained in vendor aliases
+42,GPIO_P4_05 / Multiplex Peripheral Pin/ FBIO_33,I/O I/O I/O,"General purpose I/O Port 4 bit 5 Multiplex Peripheral Pin FPGA Bus IO Interface bit 33 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_05,U,name contained in vendor aliases
+43,GPIO_P4_06 / Multiplex Peripheral Pin/ FBIO_34,I/O I/O I/O,"General purpose I/O Port 4 bit 6 Multiplex Peripheral Pin FPGA Bus IO Interface bit 34 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_06,U,name contained in vendor aliases
+44,GPIO_P4_07 / Multiplex Peripheral Pin/ FBIO_35,I/O I/O I/O,"General purpose I/O Port 4 bit 7 Multiplex Peripheral Pin FPGA Bus IO Interface bit 35 For pin Multiplex function, please refer to Chapter 5.",GPIO_P4_07,U,name contained in vendor aliases
+45,VDD33_2,S,3.3V I/O power supply pin,VDD33_2,W,name contained in vendor aliases
+46,CVDD12,S,1.2V Core power,CVDD12,W,name contained in vendor aliases
+47,GPIO_P5_00 / Multiplex Peripheral Pin/ FBIO_RSTB,I/O I/O I/O,"General purpose I/O Port 5 bit 0 Multiplex Peripheral Pin FPGA Bus IO Interface RSTB For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_00,U,name contained in vendor aliases
+48,GPIO_P5_01 / Multiplex Peripheral Pin/ FBIO_EXT0_INT,I/O I/O I/O,"General purpose I/O Port 5 bit 1 Multiplex Peripheral Pin FPGA Bus IO Interface EXT0_INT For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_01,U,name contained in vendor aliases
+49,GPIO_P5_02 / Multiplex Peripheral Pin/ FBIO_EXT1_INT,I/O I/O I/O,"General purpose I/O Port 5 bit 2 Multiplex Peripheral Pin FPGA Bus IO Interface EXT1_INT For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_02,U,name contained in vendor aliases
+50,GPIO_P5_03 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 5 bit 3 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_03,U,name contained in vendor aliases
+51,GPIO_P5_04 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 5 bit 4 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_04,U,name contained in vendor aliases
+52,GPIO_P5_05 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 5 bit 5 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_05,U,name contained in vendor aliases
+53,GPIO_P5_06 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 5 bit 6 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_06,U,name contained in vendor aliases
+54,GPIO_P5_07 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 5 bit 7 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P5_07,U,name contained in vendor aliases
+55,VDD12_EST,S,,VDD12_EST,W,name contained in vendor aliases
+56,VDD12_A,S,1.2V power supply,VDD12_A,W,name contained in vendor aliases
+57,VDD09_A,S,0.9V power supply,VDD09_A,W,name contained in vendor aliases
+58,DCDC09_FB,S,DCDC-09 Feedback voltage,DCDC09_FB,U,name contained in vendor aliases
+59,DCDC09_VI_VDD33,S,DCDC-09 3.3V power input,DCDC09_VI_VDD33,W,name contained in vendor aliases
+60,DCDC09_VO,S,DCDC-09 power output,DCDC09_VO,U,name contained in vendor aliases
+61,DCDC09_GND,S,DCDC-09 Ground,DCDC09_GND,W,name contained in vendor aliases
+62,GPIO_P6_00 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 0 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_00,U,name contained in vendor aliases
+63,GPIO_P6_01 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 1 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_01,U,name contained in vendor aliases
+64,GPIO_P6_02 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 2 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_02,U,name contained in vendor aliases
+65,GPIO_P6_03 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 3 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_03,U,name contained in vendor aliases
+66,GPIO_P6_04 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 4 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_04,U,name contained in vendor aliases
+67,GPIO_P6_05 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 5 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_05,U,name contained in vendor aliases
+68,GPIO_P6_06 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 6 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_06,U,name contained in vendor aliases
+69,GPIO_P6_07 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 6 bit 7 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P6_07,U,name contained in vendor aliases
+70,GPIO_P7_00 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 0 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_00,U,name contained in vendor aliases
+71,GPIO_P7_01 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 1 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_01,U,name contained in vendor aliases
+72,GPIO_P7_02 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 2 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_02,U,name contained in vendor aliases
+73,GPIO_P7_03 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 3 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_03,U,name contained in vendor aliases
+74,GPIO_P7_04 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 4 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_04,U,name contained in vendor aliases
+75,GPIO_P7_05 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 5 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_05,U,name contained in vendor aliases
+76,GPIO_P7_06 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 6 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_06,U,name contained in vendor aliases
+77,GPIO_P7_07 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 7 bit 7 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P7_07,U,name contained in vendor aliases
+78,VDD33_3,S,I/O power supply pins,VDD33_3,W,name contained in vendor aliases
+79,CVDD12,S,1.2V core power,CVDD12,W,name contained in vendor aliases
+80,GPIO_P8_00 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 8 bit 0 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P8_00,U,name contained in vendor aliases
+81,GPIO_P8_01 / Multiplex Peripheral Pin / SD_D1,I/O I/O,"General purpose I/O Port 8 bit 1 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD data pin1",GPIO_P8_01,U,name contained in vendor aliases
+82,GPIO_P8_02 / Multiplex Peripheral Pin / SD_D0,I/O I/O,"General purpose I/O Port 8 bit 2 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD data pin0",GPIO_P8_02,U,name contained in vendor aliases
+83,GPIO_P8_03 / Multiplex Peripheral Pin / SD_CLK,I/O I/O,"General purpose I/O Port 8 bit 3 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD CLK pin",GPIO_P8_03,U,name contained in vendor aliases
+84,GPIO_P8_04 / Multiplex Peripheral Pin / SD_CMD,I/O I/O,"General purpose I/O Port 8 bit 4 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD CMD pin",GPIO_P8_04,U,name contained in vendor aliases
+85,GPIO_P8_05 / Multiplex Peripheral Pin / SD_D3,I/O I/O,"General purpose I/O Port 8 bit 5 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD data pin3",GPIO_P8_05,U,name contained in vendor aliases
+86,GPIO_P8_06 / Multiplex Peripheral Pin / SD_D2,I/O I/O,"General purpose I/O Port 8 bit 6 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5. SDCARD data pin2",GPIO_P8_06,U,name contained in vendor aliases
+87,GPIO_P8_07 / Multiplex Peripheral Pin,I/O I/O,"General purpose I/O Port 8 bit 7 Multiplex Peripheral Pin For pin Multiplex function, please refer to Chapter 5.",GPIO_P8_07,U,name contained in vendor aliases
+88,EMMC_CMD,I/O,EMMC command pin,EMMC_CMD,U,name contained in vendor aliases
+89,EMMC_D5,I/O,EMMC data pin5,EMMC_D5,U,name contained in vendor aliases
+90,EMMC_D3,I/O,EMMC data pin3,EMMC_D3,U,name contained in vendor aliases
+91,EMMC_D4,I/O,EMMC data pin4,EMMC_D4,U,name contained in vendor aliases
+92,EMMC_D0 / SPI_NAND_D0,I/O I/O,"EMMC data pin0 SPI_NAND_D0 For pin Multiplex function, please refer to Chapter 5.",EMMC_D0,U,name contained in vendor aliases
+93,EMMC_D1 / SPI_NAND_D2,I/O I/O,"EMMC data pin10 SPI_NAND_D2 For pin Multiplex function, please refer to Chapter 5.",EMMC_D1,U,name contained in vendor aliases
+94,EMMC_CLK / SPI_NAND_CLK,I/O I/O,"eMMC clock pin SPI_NAND_CLK For pin Multiplex function, please refer to Chapter 5.",EMMC_CLK,U,name contained in vendor aliases
+95,EMMC_D2 / SPI_NAND_D1,I/O I/O I/O,"EMMC data pin2 SPI_NAND_D1 For pin Multiplex function, please refer to Chapter 5.",EMMC_D2,U,name contained in vendor aliases
+96,EMMC_D7 / SPI_NAND_D3,I/O I/O I/O,"EMMC data pin7 SPI_NAND_D3 For pin Multiplex function, please refer to Chapter 5.",EMMC_D7,U,name contained in vendor aliases
+97,EMMC_D6 / SPI_NAND_CEN,I/O I/O I/O,"EMMC data pin6 SPI_NAND_CEN For pin Multiplex function, please refer to Chapter 5.",EMMC_D6,U,name contained in vendor aliases
+98,UA0_TX,I/O,Universal Asynchronous Receiver/Transmitter port0 TX,UA0_TX,U,name contained in vendor aliases
+99,UA0_RX,I/O,Universal Asynchronous Receiver/Transmitter port0 RX,UA0_RX,U,name contained in vendor aliases
+100,USB0_VBUS_EN,O,USB0 VBUS Enable,USB0_VBUS_EN,U,name contained in vendor aliases
+101,USB1_VBUS_EN,O,USB1 VBUS Enable,USB1_VBUS_EN,U,name contained in vendor aliases
+102,SWD_CLK/ SPI_NOR_D2,I/O I/O,Serial Wire Debug clock pin SPI_NOR_D2,SWD_CLK,U,name contained in vendor aliases
+103,SWD_DAT/ SPI_NOR_CLK,I/O I/O,Serial Wire Debug data pin SPI_NOR_CLK,SWD_DAT,U,name contained in vendor aliases
+104,JTAG_TDO_A926/ JTAG_TDO_8051/ SPI_NOR_D1,I/O I/O I/O,Joint Test Action Group_Test Data Output for A926 Joint Test Action Group_Test Data Output for 8051 SPI_NOR_D1,JTAG_TDO_A926,U,name contained in vendor aliases
+105,JTAG_RTCK_A926/ JTAG_ RTCK _8051/ SPI_NOR_D3,I/O I/O I/O,Joint Test Action Group_Test Clock Output for A926 Joint Test Action Group_Test Clock Output for 8051 SPI_NOR_D3,JTAG_RTCK_A926,U,name contained in vendor aliases
+106,JTAG_TCK_A926/ JTAG_ TCK _8051/ SPI_NOR_CS,I/O I/O I/O,Joint Test Action Group_Test clock Output for A926 Joint Test Action Group_Test clock Output for 8051 SPI_NOR_CS,JTAG_TCK_A926,U,name contained in vendor aliases
+107,JTAG_TMS_A926/ JTAG_ TMS _8051/ SPI_NOR_D0,I/O I/O I/O,Joint Test Action Group_Test mode select for A926 Joint Test Action Group_Test mode select for 8051 SPI_NOR_D0,JTAG_TMS_A926,U,name contained in vendor aliases
+108,CVDD12,S,DDR PLL Power 1.2V,CVDD12,W,name contained in vendor aliases
+109,VDD33_4,S,SSTL reference voltage,VDD33_4,W,name contained in vendor aliases
+110,XTAL_IN,I,27MHz Crystal PAD input,XTAL_IN,U,name contained in vendor aliases
+111,XTAL_OUT,I,27MHz Crystal PAD output,XTAL_OUT,O,name contained in vendor aliases
+112,JTAG_TDI_A926 / JTAG_ TDI _8051/ IV_MX[2],I/O I/O I/O,Joint Test Action Group_Test Data Input for A926 J oint Test Action Group_Test Data Input for 8051 HW_CFG pin at reset,JTAG_TDI_A926,U,name contained in vendor aliases
+113,JTAG_TRST_A926 / JTAG_ TRST _8051/ IV_MX[6],I/O I/O I/O,Joint Test Action Group_Test Reset for A926 Joint Test Action Group_Test Reset for 8051 HW_CFG pin at reset,JTAG_TRST_A926,U,name contained in vendor aliases
+114,IV_MX[0],I/O,HW_CFG pin at reset,IV_MX[0],U,name contained in vendor aliases
+115,WAKE_IN / IV_MX[1],I I/O,Wakeup Input pin HW_CFG pin at reset,WAKE_IN,U,name contained in vendor aliases
+116,IV_MX[3],I/O,HW_CFG pin at reset,IV_MX[3],U,name contained in vendor aliases
+117,IV_MX[4],I/O,HW_CFG pin at reset,IV_MX[4],U,name contained in vendor aliases
+118,IV_MX[5],I/O,HW_CFG pin at reset,IV_MX[5],U,name contained in vendor aliases
+119,RESET,I/O,System Reset,RESET,U,name contained in vendor aliases
+120,PWR_EN,I/O,Power enable output pin,PWR_EN,U,name contained in vendor aliases
+121,AO33V,S,3.3V power for AO domain,AO33V,U,name contained in vendor aliases
+122,RTC_VBAT,S,Battery supply voltage,RTC_VBAT,U,name contained in vendor aliases
+123,XTAL32K_IN,I/O,32KHz Crystal PAD input,XTAL32K_IN,U,name contained in vendor aliases
+124,XTAL32K_OUT,I/O,32KHz Crystal PAD output,XTAL32K_OUT,O,name contained in vendor aliases
+125,USB0_VBUS,I,USB0 VBUS,USB0_VBUS,U,name contained in vendor aliases
+126,USB0_ID,I/O,USB0 ID,USB0_ID,U,name contained in vendor aliases
+127,USB0_DM,I/O,USB0 bus D-,USB0_DM,U,name contained in vendor aliases
+128,USB0_DP,I/O,USB0 bus D+,USB0_DP,U,name contained in vendor aliases
+129,USB_VDD33,S,3.3V power for USB PLL and USB transceiver,USB_VDD33,W,name contained in vendor aliases
+130,USB1_DP,I/O,USB1 bus D-,USB1_DP,U,name contained in vendor aliases
+131,USB1_DM,I/O,USB1 bus D+,USB1_DM,U,name contained in vendor aliases
+132,USB1_ID,I/O,USB1 ID,USB1_ID,U,name contained in vendor aliases
+133,USB1_VBUS,I,USB1 VBUS,USB1_VBUS,U,name contained in vendor aliases
+134,HDMITX_CN,I/O,HDMITX Clock-,HDMITX_CN,U,name contained in vendor aliases
+135,HDMITX_CP,I/O,HDMITX Clock+,HDMITX_CP,U,name contained in vendor aliases
+136,HDMITX_PLL_AVDD12,S,HDMITX PLL 1.2V power,HDMITX_PLL_AVDD12,W,name contained in vendor aliases
+137,HDMITX_DN0,I/O,HDMITX Data0-,HDMITX_DN0,U,name contained in vendor aliases
+138,HDMITX_DP0,I/O,HDMITX Data0+,HDMITX_DP0,U,name contained in vendor aliases
+139,HDMITX_DN1,I/O,HDMITX Data1-,HDMITX_DN1,U,name contained in vendor aliases
+140,HDMITX_DP1,I/O,HDMITX Data1+,HDMITX_DP1,U,name contained in vendor aliases
+141,HDMITX_DN2,I/O,HDMITX Data2-,HDMITX_DN2,U,name contained in vendor aliases
+142,HDMITX_DP2,I/O,HDMITX Data2+,HDMITX_DP2,U,name contained in vendor aliases
+143,MIPI_D3N,I/O,MIPI Data3-,MIPI_D3N,U,name contained in vendor aliases
+144,MIPI_D3P,I/O,MIPI Data3+,MIPI_D3P,U,name contained in vendor aliases
+145,MIPI_D1N,I/O,MIPI Data1-,MIPI_D1N,U,name contained in vendor aliases
+146,MIPI_D1P,I/O,MIPI Data1+,MIPI_D1P,U,name contained in vendor aliases
+147,MIPI_SN,I/O,MIPI Clock-,MIPI_SN,U,name contained in vendor aliases
+148,MIPI_SP,I/O,MIPI Clock+,MIPI_SP,U,name contained in vendor aliases
+149,MIPI_D0N,I/O,MIPI Data0-,MIPI_D0N,U,name contained in vendor aliases
+150,MIPI_D0P,I/O,MIPI Data0+,MIPI_D0P,U,name contained in vendor aliases
+151,MIPI_D2N,I/O,MIPI Data2-,MIPI_D2N,U,name contained in vendor aliases
+152,MIPI_D2P,I/O,MIPI Data2+,MIPI_D2P,U,name contained in vendor aliases
+153,MIPIAVDD,S,MIPI 1.2V power,MIPIAVDD,W,name contained in vendor aliases
+154,CVDD12,S,1.2V core power,CVDD12,W,name contained in vendor aliases
+155,PLL_AVDD33,S,PLL 3.3V power,PLL_AVDD33,W,name contained in vendor aliases
+156,PLL_CVDD12,S,PLL 1.2V power,PLL_CVDD12,W,name contained in vendor aliases
+157,DDR3-K-VDDQ,S,DDR3 KGD IO power,DDR3-K-VDDQ,W,name contained in vendor aliases
+158,DDR3-PHY-VDDQ,S,DDR3-PHY IO power,DDR3-PHY-VDDQ,W,name contained in vendor aliases
+159,DDR3-PHY-12Core,S,DDR3-PHY core power,DDR3-PHY-12Core,U,name contained in vendor aliases
+160,DDR3-PHY-VDDQ,S,DDR3-PHY IO power,DDR3-PHY-VDDQ,W,name contained in vendor aliases
+161,DDR3-PHY-1.2Core,S,DDR3-PHY core power,DDR3-PHY-1.2Core,U,name contained in vendor aliases
+162,DDR3-PHY-VDDQ,S,DDR3-PHY IO power,DDR3-PHY-VDDQ,W,name contained in vendor aliases
+163,DDR3-PHY-3.3PLL,S,DDR3-PHY PLL power,DDR3-PHY-3.3PLL,U,name contained in vendor aliases
+164,DDR3-PHY-VREF,S,DDR3-PHY reference voltage,DDR3-PHY-VREF,U,name contained in vendor aliases
+165,DDR3-PHY-PZQ,S,DDR3-PHY external reference resistor,DDR3-PHY-PZQ,U,name contained in vendor aliases
+166,DDR3-K-VDDQ,S,DDR3 KGD IO power,DDR3-K-VDDQ,W,name contained in vendor aliases
+167,DCDC15_VI_VDD33,S,DCDC-15 3.3V power input,DCDC15_VI_VDD33,W,name contained in vendor aliases
+168,DCDC15_VO,S,DCDC-15 power output,DCDC15_VO,U,name contained in vendor aliases
+169,DCDC15_GND,S,DCDC-15 Ground,DCDC15_GND,W,name contained in vendor aliases
+170,DCDC12_GND,S,DCDC-12 Ground,DCDC12_GND,W,name contained in vendor aliases
+171,DCDC12_VO,S,DCDC-12 power output,DCDC12_VO,U,name contained in vendor aliases
+172,DCDC12_VI_VDD33,S,DCDC-12 3.3V power input,DCDC12_VI_VDD33,W,name contained in vendor aliases
+173,OTP_AVDDQ,S,OTP VDDQ power. OTP_AVDDQ should be pull up to 2.5V for OTP programming. Please pull down to GND in the normal case. Detail operation please refer to OTP tool user guide.,OTP_AVDDQ,W,name contained in vendor aliases
+174,GPIO_P0_00,I/O,General purpose I/O Port 0 bit 0,GPIO_P0_00,U,name contained in vendor aliases
+175,GPIO_P0_01,I/O,General purpose I/O Port 0 bit 1,GPIO_P0_01,U,name contained in vendor aliases
+176,GPIO_P0_02 / FBIO_0,I/O I/O,"General purpose I/O Port 0 bit 2 FPGA Bus IO Interface bit 0 For pin Multiplex function, please refer to Chapter 5.",GPIO_P0_02,U,name contained in vendor aliases
+177,E-PAD,power/GND,Vendor schematic sheet 4: connect to GND,MISSING,MISSING,FAIL: symbol and footprint omit exposed pad

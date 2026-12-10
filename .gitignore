@@ -1,0 +1,28 @@
+# Independent source/tool repositories and large offline reference archives.
+/1.Hardware-BPI/
+/2.Tool/
+/3.Repo/
+/5.Design/SP7021_KICAD/
+/5.Design/kicad-happy/
+/5.Design/*.AppImage
+/minimal-design/
+/4.Docs/*
+!/4.Docs/README.md
+!/4.Docs/index.md
+!/4.Docs/documents.md
+/*.pdf
+/t113-s3.md
+
+# Machine-local assistant settings, nested editor history and recovery autosaves.
+/.claude/
+**/.history/
+**/__pycache__/
+*.py[cod]
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+*.bak
+.DS_Store
+.env
+.env.*

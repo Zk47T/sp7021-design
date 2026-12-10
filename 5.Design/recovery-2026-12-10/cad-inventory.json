@@ -1,0 +1,159 @@
+[
+  {
+    "path": "5.Design/sp7021/.history/.gitignore",
+    "bytes": 35,
+    "sha256": "673b333bfeca7f66e1e651e105c2b87579e36cf7048b65b283e9f802c253695c"
+  },
+  {
+    "path": "5.Design/sp7021/.history/README.txt",
+    "bytes": 554,
+    "sha256": "79c41e25e7633a1deff5e5a7456573c64f0061d508b7e0e5753d985456fe29e7"
+  },
+  {
+    "path": "5.Design/sp7021/sp7021-backups/sp7021-2026-07-13_191648.zip",
+    "bytes": 4706,
+    "sha256": "bb92d452ee5e12c53dd90c36461a3cb8046ea9b2fdc0eeaa0af79a73e1640686",
+    "zip_members": [
+      {
+        "name": "sp7021.kicad_prl",
+        "bytes": 2521,
+        "sha256": "b66e51440926fd436540c55da199bb7a698981c12733f583353afb064e1c28ba"
+      },
+      {
+        "name": "sp7021.kicad_sch",
+        "bytes": 230,
+        "sha256": "57644b1b26336c3bfe1d30619ef8dc47cd204b5432333d0c45cb5b5443462138"
+      },
+      {
+        "name": "sp7021.kicad_pro",
+        "bytes": 15550,
+        "sha256": "fed5ce49786ec4dd5e1f409be73d8f0105365279d1b358dade7da03d87d44e81"
+      },
+      {
+        "name": "sp7021.kicad_pcb",
+        "bytes": 79,
+        "sha256": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4"
+      }
+    ]
+  },
+  {
+    "path": "5.Design/sp7021/sp7021-backups/sp7021-2026-09-06_204357.zip",
+    "bytes": 4892,
+    "sha256": "7eb41b97b8f3da38223616db15558beb19e5d2bbc912765084e707c715a21239",
+    "zip_members": [
+      {
+        "name": "sp7021.kicad_prl",
+        "bytes": 2521,
+        "sha256": "b66e51440926fd436540c55da199bb7a698981c12733f583353afb064e1c28ba"
+      },
+      {
+        "name": "sp7021.kicad_sch",
+        "bytes": 230,
+        "sha256": "57644b1b26336c3bfe1d30619ef8dc47cd204b5432333d0c45cb5b5443462138"
+      },
+      {
+        "name": "sp7021.kicad_pro",
+        "bytes": 16263,
+        "sha256": "6be96eb6d1f745fa7db484afb106df1bfb7d172cd938b77907ea41977c7f2ec1"
+      },
+      {
+        "name": "sp7021.kicad_pcb",
+        "bytes": 79,
+        "sha256": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4"
+      }
+    ]
+  },
+  {
+    "path": "5.Design/sp7021/sp7021.kicad_pcb",
+    "bytes": 79,
+    "sha256": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4"
+  },
+  {
+    "path": "5.Design/sp7021/sp7021.kicad_prl",
+    "bytes": 2521,
+    "sha256": "b66e51440926fd436540c55da199bb7a698981c12733f583353afb064e1c28ba"
+  },
+  {
+    "path": "5.Design/sp7021/sp7021.kicad_pro",
+    "bytes": 16263,
+    "sha256": "6be96eb6d1f745fa7db484afb106df1bfb7d172cd938b77907ea41977c7f2ec1"
+  },
+  {
+    "path": "5.Design/sp7021/sp7021.kicad_sch",
+    "bytes": 230,
+    "sha256": "57644b1b26336c3bfe1d30619ef8dc47cd204b5432333d0c45cb5b5443462138"
+  },
+  {
+    "path": "5.Design/sp7021/~sp7021.kicad_pro.lck",
+    "bytes": 36,
+    "sha256": "0dba6b1133a29ff9c7d0171b9615937ba19bc2ae72fa11963cca73b6ebeae648"
+  },
+  {
+    "path": "minimal-design/sp7021/sp7021-backups/sp7021-2026-09-06_215806.zip",
+    "bytes": 22,
+    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "zip_members": []
+  },
+  {
+    "path": "minimal-design/sp7021/sp7021-backups/sp7021-2026-09-07_004401.zip",
+    "bytes": 3537,
+    "sha256": "a044de2dc360b38de4ac02ac2fb603aa28ab5ea17ad086d3a77af0eceef75362",
+    "zip_members": [
+      {
+        "name": "sp7021.kicad_pro",
+        "bytes": 16263,
+        "sha256": "6be96eb6d1f745fa7db484afb106df1bfb7d172cd938b77907ea41977c7f2ec1"
+      }
+    ]
+  },
+  {
+    "path": "minimal-design/sp7021/sp7021.kicad_prl",
+    "bytes": 2293,
+    "sha256": "bdaf9f9954cf9af00bc68d9e00decfd28c651ba1571d42ad40b24c4e0e3f776c"
+  },
+  {
+    "path": "minimal-design/sp7021/sp7021.kicad_pro",
+    "bytes": 16263,
+    "sha256": "6be96eb6d1f745fa7db484afb106df1bfb7d172cd938b77907ea41977c7f2ec1"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/IMPORT.csv",
+    "bytes": 5073,
+    "sha256": "6d47474749131cf88d9a2515937ecbae1d6ef7fc2836571d3bd03ba6c69b5d70"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/PINOUT.xlsx",
+    "bytes": 31507,
+    "sha256": "60487435098ec86d05d73a267a6995ef747175f6d7fe0a9893ac1301d8fa5934"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/README.md",
+    "bytes": 126,
+    "sha256": "cc6c97dfd7f0c1272e9e6d30b8017e7fd12e4d9ded15f131927c30171e7404e4"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/SP7021.STEP",
+    "bytes": 8964485,
+    "sha256": "ccd385f3408e7aca469df2af3a1807418fb88693d5a543eb3923adfad245f7fe"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/SP7021.jpg",
+    "bytes": 241814,
+    "sha256": "b6d92414b414019e9e01c3fe6d8cd6772443cdcc6338b0d94fd2e3dc5c20ef37"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/SP7021.kicad_mod",
+    "bytes": 16302,
+    "sha256": "d0269ad8a4c22154d515f4adb365c18cd5f9eb80df8d449a6c419a957658d924"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/SP7021.lib",
+    "bytes": 8116,
+    "sha256": "a6b0667e392d466867ca62d0ccced48c900eaf576860fa5a04e7be75895769e7"
+  },
+  {
+    "path": "5.Design/SP7021_KICAD/sp7021_lib.lib",
+    "bytes": 8116,
+    "sha256": "a6b0667e392d466867ca62d0ccced48c900eaf576860fa5a04e7be75895769e7"
+  }
+]
