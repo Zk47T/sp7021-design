@@ -1,0 +1,25 @@
+{
+  "reference_failures": [],
+  "legend_failures": [],
+  "abbreviations": {
+    "PERIPH_1V25": "PER1V25",
+    "DDR_PHY_1V25": "DP1V25",
+    "DDR_K_1V5": "DK1V5",
+    "DDR_PHY_1V5": "DP1V5",
+    "DDR_PLL_3V3": "DP3V3",
+    "CORE_0V9": "C0V9",
+    "HDMI_1V25": "H1V25",
+    "MIPI_1V25": "M1V25",
+    "PLL_1V25": "P1V25",
+    "PLL_3V3": "P3V3",
+    "USB_3V3": "U3V3",
+    "AO_3V3": "AO3V3",
+    "IO_3V3": "IO3V3",
+    "A_1V25": "A1V25",
+    "STH_1V25": "S1V25",
+    "EST_1V25": "E1V25",
+    "PWR_EN": "PWR_EN",
+    "RESET_N": "RESET",
+    "DDR_VREF": "VREF"
+  }
+}

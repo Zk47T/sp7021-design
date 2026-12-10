@@ -3,6 +3,23 @@
 Standalone hardware-design repository for the SP7021 project. The repository root
 is this folder, not `/home/zk47` and not any of the nested vendor/tool repositories.
 
+The active [KiCad project](5.Design/sp7021/sp7021.kicad_pro) contains a five-sheet
+minimal boot schematic and a reviewed **100 x 90 mm, all-top-side placement**.
+105 passives are 0603; no 0402 parts are used. The board is **unrouted** and is not
+released for fabrication. Applicable silicon voltage limits, routing, thermal
+performance and first-article operation remain to be qualified.
+
+- [Design notes, checks and first-article plan](5.Design/sp7021/README.md)
+- [Schematic PDF](5.Design/sp7021/review/sp7021-schematic.pdf)
+- [Placement preview](5.Design/sp7021/review/placement-top.png)
+- [Placement review](5.Design/sp7021/review/placement-review.json)
+
+Local history is organized into recovery/source audit, schematic implementation,
+and reviewed placement milestones. These commits group the existing work; they are
+not claims of tested hardware. The schematic milestone retains the saved empty PCB,
+and the placement milestone supplies the current board. Current CAD is authoritative;
+older milestone files and pre-placement ZIPs are historical evidence.
+
 The [recovery and source audit](5.Design/recovery-2026-12-10/README.md) records the
 empty recovered CAD, package/pin-map corrections, software-support evidence and
 unresolved electrical-specification questions. Earlier proposals, including

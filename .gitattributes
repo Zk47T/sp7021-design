@@ -2,7 +2,8 @@
 *.md text eol=lf
 *.py text eol=lf
 *.json text eol=lf
-*.csv text eol=lf
+# CSV evidence is hashed byte-for-byte, including exporter line endings.
+*.csv -text
 *.kicad_sch text eol=lf
 *.kicad_pcb text eol=lf
 *.kicad_pro text eol=lf

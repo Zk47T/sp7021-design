@@ -1,0 +1,14 @@
+{
+  "board_sha256": "b3b959016d6334e12ece5aed0757821d9f4bf068640f6e8169bdfae6e8e1a952",
+  "via_count": 0,
+  "pad_count": 616,
+  "limits_mm": {
+    "via_ring_to_pad": 0.2,
+    "via_copper_to_component_hole": 0.25,
+    "via_drill_to_component_hole": 0.45
+  },
+  "limits_status": "project review targets; confirm local fabricator process",
+  "counts": {},
+  "affected_vias": 0,
+  "findings": []
+}

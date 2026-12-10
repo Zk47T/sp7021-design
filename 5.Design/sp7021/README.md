@@ -1,9 +1,9 @@
 # SP7021 minimal boot board — schematic A0
 
 The five-sheet native schematic is implemented and passes the checks in `review/`.
-It is an engineering review baseline, **not a fabrication release**. The original PCB
-is still empty (79 bytes): there is no existing placement to approve. Do not order
-boards from this directory yet. The earlier empty schematic was reconstructed only
+It is an engineering review baseline, **not a fabrication release**. The native PCB
+now contains the reviewed, unrouted placement on a 100 x 90 mm four-layer outline.
+Do not order boards from this directory yet. The earlier empty schematic was reconstructed only
 after inspecting the backups and source evidence in `../recovery-2026-12-10/`.
 
 Open `sp7021.kicad_pro`, then `sp7021.kicad_sch`. Read the printable
@@ -73,13 +73,89 @@ These are static checks, not evidence of successful boot or electrical qualifica
 - The SD connector's A/B detect contacts close on insertion; KiCad calls them
   pads9/10. The ESD arrays add capacitance; verify SD timing and USB eye quality.
 
-## Placement requirements and release holds
+## Placement review — 2026-12-10
 
-No placement or routing has been created or qualified. Next, choose the SoC rotation
-from connector/pin groups, then place converter loops, per-pin bypass capacitors,
-DDR references and crystals before connectors determine the outline. Reserve a
-continuous GND reference, accessible top-side test points, short return paths and
-USB 90-ohm routing using the chosen stackup. Use the shared PCB/schematic skills.
+Open `sp7021.kicad_pcb` for the actual placement. Review the
+[top view](review/placement-top.png), [populated perspective](review/placement-isometric.png),
+[bottom view](review/placement-bottom.png) and [native pad/courtyard PDF](review/placement-pads.pdf).
+The [machine-readable audit](review/placement-review.json) and
+[coordinates](review/placement.csv) describe this same board. These coordinates are
+engineering review data, not a manufacturing release or an approved assembly upload.
+
+- Outline: 100 x 90 mm; four copper layers; all 192 schematic footprints on top,
+  plus four board-only M3 NPTH mounting holes. Nothing was placed underneath U1.
+- 105 passives use 0603, 27 use 0805 and five use 1206. No 0402 is used.
+  Larger capacitors retain voltage/effective-capacitance margin; power inductors,
+  fuse and polarized USB bulk are larger by function. Standard complete KiCad
+  land patterns were used, not stretched pads detached from their courtyards.
+- USB host is at the right edge, SD at the bottom, UART at the bottom-right,
+  SWD at the right, input power at the left, and reset/shunts at the top.
+  UART pin2 is labelled `3V3 IN`: this is the adapter supply, not target power out.
+  Pin legends are generated from the actual pad nets and remain on their pin rows.
+- Every component has a visible top reference. Test points have both references and
+  rail labels; abbreviations are listed in `review/label-review.json`. Dense north
+  reference text is 0.8 mm, with 0.13 mm strokes; other references are 0.85 mm.
+  This print size must be qualified with the fabricator. An enlarged PDF is provided
+  for soldering lookup. DRC checks silk clearance without hiding references.
+- Rotation0 has the lowest weighted pin-to-destination score among all four rotations
+  for the selected connector arrangement. All 31 per-pin SoC 100 nF capacitors have
+  explicit pin anchors recorded in the audit, rather than nearest-rail guesses.
+- Native placement DRC: **zero violations**, including pad clearance, shorts,
+  courtyards, holes, edges and silkscreen. Schematic parity: **zero issues**.
+  All native pad nets, values, footprint IDs and MPN fields also match the exported
+  schematic and source intent. **422 unconnected items remain**, because there are
+  zero tracks and zero vias. This is not a routed-board DRC pass.
+- General clearance is 0.20 mm, with a rule limited to pairs of pads inside U1 for
+  its fixed 0.17 mm adjacent-land gaps. The custom rule uses KiCad10's
+  `memberOfFootprint()` and was checked in native DRC. It does not relax route-to-pad
+  spacing. Default routing presets are 0.20 mm tracks and 0.60/0.30 mm vias.
+- Native rule areas reserve the USB escape strip against component placement and
+  prohibit vias around EP177 on all four copper layers. The separate no-via-in-pad
+  audit reports zero findings (there are no vias yet); repeat it after routing.
+
+The 3D review caught and corrected C89's native schematic instance retaining a
+1206 footprint after the source BOM had changed to the 150 uF polarized can.
+The generator now assigns footprint and MPN before creating the instance, and
+`verify.py` checks native footprint/value/MPN fields in addition to nets. The PCB
+uses the actual 6.3 x 5.8 mm capacitor footprint, and its clearance to USB-A was
+rechecked after the correction. ERC remains zero errors and warnings.
+
+All model paths are local. U1's stock LQFP176 model is a package-envelope aid,
+not a certified Sunplus mechanical model. Wurth inductors and the fuse use explicitly
+identified dimensional envelope models; see `review/model-manifest.json`. A render
+cannot qualify solderability, stencil/reflow, actual component height tolerances or
+an enclosure. U1's 0.4 mm leads and hidden exposed pad still need a suitable reflow
+process even though the surrounding passives are accessible 0603 and larger.
+
+### Routing work still required
+
+The dense north supply ring is the main remaining layout constraint. The longest
+straight-line pad-centre bypass distances are C53/MIPI pin153 at 11.04 mm,
+C69/PLL pin155 at 9.92 mm, C42/peripheral pin154 at 9.53 mm and C63/DDR pin158 at
+9.16 mm. These are **not routed path lengths** and are not evidence of acceptable
+loop inductance. Preserve the pin-specific connections, short ground returns and
+an unbroken reference plane; reassess these connections before approving routing.
+The main hand-solder access band was retained instead of crowding capacitors against
+fine-pitch lead tips. Moving parts again is allowed if the routed loop cannot be kept
+adequate; do not treat this placement as electrically frozen.
+
+U1 switch-to-inductor pad-centre distances are 8.64 mm for L5 and 6.47 mm for L6.
+Keep those switch loops direct and away from clocks; qualify ripple and transient
+behavior on the first article. Place ground vias outside solder lands and EP.
+Four layers are provisioned, with two continuous inner ground references planned
+and power on outer layers; no planes are filled yet. Select a real fabrication
+stackup before setting the USB 90-ohm geometry. No signal-integrity, thermal or
+power-integrity signoff is implied by the placement checks.
+
+The empty pre-placement board and original project settings are preserved in
+`../recovery-2026-12-10/pre-placement-A0.zip`. The active project contains only one
+board. `scripts/place.py` builds a candidate under `/tmp/sp7021-placement` and never
+overwrites the active board; `placement_labels.py` and `placement_review.py` operate
+on that candidate. Promote only after the checks and populated visual review pass.
+Run `prepare_models.py` after rebuilding footprint dependencies. The board-only
+MountingHole library entry must remain in `fp-lib-table`.
+
+## Placement requirements and release holds
 
 No vias in pads, including EP. Route EP ground to off-pad vias. The custom footprint
 adds the missing 9.3 mm square EP with 16 paste windows, about 60% paste coverage;
