@@ -1,0 +1,271 @@
+{
+  "result": "PASS_STATIC_CHECKS_ONLY",
+  "errors": [],
+  "independent_pin_assertions": 281,
+  "physical_parts": 244,
+  "board_only_holes": 4,
+  "footprints_by_side": {
+    "F": 108,
+    "B": 140
+  },
+  "RCL_package_counts": {
+    "1206": 5,
+    "0603": 141,
+    "0805": 27,
+    "larger/special": 5
+  },
+  "tracks": 0,
+  "vias": 0,
+  "native_unconnected_count": 647,
+  "critical_pad_distances": [
+    {
+      "from": "U2.3",
+      "to": "C7.1",
+      "straight_mm": 1.787
+    },
+    {
+      "from": "U2.4",
+      "to": "C7.2",
+      "straight_mm": 1.787
+    },
+    {
+      "from": "U3.3",
+      "to": "C12.1",
+      "straight_mm": 1.787
+    },
+    {
+      "from": "U3.4",
+      "to": "C12.2",
+      "straight_mm": 1.787
+    },
+    {
+      "from": "U1.60",
+      "to": "L5.1",
+      "straight_mm": 2.775
+    },
+    {
+      "from": "U1.168",
+      "to": "L6.1",
+      "straight_mm": 2.775
+    },
+    {
+      "from": "U1.59",
+      "to": "C14.1",
+      "straight_mm": 2.025
+    },
+    {
+      "from": "U1.167",
+      "to": "C16.1",
+      "straight_mm": 2.822
+    },
+    {
+      "from": "U16.1",
+      "to": "C96.1",
+      "straight_mm": 1.975
+    },
+    {
+      "from": "U16.5",
+      "to": "C97.1",
+      "straight_mm": 2.373
+    }
+  ],
+  "soc_decoupling": [
+    {
+      "ref": "C28",
+      "pin": 4,
+      "straight_mm": 1.573,
+      "side": "B"
+    },
+    {
+      "ref": "C29",
+      "pin": 24,
+      "straight_mm": 1.051,
+      "side": "B"
+    },
+    {
+      "ref": "C30",
+      "pin": 45,
+      "straight_mm": 1.646,
+      "side": "B"
+    },
+    {
+      "ref": "C31",
+      "pin": 78,
+      "straight_mm": 1.875,
+      "side": "B"
+    },
+    {
+      "ref": "C32",
+      "pin": 109,
+      "straight_mm": 1.48,
+      "side": "B"
+    },
+    {
+      "ref": "C34",
+      "pin": 33,
+      "straight_mm": 1.625,
+      "side": "B"
+    },
+    {
+      "ref": "C35",
+      "pin": 36,
+      "straight_mm": 1.502,
+      "side": "B"
+    },
+    {
+      "ref": "C36",
+      "pin": 57,
+      "straight_mm": 1.684,
+      "side": "B"
+    },
+    {
+      "ref": "C38",
+      "pin": 23,
+      "straight_mm": 1.502,
+      "side": "B"
+    },
+    {
+      "ref": "C39",
+      "pin": 46,
+      "straight_mm": 1.589,
+      "side": "B"
+    },
+    {
+      "ref": "C40",
+      "pin": 79,
+      "straight_mm": 1.261,
+      "side": "B"
+    },
+    {
+      "ref": "C41",
+      "pin": 108,
+      "straight_mm": 2.337,
+      "side": "B"
+    },
+    {
+      "ref": "C42",
+      "pin": 154,
+      "straight_mm": 4.015,
+      "side": "B"
+    },
+    {
+      "ref": "C44",
+      "pin": 35,
+      "straight_mm": 1.051,
+      "side": "B"
+    },
+    {
+      "ref": "C45",
+      "pin": 56,
+      "straight_mm": 0.725,
+      "side": "B"
+    },
+    {
+      "ref": "C47",
+      "pin": 34,
+      "straight_mm": 1.432,
+      "side": "B"
+    },
+    {
+      "ref": "C49",
+      "pin": 55,
+      "straight_mm": 2.652,
+      "side": "B"
+    },
+    {
+      "ref": "C51",
+      "pin": 136,
+      "straight_mm": 1.868,
+      "side": "F"
+    },
+    {
+      "ref": "C53",
+      "pin": 153,
+      "straight_mm": 3.838,
+      "side": "B"
+    },
+    {
+      "ref": "C55",
+      "pin": 156,
+      "straight_mm": 3.177,
+      "side": "F"
+    },
+    {
+      "ref": "C57",
+      "pin": 159,
+      "straight_mm": 2.783,
+      "side": "B"
+    },
+    {
+      "ref": "C58",
+      "pin": 161,
+      "straight_mm": 2.623,
+      "side": "B"
+    },
+    {
+      "ref": "C60",
+      "pin": 157,
+      "straight_mm": 3.24,
+      "side": "B"
+    },
+    {
+      "ref": "C61",
+      "pin": 166,
+      "straight_mm": 2.672,
+      "side": "B"
+    },
+    {
+      "ref": "C63",
+      "pin": 158,
+      "straight_mm": 3.342,
+      "side": "B"
+    },
+    {
+      "ref": "C64",
+      "pin": 160,
+      "straight_mm": 2.693,
+      "side": "B"
+    },
+    {
+      "ref": "C65",
+      "pin": 162,
+      "straight_mm": 1.554,
+      "side": "B"
+    },
+    {
+      "ref": "C67",
+      "pin": 163,
+      "straight_mm": 0.972,
+      "side": "B"
+    },
+    {
+      "ref": "C69",
+      "pin": 155,
+      "straight_mm": 3.663,
+      "side": "B"
+    },
+    {
+      "ref": "C71",
+      "pin": 129,
+      "straight_mm": 3.52,
+      "side": "B"
+    },
+    {
+      "ref": "C73",
+      "pin": 121,
+      "straight_mm": 3.601,
+      "side": "B"
+    }
+  ],
+  "usb_host_current_limit_mA": {
+    "min": 544.3462657647481,
+    "nom": 604.5578950873335,
+    "max": 673.1288729430745
+  },
+  "board_sha256": "906b5235179b5f2e50cb02d31dd67f7e41a048426db3ee3a752d62a043ab5606",
+  "limitations": [
+    "Unrouted candidate; no routed-loop, impedance or boot signoff.",
+    "Straight-line pad distances do not establish routed decoupling quality.",
+    "512 MB IF is the owner-reported target, not inspected chip marking."
+  ]
+}

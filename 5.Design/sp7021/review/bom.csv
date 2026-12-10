@@ -1,6 +1,6 @@
 Reference,Value,MPN,Footprint,DNP,Datasheet,Note
 U1,SP7021-IF / 512 MB,SP7021-IF,SP7021:SP7021_LQFP176_EP,False,https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579,One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.
-J1,SERVICE J1,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
+J1,USB-C POWER / 5V 3A,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
 F1,3A / 6V resettable,1812L300MR,Fuse:Fuse_1812_4532Metric,False,,
 C1,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
 C2,100n / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
@@ -169,22 +169,74 @@ C85,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
 U6,SN74LVC1T45DBVR,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf,VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.
 C86,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
 C87,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-J3,SERVICE J3,,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
 R26,10k,,Resistor_SMD:R_0603_1608Metric,False,,
 R27,100k,,Resistor_SMD:R_0603_1608Metric,False,,
 R28,100k,,Resistor_SMD:R_0603_1608Metric,False,,
 R29,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-U7,TPS2051BD,TPS2051BD,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,False,https://www.ti.com/lit/ds/symlink/tps2051b.pdf,
+U7,TPS2552DBVR,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/tps2552.pdf,Active LOW enable from CC role detection; reverse-voltage protection. Separate source bulk switch on USB control sheet.
 C88,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C89,150u / 16V,EEEFT1C151AP,Capacitor_SMD:CP_Elec_6.3x5.8,False,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFT1C151AP,"Polarized: pin 1 positive, pin 2 GND; 6.3mm diameter, 5.8mm height."
+C89,150u / 16V,EEEFT1C151AP,Capacitor_SMD:CP_Elec_6.3x5.8,False,https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf,Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.
 C90,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
 R30,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-U8,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,USB2.0 high-speed rated by ST; 3.5pF max. Verify complete channel in layout.
-J4,USB-A HOST,67643-3910,Connector_USB:USB_A_Molex_67643_Horizontal,False,,Host-only; no PC-to-PC A-A cable. Shield grounded at connector.
 J7,SERVICE J7,,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
 U9,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
 U10,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
 U11,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
+J4,USB-C OTG / RECOVERY,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
+U8,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.
+U12,TUSB320IRWBR,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,False,https://www.ti.com/lit/ds/symlink/tusb320.pdf,
+R31,900k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+R32,10k,,Resistor_SMD:R_0603_1608Metric,False,,
+C91,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+R33,43.2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+R34,1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+Q1,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article."
+Q2,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article."
+U13,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,
+Q3,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,False,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,
+R35,10k,,Resistor_SMD:R_0603_1608Metric,False,,
+R36,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+R37,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+C92,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+R38,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+R39,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+J8,HDMI-A OUTPUT,10029449-001RLF,Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal,False,,Type A 19 contacts plus four SH pads. Footprint manufacturer drawing must be checked against purchased connector.
+U14,TPD12S016PWR,TPD12S016PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,False,https://www.ti.com/lit/ds/symlink/tpd12s016.pdf,
+C93,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+C94,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+C95,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+J9,BPI-F2S 2x20 GPIO,,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,False,,Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.
+R40,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
+R41,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
+J3,USB-C DEBUG + UART,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
+R42,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+R43,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
+U15,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.
+U16,TLV75533PDBVR,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,
+C96,1u / 10V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
+C97,1u / 10V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
+U17,CH347T,CH347T,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,False,https://www.wch-ic.com/downloads/CH347DS1_PDF.html,
+R44,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
+R45,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
+R46,10k,,Resistor_SMD:R_0603_1608Metric,False,,
+C98,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+Y3,8MHz / CL12pF,1C208000BC0R,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,,CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.
+C99,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
+C100,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
+U18,"74LVC125APW,118","74LVC125APW,118",Package_SO:TSSOP-14_4.4x5mm_P0.65mm,False,https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf,
+U19,SN74LVC1G125DBVR,SN74LVC1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf,
+U20,SN74LVC1G74DCTR,SN74LVC1G74DCTR,SP7021:SSOP8_TI_DCT0008A,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf,
+SW2,DEBUG ARM,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,
+R47,10k,,Resistor_SMD:R_0603_1608Metric,False,,
+R48,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+R49,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+R50,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+R51,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+R52,100k,,Resistor_SMD:R_0603_1608Metric,False,,
+C101,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+C102,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+C103,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
+R53,10k,,Resistor_SMD:R_0603_1608Metric,False,,
 TP23,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
 TP24,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
 TP25,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."

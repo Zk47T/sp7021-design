@@ -1,22 +1,23 @@
 # Compact-board requirements and BPI header mapping
 
 The owner's 2026-12-11 correction supersedes the large boot-test board's form
-factor and reduced interface scope. The existing 100 x 90 mm CAD is a historical
-engineering baseline, **not the requested final board**. This directory records
-verified inputs to the redesign; it is not a completed replacement schematic.
+factor and reduced interface scope. The former 100 x 90 mm CAD is historical. The active A1 project now implements
+the corrected schematic and a 90 x 50 mm two-sided placement. See the
+[current engineering review](../compact-review.md); routing approval remains on hold.
 
 ## Required board
 
 - Compact, elongated board following the supplied connector arrangement. Grow
   beyond the earlier 65 x 30 mm concept only as actual footprints, routing and
-  hand-soldering access require. Final dimensions are not yet established.
+  hand-soldering access require. The current placement candidate measures 90 x 50 mm.
 - HDMI at one short edge and microSD at the opposite short edge.
 - One 2 x 20, 2.54 mm GPIO header along one long edge, as explicitly selected by
   the owner. Three USB-C receptacles along the opposite long edge.
 - USB-C functions: dedicated board power, SoC OTG, and onboard USB debug plus
   UART console. The debug port requires a real USB bridge, not raw JTAG signals
   on a USB connector. Keep A7 SWD distinct from ARM926/8051 JTAG and resolve
-  boot-strap interference. Bridge selection and its circuitry are unfinished.
+  boot-strap interference. CH347T mode3 and reset-cleared target isolation are now implemented;
+  debug operation has not been tested.
 - Preserve BPI-F2S header pin-to-SP7021-GPIO assignments so the archived BPI/
   Sunplus examples can be reused. Do not impose an independent Raspberry Pi
   pin map or promise Raspberry Pi software/HAT compatibility.
@@ -33,7 +34,8 @@ verified inputs to the redesign; it is not a completed replacement schematic.
 `bpi-f2s-header.csv` and `.json` give all 40 positions, all 28 unique GPIO package
 pins and their G_MX/pinmux indices. Mapping was checked against BPI-F2S V3 J45,
 the archived BH1750 header schematic, and the existing vendor package-pin audit.
-The JSON's status explicitly distinguishes this mapping from CAD implementation.
+The native A1 netlist is checked independently against every header position
+and each associated SoC package pin.
 
 Reference sources:
 

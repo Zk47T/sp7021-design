@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Historical A0 script disabled for A1. Use compact_place.py in a separate output directory.")
 """Audit the saved placement against the exported native netlist and declared anchors."""
 from pathlib import Path
 import pcbnew as k,json,math,hashlib,xml.etree.ElementTree as ET,collections,csv

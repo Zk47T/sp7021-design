@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Historical A0 script disabled for A1. Use compact_place.py in a separate output directory.")
 """Reproducible two-sided ECO from the committed A0 placement; writes /tmp only."""
 from pathlib import Path
 import subprocess, shutil, json, hashlib, math

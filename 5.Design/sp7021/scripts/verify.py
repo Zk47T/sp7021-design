@@ -5,6 +5,13 @@ import json,xml.etree.ElementTree as ET,hashlib
 P=Path(__file__).resolve().parents[1]
 parts=json.loads((P/'review/design.json').read_text())
 root=ET.parse(P/'review/sp7021.net.xml').getroot(); actual={}; errors=[]
+# Distinct hierarchical nets must not be hidden by basename normalization.
+named_domains={}
+for net in root.findall('./nets/net'):
+ name=net.attrib['name'];base=name.split('/')[-1]
+ if not base.startswith('unconnected-'):named_domains.setdefault(base,set()).add(name)
+for base,domains in named_domains.items():
+ if len(domains)>1:errors.append(f'Split same-name net {base}: {sorted(domains)}')
 for net in root.findall('./nets/net'):
  name=net.attrib['name'].split('/')[-1]
  for node in net.findall('node'):
@@ -28,7 +35,7 @@ for c in parts:
  mpn=nc.find("./fields/field[@name='MPN']")
  if (mpn.text or '')!=c['mpn']:errors.append(f"Native MPN mismatch {c['ref']}")
 # Independently transcribed from Sunplus V3 schematic and package pin table.
-critical={59:'DCDC09_VIN',60:'SW_CORE',58:'CORE_FB',61:'GND',167:'DCDC15_VIN',168:'SW_DDR',169:'GND',170:'GND',172:'DCDC12_DISABLED',177:'GND',159:'DDR_PHY_1V25',161:'DDR_PHY_1V25',163:'DDR_PLL_3V3',164:'DDR_VREF',165:'DDR_ZQ',173:'OTP_GND',98:'UART_TX',99:'UART_RX',102:'SWCLK',103:'SWDIO',112:'BOOT_MX2',113:'BOOT_MX6',116:'BOOT_MX3',117:'BOOT_MX4',118:'BOOT_MX5',119:'RESET_N',81:'SD_D1',82:'SD_D0',83:'SD_CLK',84:'SD_CMD',85:'SD_D3',86:'SD_D2',87:'SD_SEN',125:'USB_VBUS',126:'GND',127:'USB_DM',128:'USB_DP'}
+critical={59:'DCDC09_VIN',60:'SW_CORE',58:'CORE_FB',61:'GND',167:'DCDC15_VIN',168:'SW_DDR',169:'GND',170:'GND',172:'DCDC12_DISABLED',177:'GND',159:'DDR_PHY_1V25',161:'DDR_PHY_1V25',163:'DDR_PLL_3V3',164:'DDR_VREF',165:'DDR_ZQ',173:'OTP_GND',98:'UART_TX',99:'UART_RX',102:'SWCLK',103:'SWDIO',112:'BOOT_MX2',113:'BOOT_MX6',116:'BOOT_MX3',117:'BOOT_MX4',118:'BOOT_MX5',119:'RESET_N',81:'SD_D1',82:'SD_D0',83:'SD_CLK',84:'SD_CMD',85:'SD_D3',86:'SD_D2',87:'SD_SEN',125:'USB_VBUS',126:'USB_ID',127:'USB_DM',128:'USB_DP'}
 for pin,want in critical.items():
  if actual.get(('U1',str(pin)))!=want:errors.append(f'Critical SoC pin {pin}')
 if {p for r,p in actual if r=='U1'}!={str(i) for i in range(1,178)}:errors.append('SoC does not have exactly 177 distinct pins')
@@ -46,6 +53,7 @@ for net,rail in [('BOOT_MX2','AO_3V3'),('BOOT_MX3','AO_3V3'),('BOOT_MX4','AO_3V3
  if len(rs)!=1 or byref[rs[0]]['value']!='10k':errors.append(f'Default boot pull {net}')
 fp=json.loads((P/'review/footprint-audit.json').read_text())
 errors+=fp['errors']
+if fp['physical_parts'] != len([p for p in parts if not p['ref'].startswith('#')]):errors.append('Stale footprint audit part count')
 erc=(P/'review/erc.rpt').read_text()
 if 'ERC messages: 0  Errors 0  Warnings 0' not in erc:errors.append('ERC not clean')
 # Feedback extremes: regulator reference +/-1%, each resistor +/-0.1%.
@@ -54,9 +62,10 @@ report={'result':'FAIL' if errors else 'PASS','errors':errors,'physical_parts':f
 (P/'review/verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))
 files=list(P.glob('*.kicad_sch'))+[P/'SP7021.kicad_sym',P/'sp7021.kicad_pcb',P/'review/sp7021-schematic.pdf',P/'review/erc.rpt',P/'review/sp7021.net.xml']
-# Preserve placement evidence coverage when rerunning schematic verification.
+# Bind only current artifacts; historical milestone reports have their own provenance.
+files+=list((P/'3dmodels').glob('*'))+list((P/'scripts').glob('*.py'))
+files+=list(P.glob('*.kicad_pro'))+list(P.glob('*.kicad_dru'))+list((P/'footprints').rglob('*.kicad_mod'))
+files += [p for p in (P/'review').glob('*') if p.is_file() and p.name!='artifact-sha256.json']
 manifest_path=P/'review/artifact-sha256.json'
-previous=json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
-files=sorted(set(files+[P/name for name in previous]+[P/'review/two-sided-review.json']))
-manifest_path.write_text(json.dumps({str(f.relative_to(P)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.exists()},indent=2)+'\n')
+manifest_path.write_text(json.dumps({str(f.relative_to(P)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(set(files)) if f.exists()},indent=2)+'\n')
 raise SystemExit(bool(errors))

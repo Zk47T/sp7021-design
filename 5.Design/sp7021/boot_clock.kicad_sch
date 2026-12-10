@@ -5,8 +5,8 @@
   (paper "A2")
   (title_block
     (title "Clock, reset, straps and DDR references")
-    (date "2026-12-10")
-    (rev "A0")
+    (date "2026-12-11")
+    (rev "A1")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:U1"
@@ -994,27 +994,16 @@
                 (size 1.016 1.016))))))
       (symbol "U1_23_0"
         (rectangle
-          (start -19.05 17.78)
-          (end 19.05 -17.78)
+          (start -22.86 17.78)
+          (end 22.86 -17.78)
           (stroke
             (width 0.254)
             (type default))
           (fill
             (type none))))
       (symbol "U1_23_1"
-        (pin input line
-          (at -24.13 10.16 0)
-          (length 5.08)
-          (name "USB0_ID"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "126"
-            (effects
-              (font
-                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -24.13 5.08 0)
+          (at -27.94 7.62 0)
           (length 5.08)
           (name "USB1_DP"
             (effects
@@ -1025,7 +1014,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -24.13 -0 0)
+          (at -27.94 2.54 0)
           (length 5.08)
           (name "USB1_DM"
             (effects
@@ -1036,7 +1025,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at -24.13 -5.08 0)
+          (at -27.94 -2.54 0)
           (length 5.08)
           (name "USB1_ID"
             (effects
@@ -1047,7 +1036,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at -24.13 -10.16 0)
+          (at -27.94 -7.62 0)
           (length 5.08)
           (name "USB1_VBUS"
             (effects
@@ -1058,7 +1047,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 24.13 7.62 180)
+          (at 27.94 10.16 180)
           (length 5.08)
           (name "USB0_VBUS"
             (effects
@@ -1068,8 +1057,19 @@
             (effects
               (font
                 (size 1.016 1.016)))))
+        (pin input line
+          (at 27.94 5.08 180)
+          (length 5.08)
+          (name "USB0_ID"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "126"
+            (effects
+              (font
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 24.13 2.54 180)
+          (at 27.94 -0 180)
           (length 5.08)
           (name "USB0_DM"
             (effects
@@ -1080,7 +1080,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 24.13 -2.54 180)
+          (at 27.94 -5.08 180)
           (length 5.08)
           (name "USB0_DP"
             (effects
@@ -1091,7 +1091,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 24.13 -7.62 180)
+          (at 27.94 -10.16 180)
           (length 5.08)
           (name "USB_OC_N / GPIO_P0_00"
             (effects
@@ -1135,6 +1135,509 @@
                 (size 1.016 1.016))))))
       (symbol "U1_25_0"
         (rectangle
+          (start -24.13 33.02)
+          (end 24.13 -33.02)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_25_1"
+        (pin output line
+          (at 29.21 25.4 180)
+          (length 5.08)
+          (name "HDMITX_CN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "134"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 20.32 180)
+          (length 5.08)
+          (name "HDMITX_CP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "135"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 15.24 180)
+          (length 5.08)
+          (name "HDMITX_DN0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "137"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 10.16 180)
+          (length 5.08)
+          (name "HDMITX_DP0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "138"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 5.08 180)
+          (length 5.08)
+          (name "HDMITX_DN1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "139"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 -0 180)
+          (length 5.08)
+          (name "HDMITX_DP1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "140"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 -5.08 180)
+          (length 5.08)
+          (name "HDMITX_DN2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "141"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 29.21 -10.16 180)
+          (length 5.08)
+          (name "HDMITX_DP2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "142"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 29.21 -15.24 180)
+          (length 5.08)
+          (name "GPIO_P7_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "74"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 29.21 -20.32 180)
+          (length 5.08)
+          (name "GPIO_P7_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "76"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 29.21 -25.4 180)
+          (length 5.08)
+          (name "GPIO_P7_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "77"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_26_0"
+        (rectangle
+          (start -22.86 40.64)
+          (end 22.86 -40.64)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_26_1"
+        (pin bidirectional line
+          (at -27.94 33.02 0)
+          (length 5.08)
+          (name "GPIO_P1_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 27.94 0)
+          (length 5.08)
+          (name "GPIO_P1_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 22.86 0)
+          (length 5.08)
+          (name "GPIO_P1_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 17.78 0)
+          (length 5.08)
+          (name "GPIO_P1_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 12.7 0)
+          (length 5.08)
+          (name "GPIO_P2_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 7.62 0)
+          (length 5.08)
+          (name "GPIO_P2_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 2.54 0)
+          (length 5.08)
+          (name "GPIO_P2_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -2.54 0)
+          (length 5.08)
+          (name "GPIO_P2_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -7.62 0)
+          (length 5.08)
+          (name "GPIO_P2_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -12.7 0)
+          (length 5.08)
+          (name "GPIO_P2_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -17.78 0)
+          (length 5.08)
+          (name "GPIO_P2_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -22.86 0)
+          (length 5.08)
+          (name "GPIO_P2_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -27.94 0)
+          (length 5.08)
+          (name "GPIO_P3_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "26"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -27.94 -33.02 0)
+          (length 5.08)
+          (name "GPIO_P3_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "25"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 33.02 180)
+          (length 5.08)
+          (name "GPIO_P3_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "28"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 27.94 180)
+          (length 5.08)
+          (name "GPIO_P3_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "27"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 22.86 180)
+          (length 5.08)
+          (name "GPIO_P3_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "29"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 17.78 180)
+          (length 5.08)
+          (name "GPIO_P3_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "31"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 12.7 180)
+          (length 5.08)
+          (name "GPIO_P3_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "30"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 7.62 180)
+          (length 5.08)
+          (name "GPIO_P3_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "32"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 2.54 180)
+          (length 5.08)
+          (name "GPIO_P4_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "38"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -2.54 180)
+          (length 5.08)
+          (name "GPIO_P4_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "37"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -7.62 180)
+          (length 5.08)
+          (name "GPIO_P4_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "39"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -12.7 180)
+          (length 5.08)
+          (name "GPIO_P4_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "41"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -17.78 180)
+          (length 5.08)
+          (name "GPIO_P4_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "40"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -22.86 180)
+          (length 5.08)
+          (name "GPIO_P4_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "43"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -27.94 180)
+          (length 5.08)
+          (name "GPIO_P4_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "42"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 27.94 -33.02 180)
+          (length 5.08)
+          (name "GPIO_P4_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "44"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_27_0"
+        (rectangle
+          (start -26.67 15.24)
+          (end 26.67 -15.24)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_27_1"
+        (pin output line
+          (at 31.75 7.62 180)
+          (length 5.08)
+          (name "JTAG_TDO_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "104"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 31.75 2.54 180)
+          (length 5.08)
+          (name "JTAG_RTCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "105"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 31.75 -2.54 180)
+          (length 5.08)
+          (name "JTAG_TCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "106"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin input line
+          (at 31.75 -7.62 180)
+          (length 5.08)
+          (name "JTAG_TMS_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "107"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_28_0"
+        (rectangle
           (start -31.75 35.56)
           (end 31.75 -35.56)
           (stroke
@@ -1142,7 +1645,7 @@
             (type default))
           (fill
             (type none))))
-      (symbol "U1_25_1"
+      (symbol "U1_28_1"
         (pin bidirectional line
           (at -36.83 27.94 0)
           (length 5.08)
@@ -1245,324 +1748,6 @@
         (pin bidirectional line
           (at -36.83 -17.78 0)
           (length 5.08)
-          (name "GPIO_P1_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "11"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -22.86 0)
-          (length 5.08)
-          (name "GPIO_P1_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "12"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -27.94 0)
-          (length 5.08)
-          (name "GPIO_P1_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "13"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 27.94 180)
-          (length 5.08)
-          (name "GPIO_P1_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "14"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 22.86 180)
-          (length 5.08)
-          (name "GPIO_P2_00"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "15"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 17.78 180)
-          (length 5.08)
-          (name "GPIO_P2_01"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "16"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 12.7 180)
-          (length 5.08)
-          (name "GPIO_P2_02"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "17"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 7.62 180)
-          (length 5.08)
-          (name "GPIO_P2_03"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "18"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 2.54 180)
-          (length 5.08)
-          (name "GPIO_P2_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "19"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -2.54 180)
-          (length 5.08)
-          (name "GPIO_P2_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "20"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -7.62 180)
-          (length 5.08)
-          (name "GPIO_P2_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "21"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -12.7 180)
-          (length 5.08)
-          (name "GPIO_P2_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "22"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -17.78 180)
-          (length 5.08)
-          (name "GPIO_P3_00"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "25"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -22.86 180)
-          (length 5.08)
-          (name "GPIO_P3_01"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "26"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -27.94 180)
-          (length 5.08)
-          (name "GPIO_P3_02"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "27"
-            (effects
-              (font
-                (size 1.016 1.016))))))
-      (symbol "U1_26_0"
-        (rectangle
-          (start -31.75 35.56)
-          (end 31.75 -35.56)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_26_1"
-        (pin bidirectional line
-          (at -36.83 27.94 0)
-          (length 5.08)
-          (name "GPIO_P3_03"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "28"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 22.86 0)
-          (length 5.08)
-          (name "GPIO_P3_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "29"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 17.78 0)
-          (length 5.08)
-          (name "GPIO_P3_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "30"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 12.7 0)
-          (length 5.08)
-          (name "GPIO_P3_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "31"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 7.62 0)
-          (length 5.08)
-          (name "GPIO_P3_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "32"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 2.54 0)
-          (length 5.08)
-          (name "GPIO_P4_00"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "37"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -2.54 0)
-          (length 5.08)
-          (name "GPIO_P4_01"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "38"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -7.62 0)
-          (length 5.08)
-          (name "GPIO_P4_02"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "39"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -12.7 0)
-          (length 5.08)
-          (name "GPIO_P4_03"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "40"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -17.78 0)
-          (length 5.08)
-          (name "GPIO_P4_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "41"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -22.86 0)
-          (length 5.08)
-          (name "GPIO_P4_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "42"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -27.94 0)
-          (length 5.08)
-          (name "GPIO_P4_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "43"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 27.94 180)
-          (length 5.08)
-          (name "GPIO_P4_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "44"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 22.86 180)
-          (length 5.08)
           (name "GPIO_P5_00"
             (effects
               (font
@@ -1572,7 +1757,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 17.78 180)
+          (at -36.83 -22.86 0)
           (length 5.08)
           (name "GPIO_P5_01"
             (effects
@@ -1583,7 +1768,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 12.7 180)
+          (at -36.83 -27.94 0)
           (length 5.08)
           (name "GPIO_P5_02"
             (effects
@@ -1594,7 +1779,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 7.62 180)
+          (at 36.83 27.94 180)
           (length 5.08)
           (name "GPIO_P5_03"
             (effects
@@ -1605,7 +1790,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 2.54 180)
+          (at 36.83 22.86 180)
           (length 5.08)
           (name "GPIO_P5_04"
             (effects
@@ -1616,7 +1801,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -2.54 180)
+          (at 36.83 17.78 180)
           (length 5.08)
           (name "GPIO_P5_05"
             (effects
@@ -1627,7 +1812,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -7.62 180)
+          (at 36.83 12.7 180)
           (length 5.08)
           (name "GPIO_P5_06"
             (effects
@@ -1638,7 +1823,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at 36.83 7.62 180)
           (length 5.08)
           (name "GPIO_P5_07"
             (effects
@@ -1649,7 +1834,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at 36.83 2.54 180)
           (length 5.08)
           (name "GPIO_P6_00"
             (effects
@@ -1660,7 +1845,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at 36.83 -2.54 180)
           (length 5.08)
           (name "GPIO_P6_01"
             (effects
@@ -1671,7 +1856,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at 36.83 -7.62 180)
           (length 5.08)
           (name "GPIO_P6_02"
             (effects
@@ -1680,19 +1865,9 @@
           (number "64"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_27_0"
-        (rectangle
-          (start -31.75 35.56)
-          (end 31.75 -35.56)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_27_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 27.94 0)
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "GPIO_P6_03"
             (effects
@@ -1703,7 +1878,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 22.86 0)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "GPIO_P6_04"
             (effects
@@ -1714,7 +1889,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 17.78 0)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "GPIO_P6_05"
             (effects
@@ -1725,7 +1900,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 12.7 0)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "GPIO_P6_06"
             (effects
@@ -1734,9 +1909,19 @@
           (number "68"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_29_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_29_1"
         (pin bidirectional line
-          (at -36.83 7.62 0)
+          (at -36.83 27.94 0)
           (length 5.08)
           (name "GPIO_P6_07"
             (effects
@@ -1747,7 +1932,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 2.54 0)
+          (at -36.83 22.86 0)
           (length 5.08)
           (name "GPIO_P7_00"
             (effects
@@ -1758,7 +1943,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -2.54 0)
+          (at -36.83 17.78 0)
           (length 5.08)
           (name "GPIO_P7_01"
             (effects
@@ -1769,7 +1954,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -7.62 0)
+          (at -36.83 12.7 0)
           (length 5.08)
           (name "GPIO_P7_02"
             (effects
@@ -1780,7 +1965,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -12.7 0)
+          (at -36.83 7.62 0)
           (length 5.08)
           (name "GPIO_P7_03"
             (effects
@@ -1791,18 +1976,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -17.78 0)
-          (length 5.08)
-          (name "GPIO_P7_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "74"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -22.86 0)
+          (at -36.83 2.54 0)
           (length 5.08)
           (name "GPIO_P7_05"
             (effects
@@ -1813,29 +1987,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -27.94 0)
-          (length 5.08)
-          (name "GPIO_P7_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "76"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 27.94 180)
-          (length 5.08)
-          (name "GPIO_P7_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "77"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 22.86 180)
+          (at -36.83 -2.54 0)
           (length 5.08)
           (name "GPIO_P8_00"
             (effects
@@ -1846,7 +1998,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 17.78 180)
+          (at -36.83 -7.62 0)
           (length 5.08)
           (name "EMMC_CMD"
             (effects
@@ -1857,7 +2009,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 12.7 180)
+          (at -36.83 -12.7 0)
           (length 5.08)
           (name "EMMC_D5"
             (effects
@@ -1868,7 +2020,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 7.62 180)
+          (at -36.83 -17.78 0)
           (length 5.08)
           (name "EMMC_D3"
             (effects
@@ -1879,7 +2031,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 2.54 180)
+          (at -36.83 -22.86 0)
           (length 5.08)
           (name "EMMC_D4"
             (effects
@@ -1890,7 +2042,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -2.54 180)
+          (at -36.83 -27.94 0)
           (length 5.08)
           (name "EMMC_D0"
             (effects
@@ -1901,7 +2053,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -7.62 180)
+          (at 36.83 27.94 180)
           (length 5.08)
           (name "EMMC_D1"
             (effects
@@ -1912,7 +2064,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at 36.83 22.86 180)
           (length 5.08)
           (name "EMMC_CLK"
             (effects
@@ -1923,7 +2075,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at 36.83 17.78 180)
           (length 5.08)
           (name "EMMC_D2"
             (effects
@@ -1934,7 +2086,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at 36.83 12.7 180)
           (length 5.08)
           (name "EMMC_D7"
             (effects
@@ -1945,7 +2097,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at 36.83 7.62 180)
           (length 5.08)
           (name "EMMC_D6"
             (effects
@@ -1954,19 +2106,9 @@
           (number "97"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_28_0"
-        (rectangle
-          (start -31.75 35.56)
-          (end 31.75 -35.56)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_28_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 27.94 0)
+          (at 36.83 2.54 180)
           (length 5.08)
           (name "USB0_VBUS_EN"
             (effects
@@ -1977,7 +2119,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 22.86 0)
+          (at 36.83 -2.54 180)
           (length 5.08)
           (name "USB1_VBUS_EN"
             (effects
@@ -1988,139 +2130,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 17.78 0)
-          (length 5.08)
-          (name "JTAG_TDO_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "104"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 12.7 0)
-          (length 5.08)
-          (name "JTAG_RTCK_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "105"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 7.62 0)
-          (length 5.08)
-          (name "JTAG_TCK_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "106"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 2.54 0)
-          (length 5.08)
-          (name "JTAG_TMS_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "107"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -2.54 0)
-          (length 5.08)
-          (name "HDMITX_CN"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "134"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -7.62 0)
-          (length 5.08)
-          (name "HDMITX_CP"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "135"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -12.7 0)
-          (length 5.08)
-          (name "HDMITX_DN0"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "137"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -17.78 0)
-          (length 5.08)
-          (name "HDMITX_DP0"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "138"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -22.86 0)
-          (length 5.08)
-          (name "HDMITX_DN1"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "139"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -27.94 0)
-          (length 5.08)
-          (name "HDMITX_DP1"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "140"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 27.94 180)
-          (length 5.08)
-          (name "HDMITX_DN2"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "141"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 22.86 180)
-          (length 5.08)
-          (name "HDMITX_DP2"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "142"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 17.78 180)
+          (at 36.83 -7.62 180)
           (length 5.08)
           (name "MIPI_D3N"
             (effects
@@ -2131,7 +2141,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 12.7 180)
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "MIPI_D3P"
             (effects
@@ -2142,7 +2152,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 7.62 180)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "MIPI_D1N"
             (effects
@@ -2153,7 +2163,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 2.54 180)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "MIPI_D1P"
             (effects
@@ -2164,7 +2174,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -2.54 180)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "MIPI_SN"
             (effects
@@ -2173,9 +2183,19 @@
           (number "147"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_30_0"
+        (rectangle
+          (start -31.75 22.86)
+          (end 31.75 -22.86)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_30_1"
         (pin bidirectional line
-          (at 36.83 -7.62 180)
+          (at -36.83 15.24 0)
           (length 5.08)
           (name "MIPI_SP"
             (effects
@@ -2186,7 +2206,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at -36.83 10.16 0)
           (length 5.08)
           (name "MIPI_D0N"
             (effects
@@ -2197,7 +2217,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at -36.83 5.08 0)
           (length 5.08)
           (name "MIPI_D0P"
             (effects
@@ -2208,7 +2228,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at -36.83 -0 0)
           (length 5.08)
           (name "MIPI_D2N"
             (effects
@@ -2219,7 +2239,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at -36.83 -5.08 0)
           (length 5.08)
           (name "MIPI_D2P"
             (effects
@@ -2228,19 +2248,9 @@
           (number "152"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_29_0"
-        (rectangle
-          (start -31.75 10.16)
-          (end 31.75 -10.16)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_29_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 2.54 0)
+          (at -36.83 -10.16 0)
           (length 5.08)
           (name "GPIO_P0_01"
             (effects
@@ -2251,7 +2261,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -2.54 0)
+          (at -36.83 -15.24 0)
           (length 5.08)
           (name "GPIO_P0_02"
             (effects
@@ -6132,13 +6142,13 @@
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ba91e604-9dfb-5050-b5d6-37bebd4aeef8"
           (reference "J6")
           (unit 1)))))
-  (text "No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares straps and is deliberately not exposed."
+  (text "No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares MX2/MX6; its buffer stays disabled until DEBUG ARM is pressed after reset."
     (at 270 365 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left top))
-    (uuid bb22860b-4d0f-5cca-b64f-f266679926fa))
+    (uuid 5b9f8f03-70c3-55a5-96f2-7369e97aa295))
   (no_connect
     (at 64.77 337.82)
     (uuid d68b9d52-01ed-5f97-954b-dade3d97de34))
@@ -7383,20 +7393,34 @@
         (size 1.016 1.016))
       (justify left bottom))
     (uuid 01833fbd-c4ec-5469-bc92-b4c1be556c8f))
-  (label "BOOT_MX2"
+  (global_label "BOOT_MX2"
+    (shape bidirectional)
     (at 130.81 325.12 0)
     (effects
       (font
         (size 1.016 1.016))
-      (justify left bottom))
-    (uuid bbd9f6d1-c4d7-55c6-9ee7-81d60f91287f))
-  (label "BOOT_MX6"
+      (justify left))
+    (uuid bbd9f6d1-c4d7-55c6-9ee7-81d60f91287f)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 130.81 325.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
+  (global_label "BOOT_MX6"
+    (shape bidirectional)
     (at 130.81 330.2 0)
     (effects
       (font
         (size 1.016 1.016))
-      (justify left bottom))
-    (uuid 1cff8d3e-7ca6-551a-a490-f7e7a0ae06c2))
+      (justify left))
+    (uuid 1cff8d3e-7ca6-551a-a490-f7e7a0ae06c2)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 130.81 330.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
   (label "WAKE_IN"
     (at 130.81 335.28 0)
     (effects
@@ -7460,13 +7484,20 @@
         (font
           (size 1.27 1.27))
         (hide yes))))
-  (label "BOOT_MX2"
+  (global_label "BOOT_MX2"
+    (shape bidirectional)
     (at 198.12 325.12 0)
     (effects
       (font
         (size 1.016 1.016))
-      (justify left bottom))
-    (uuid dfcd446d-cc4d-57db-ae87-2bf3345470c4))
+      (justify left))
+    (uuid dfcd446d-cc4d-57db-ae87-2bf3345470c4)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 198.12 325.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
   (global_label "AO_3V3"
     (shape bidirectional)
     (at 236.22 299.72 180)
@@ -7578,13 +7609,20 @@
         (size 1.016 1.016))
       (justify left bottom))
     (uuid 149c32f8-f6c7-5c4e-98d2-0800d6ee1e26))
-  (label "BOOT_MX6"
-    (at 434.34 309.88 0)
+  (global_label "BOOT_MX6"
+    (shape bidirectional)
+    (at 434.34 309.88 180)
     (effects
       (font
         (size 1.016 1.016))
-      (justify left bottom))
-    (uuid e5081cb4-928c-584d-b30d-0ea8850bea85))
+      (justify right))
+    (uuid e5081cb4-928c-584d-b30d-0ea8850bea85)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 434.34 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
   (symbol
     (lib_id "SP7021:GND")
     (at 434.34 331.47 0)
@@ -7640,13 +7678,20 @@
         (size 1.016 1.016))
       (justify left bottom))
     (uuid fa801d53-38d0-51a0-8c09-333814caf4c1))
-  (label "BOOT_MX6"
-    (at 444.5 309.88 0)
+  (global_label "BOOT_MX6"
+    (shape bidirectional)
+    (at 444.5 309.88 180)
     (effects
       (font
         (size 1.016 1.016))
-      (justify left bottom))
-    (uuid 4347cfd8-874a-5d51-a6ab-6b535f6e616f))
+      (justify right))
+    (uuid 4347cfd8-874a-5d51-a6ab-6b535f6e616f)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 444.5 309.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes))))
   (global_label "RESET_N"
     (shape bidirectional)
     (at 354.33 88.9 0)

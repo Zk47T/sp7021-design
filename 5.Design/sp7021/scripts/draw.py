@@ -75,8 +75,8 @@ class Drawing:
    # SP7021 2350: turn the graphic with the pins, so a flipped diode/LED still points from pad 2 (A) to pad 1 (K).
    shape=re.sub(r'\((start|end|mid|xy|center) (-?[\d.]+) (-?[\d.]+)\)',lambda m:'('+m[1]+' '+f(-float(m[2]))+' '+f(-float(m[3]))+')',shape)
   self.styles[ref][1]={'pins':pins,'width':5.08,'height':5.08,'caption':'','shape':shape,'passive':True,'vertical':vertical}
- def mos(self,ref):
-  self.styles[ref][1]={'pins':{'1':(-7.62,0,0),'2':(2.54,7.62,90),'3':(2.54,-7.62,270)},'width':7.62,'height':10.16,'caption':'','mos':True,'shape':poly([(-2.54,0),(-1.27,0)])+poly([(-1.27,-2.54),(-1.27,2.54)])+poly([(0,-2.54),(0,-1.27)])+poly([(0,-.635),(0,.635)])+poly([(0,1.27),(0,2.54)])+poly([(0,-2.54),(2.54,-2.54),(2.54,-5.08)])+poly([(0,2.54),(2.54,2.54),(2.54,5.08)])+poly([(0,0),(2.54,0),(2.54,2.54)])+poly([(0,0),(1.27,-.635),(1.27,.635),(0,0)])}
+ def mos(self,ref,pmos=False):
+  self.styles[ref][1]={'pins':{'1':(-7.62,0,0),'2':(2.54,7.62,90),'3':(2.54,-7.62,270)},'width':7.62,'height':10.16,'caption':'','mos':True,'shape':poly([(-2.54,0),(-1.27,0)])+poly([(-1.27,-2.54),(-1.27,2.54)])+poly([(0,-2.54),(0,-1.27)])+poly([(0,-.635),(0,.635)])+poly([(0,1.27),(0,2.54)])+poly([(0,-2.54),(2.54,-2.54),(2.54,-5.08)])+poly([(0,2.54),(2.54,2.54),(2.54,5.08)])+poly([(0,0),(2.54,0),(2.54,2.54)])+poly([(1.27,0),(0,-.635),(0,.635),(1.27,0)] if pmos else [(0,0),(1.27,-.635),(1.27,.635),(0,0)])}
  def sheet(self,name,title,subtitle):
   s=Sheet(self,name,title,subtitle,len(self.sheets)+1);self.sheets.append(s);return s
  def symbol(self,ref):
@@ -115,7 +115,7 @@ class Drawing:
   (self.folder/'review/layout.json').write_text(json.dumps({'sheets':[s.report() for s in self.sheets],'placed_units':dict(self.placed)},indent=2)+'\n')
   # Root sheet contains power circuitry.
 
-def header(title,u):return f'(kicad_sch (version 20250114) (generator "eeschema") (uuid {u}) (paper "A2") (title_block (title {q(title)}) (date "2026-12-10") (rev "A0") (company "SP7021-IF minimal boot board | engineering review"))'
+def header(title,u):return f'(kicad_sch (version 20250114) (generator "eeschema") (uuid {u}) (paper "A2") (title_block (title {q(title)}) (date "2026-12-11") (rev "A1") (company "SP7021-IF minimal boot board | engineering review"))'
 def drawtext(t,x,y,size=1.27,bold=False):return f'(text {q(t)} (at {f(x)} {f(y)} 0) '+effects(size,'left top',bold=bold)+f' (uuid {uid((t,x,y))}))'
 
 class Sheet:

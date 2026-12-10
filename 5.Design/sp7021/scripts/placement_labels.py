@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Historical A0 script disabled for A1. Use compact_place.py in a separate output directory.")
 """Keep readable references near bodies and clear of pad openings; native DRC follows."""
 from pathlib import Path
 import pcbnew as k,json,math

@@ -28,6 +28,9 @@ for part in parts:
  if not fp or fp.startswith('SP7021:'):continue
  lib,name=fp.split(':');libs.add(lib);src=Path('/usr/share/kicad/footprints')/(lib+'.pretty')/(name+'.kicad_mod');assert src.exists(),src
  dest=P/'footprints'/(lib+'.pretty');dest.mkdir(exist_ok=True);shutil.copyfile(src,dest/src.name)
+# Board-only mounting holes are portable dependencies too.
+lib='MountingHole';libs.add(lib);dest=P/'footprints'/(lib+'.pretty');dest.mkdir(exist_ok=True)
+shutil.copyfile('/usr/share/kicad/footprints/MountingHole.pretty/MountingHole_2.7mm_M2.5.kicad_mod',dest/'MountingHole_2.7mm_M2.5.kicad_mod')
 (P/'fp-lib-table').write_text('(fp_lib_table (version 7)\n'+''.join(f'(lib (name "{lib}") (type "KiCad") (uri "${{KIPRJMOD}}/footprints/{lib}.pretty") (options "") (descr "Project-local dependency"))\n' for lib in sorted(libs))+')\n')
 errors=[]
 for part in parts:

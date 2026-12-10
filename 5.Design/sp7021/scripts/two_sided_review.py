@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Historical A0 script disabled for A1. Use compact_place.py in a separate output directory.")
 """Compare ECO placement to the exact previous commit and check assembly geometry."""
 from pathlib import Path
 import pcbnew as k,json,hashlib,subprocess,math

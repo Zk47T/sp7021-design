@@ -26,3 +26,6 @@ _autosave-*
 .DS_Store
 .env
 .env.*
+
+# Generated experimental placement candidates; active CAD is promoted explicitly.
+/5.Design/sp7021/results/

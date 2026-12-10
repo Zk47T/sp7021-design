@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Historical A0 script disabled for A1. Use compact_place.py in a separate output directory.")
 """Rebuild a placement candidate in /tmp; never overwrites the reviewed project board."""
 from pathlib import Path
 import pcbnew as k, json, math, re, shutil, xml.etree.ElementTree as ET

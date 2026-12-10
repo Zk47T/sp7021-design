@@ -1,4 +1,4 @@
-ERC report (2026-12-10T23:41:52, Encoding UTF8)
+ERC report (2026-12-11T06:26:04, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -7,7 +7,17 @@ Report includes: Errors, Warnings
 
 ***** Sheet /Clock, reset, straps and DDR references/
 
-***** Sheet /SD boot, UART console, USB recovery and SWD/
+***** Sheet /SD boot, console isolation and A7 SWD/
+
+***** Sheet /USB-C roles and isolated VBUS paths/
+
+***** Sheet /HDMI output and protection/
+
+***** Sheet /BPI-F2S compatible 40-pin expansion/
+
+***** Sheet /USB debug bridge and console/
+
+***** Sheet /Debug isolation and boot-strap protection/
 
 ***** Sheet /Unused SoC pins and placement requirements/
 

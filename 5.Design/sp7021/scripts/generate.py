@@ -16,6 +16,15 @@ def ind(v,a,b,mpn=''):return two('L',v,a,b,'SP7021:WE_LHMI_7030',mpn)
 def bead(a,b):return two('L','60R@100MHz / 3A',a,b,'Inductor_SMD:L_0603_1608Metric','ACMS160808A600',note='Vendor reference bead: DCR <=40mR. Verify current and DC bias.')
 def header(ref,nets,names=None):
  return add(ref,'SERVICE '+ref,[(i+1,(names or nets)[i] or 'NC','passive') for i in range(len(nets))],dict(enumerate(nets,1)),f'Connector_PinHeader_2.54mm:PinHeader_1x{len(nets):02}_P2.54mm_Vertical',note='Pin labels are from board viewpoint; no unlabelled power output.')
+def usb_c(ref,title,vbus,dm=None,dp=None):
+ names=['A1','A4','A5','A6','A7','A8','A9','A12','B1','B4','B5','B6','B7','B8','B9','B12','SH']
+ nets={n:None for n in names}
+ for n in ['A1','A12','B1','B12','SH']:nets[n]='GND'
+ for n in ['A4','A9','B4','B9']:nets[n]=vbus
+ for n in ['A6','B6']:nets[n]=dp
+ for n in ['A7','B7']:nets[n]=dm
+ nets.update(A5=ref+'_CC1',B5=ref+'_CC2')
+ return add(ref,title,[(n,n,'passive') for n in names],nets,'SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge','TYPE-C-31-M-12',note='USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.')
 # SoC pin identities from vendor cross-check. Additional EP is explicitly present.
 audit=list(csv.DictReader((P.parent/'recovery-2026-12-10/pin-audit.csv').open()))
 SOC={int(r['pin']):r['community_name'] for r in audit if r['pin']!='177'};SOC[177]='EP_GND'
@@ -25,9 +34,14 @@ for n in [61,169,170,177]:N[n]='GND';T[n]='power_in'
 groups=[('IO_3V3','3V3',[4,24,45,78,109]),('CORE_0V9','CORE_RAW',[33,36,57]),('PERIPH_1V25','1V25',[23,46,79,108,154]),('A_1V25','1V25',[35,56]),('STH_1V25','1V25',[34]),('EST_1V25','1V25',[55]),('HDMI_1V25','1V25',[136]),('MIPI_1V25','1V25',[153]),('PLL_1V25','1V25',[156]),('DDR_PHY_1V25','1V25',[159,161]),('DDR_K_1V5','DDR_RAW',[157,166]),('DDR_PHY_1V5','DDR_RAW',[158,160,162]),('DDR_PLL_3V3','3V3',[163]),('PLL_3V3','3V3',[155]),('USB_3V3','3V3',[129]),('AO_3V3','3V3',[121])]
 for net,src,ns in groups:
  for n in ns:N[n]=net;T[n]='power_in'
-for n,net,typ in [(59,'DCDC09_VIN','power_in'),(60,'SW_CORE','power_out'),(58,'CORE_FB','input'),(167,'DCDC15_VIN','power_in'),(168,'SW_DDR','power_out'),(172,'DCDC12_DISABLED','power_in'),(171,None,'no_connect'),(173,'OTP_GND','input'),(122,'RTC_VBAT','passive'),(164,'DDR_VREF','input'),(165,'DDR_ZQ','passive'),(110,'XTAL_IN','input'),(111,'XTAL_OUT','output'),(123,'RTC_IN','input'),(124,'RTC_OUT','output'),(119,'RESET_N','input'),(120,'PWR_EN','output'),(114,None,'bidirectional'),(115,'WAKE_IN','input'),(112,'BOOT_MX2','bidirectional'),(113,'BOOT_MX6','bidirectional'),(116,'BOOT_MX3','bidirectional'),(117,'BOOT_MX4','bidirectional'),(118,'BOOT_MX5','bidirectional'),(98,'UART_TX','output'),(99,'UART_RX','input'),(102,'SWCLK','input'),(103,'SWDIO','bidirectional'),(125,'USB_VBUS','input'),(126,'GND','input'),(127,'USB_DM','bidirectional'),(128,'USB_DP','bidirectional'),(130,None,'bidirectional'),(131,None,'bidirectional'),(132,'USB1_ID','input'),(133,'GND','input'),(174,'USB_OC_N','input')]:N[n]=net;T[n]=typ
+for n,net,typ in [(59,'DCDC09_VIN','power_in'),(60,'SW_CORE','power_out'),(58,'CORE_FB','input'),(167,'DCDC15_VIN','power_in'),(168,'SW_DDR','power_out'),(172,'DCDC12_DISABLED','power_in'),(171,None,'no_connect'),(173,'OTP_GND','input'),(122,'RTC_VBAT','passive'),(164,'DDR_VREF','input'),(165,'DDR_ZQ','passive'),(110,'XTAL_IN','input'),(111,'XTAL_OUT','output'),(123,'RTC_IN','input'),(124,'RTC_OUT','output'),(119,'RESET_N','input'),(120,'PWR_EN','output'),(114,None,'bidirectional'),(115,'WAKE_IN','input'),(112,'BOOT_MX2','bidirectional'),(113,'BOOT_MX6','bidirectional'),(116,'BOOT_MX3','bidirectional'),(117,'BOOT_MX4','bidirectional'),(118,'BOOT_MX5','bidirectional'),(98,'UART_TX','output'),(99,'UART_RX','input'),(102,'SWCLK','input'),(103,'SWDIO','bidirectional'),(125,'USB_VBUS','input'),(126,'USB_ID','input'),(127,'USB_DM','bidirectional'),(128,'USB_DP','bidirectional'),(130,None,'bidirectional'),(131,None,'bidirectional'),(132,'USB1_ID','input'),(133,'GND','input'),(174,'USB_OC_N','input')]:N[n]=net;T[n]=typ
 for n,s in [(81,'D1'),(82,'D0'),(83,'CLK'),(84,'CMD'),(85,'D3'),(86,'D2'),(87,'SEN')]:N[n]='SD_'+s;T[n]='output' if s=='CLK' else 'input' if s=='SEN' else 'bidirectional'
 for n in [81,82,83,84,85,86,87,112,113,115,116,117,118,174]:SOC[n]=N[n]+' / '+SOC[n]
+header_map=json.loads((P/'review/compact-redesign/bpi-f2s-header.json').read_text())['pins']
+for h in header_map:
+ if h['sp7021_package_pin'] is not None:N[h['sp7021_package_pin']]=h['signal']
+for n,net,typ in [(74,'HDMI_HPD','input'),(76,'HDMI_SDA','bidirectional'),(77,'HDMI_SCL','bidirectional'),(104,'A926_TDO','output'),(105,None,'output'),(106,'A926_TCK','input'),(107,'A926_TMS','input')]:N[n]=net;T[n]=typ
+for n,net in [(134,'HDMI_CN'),(135,'HDMI_CP'),(137,'HDMI_D0N'),(138,'HDMI_D0P'),(139,'HDMI_D1N'),(140,'HDMI_D1P'),(141,'HDMI_D2N'),(142,'HDMI_D2P')]:N[n]=net;T[n]='output'
 add('U1','SP7021-IF / 512 MB',[(n,SOC[n],T[n]) for n in SOC],N,'SP7021:SP7021_LQFP176_EP','SP7021-IF','https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579','One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.')
 d=Drawing(P,PARTS)
 # Add functions register into Drawing as parts are constructed.
@@ -51,13 +65,13 @@ def soc(s,ns,x,y,width=40.64,right=None):
  assert not used.intersection(ns),used.intersection(ns)
  unit+=1;used.update(ns);left=ns if right is None else [n for n in ns if n not in right]
  box(s,'U1',x,y,left=left,right=right or [],width=width,unit=unit);return unit
-s=d.sheet('sp7021','Power entry and conversion','A0 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
+s=d.sheet('sp7021','Power entry and conversion','A1 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
 s.section('1. INPUT: REGULATED 5 V / 3 A SUPPLY',20,42)
-header('J1',['5V_IN','GND'],['+5V_IN','GND']);box(s,'J1',45,72,right=[1,2],width=25.4)
-fuse=two('F','3A / 6V resettable','5V_IN','5V','Fuse:Fuse_1812_4532Metric','1812L300MR');passive(s,fuse,90,69.85)
-connect(s,'J1',1,fuse,1)
+usb_c('J1','USB-C POWER / 5V 3A','5V_IN');box(s,'J1',60.96,78.74,left=['A5','B5','A6','B6','A7','B7','A8','B8'],right=['A4','A9','B4','B9','A1','A12','B1','B12','SH'],width=30.48,step=2.54)
+fuse=two('F','3A / 6V resettable','5V_IN','5V','Fuse:Fuse_1812_4532Metric','1812L300MR');passive(s,fuse,150,55.88)
+# J1 VBUS uses named nets; CC terminations on the USB control sheet.
 bank(s,[cap('22u / 10V X7R','5V',size='1206'),cap('100n / 16V X7R','5V')],128,85,'5V');test(s,'5V',185,70)
-s.text('Bench supply must be current limited. J1 is a dedicated power input.\nNo reverse-polarity or USB-C negotiation is provided; label polarity clearly.',20,117,1.27)
+s.text('J1: dedicated 5 V input. Use a qualified 5 V / 3 A Type-C supply.\nCC resistors advertise a sink; no PD voltage request. Inrush/current policy is a release hold.',20,117,1.27)
 # Fully drawn external regulators.
 def buck(ref,x,y,out,fixed,mpn,Lval,Lmpn):
  pins=[(1,'FB','input'),(2,'EN','input'),(3,'VIN','power_in'),(4,'GND','power_in'),(5,'SW','power_out'),(6,'BST','passive')]
@@ -160,9 +174,9 @@ for i,net in enumerate(['BOOT_MX5','BOOT_MX6']):
  r=res('10k',net,'GND');passive(s3,r,350.52+i*83.82,322.58,True)
  rr=res('1k','AO_3V3',net+'_SEL');passive(s3,rr,350.52+i*83.82,292.1)
  header('J'+str(5+i),[net+'_SEL',net]);box(s3,'J'+str(5+i),388.62+i*83.82,307.34,left=[1,2],width=20.32)
-s3.text('No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares straps and is deliberately not exposed.',270,365,1.27)
+s3.text('No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares MX2/MX6; its buffer stays disabled until DEBUG ARM is pressed after reset.',270,365,1.27)
 # Page 4: storage, UART, USB host and SWD.
-s4=d.sheet('interfaces','SD boot, UART console, USB recovery and SWD','UART adapter is independently powered; provide its 3.3 V on J3. USB-A is a HOST port. SD is the default boot source.')
+s4=d.sheet('interfaces','SD boot, console isolation and A7 SWD','J3 USB debug has its own 3.3 V rail. USB0 Type-C role control is on its own sheet. SD remains the default boot source.')
 s4.section('MICROSD: REMOVABLE BOOT AND RECOVERY',20,43)
 soc(s4,[81,82,83,84,85,86,87],58.42,111.76,width=38.1,right=[81,82,83,84,85,86,87])
 # 22R CLK source termination; other signals direct and pulled high at 47k.
@@ -178,34 +192,30 @@ for ref,net,bridge,tx,y in [('U5','UART_TX','ADAPTER_RX',True,129.54),('U6','UAR
  add(ref,'SN74LVC1T45DBVR',[(1,'VCCA','power_in'),(2,'GND','power_in'),(3,'A','bidirectional'),(4,'B','bidirectional'),(5,'DIR','input'),(6,'VCCB','power_in')],{1:'3V3',2:'GND',3:net,4:bridge,5:'3V3' if tx else 'GND',6:'UART_ADAPTER_3V3'},'Package_TO_SOT_SMD:SOT-23-6','SN74LVC1T45DBVR','https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf',note='VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.')
  box(s4,ref,396.24,y,left=[1,3,5],right=[6,4,2],width=35.56)
  bank(s4,[cap('100n / 16V','3V3')],345.44,y+25.4,'3V3');bank(s4,[cap('100n / 16V','UART_ADAPTER_3V3')],452.12,y+25.4,'UART_ADAPTER_3V3')
-header('J3',['GND','UART_ADAPTER_3V3','ADAPTER_RX','ADAPTER_TX'],['GND','ADAPTER_3V3_IN','TO_ADAPTER_RX','FROM_ADAPTER_TX']);box(s4,'J3',525.78,106.68,left=[1,2,3,4],width=50.8)
 for r,x,y in [(res('10k','UART_ADAPTER_3V3','GND'),520.7,172.72),(res('100k','UART_ADAPTER_3V3','ADAPTER_TX'),520.7,213.36),(res('100k','3V3','UART_RX'),350.52,254)]:passive(s4,r,x,y,True)
-s4.text('J3 pin 2 is adapter supply INPUT, not target Vref.\nAttach 3.3 V TTL adapter; no RS-232 levels.\nStart with 921600 baud; keep a complete cold-boot log.',450,243,1.27)
-s4.section('USB0 HOST RECOVERY',20,268)
-soc(s4,[125,126,127,128,130,131,132,133,174],58.42,330.2,width=38.1,right=[125,127,128,174])
+s4.text('J3 powers CH347T and the bridge-side UART rail.\nTarget and bridge supplies remain separate.\nStart with 921600 baud; save a complete cold-boot log.',450,243,1.27)
+s4.section('USB0 DUAL ROLE / SEE USB CONTROL SHEET',20,280)
+soc(s4,[125,126,127,128,130,131,132,133,174],76.2,335.28,width=45.72,right=[125,126,127,128,174])
 passive(s4,res('100k','3V3','USB1_ID'),22.86,382.27,True)
-add('U7','TPS2051BD',[(1,'GND','power_in'),(2,'IN','power_in'),(3,'IN','power_in'),(4,'EN','input'),(5,'OC_N','open_collector'),(6,'OUT','power_out'),(7,'OUT','passive'),(8,'OUT','passive')],{1:'GND',2:'5V',3:'5V',4:'3V3',5:'USB_OC_N',6:'USB_VBUS',7:'USB_VBUS',8:'USB_VBUS'},'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm','TPS2051BD','https://www.ti.com/lit/ds/symlink/tps2051b.pdf')
-box(s4,'U7',144.78,309.88,left=[2,3,4,1],right=[6,7,8,5],width=35.56)
-bank(s4,[cap('100n / 16V','5V')],106.68,363.22,'5V')
-# Set footprint and MPN BEFORE placing the native schematic instance.
-bulk=cap('150u / 16V','USB_VBUS',size='1206')
-PARTS[-1]['footprint']='Capacitor_SMD:CP_Elec_6.3x5.8';PARTS[-1]['mpn']='EEEFT1C151AP';PARTS[-1]['source']='https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFT1C151AP';PARTS[-1]['note']='Polarized: pin 1 positive, pin 2 GND; 6.3mm diameter, 5.8mm height.'
-bank(s4,[bulk,cap('100n / 16V','USB_VBUS')],190.5,363.22,'USB_VBUS')
-s4.text('+',186.69,359.41,1.7)
-passive(s4,res('10k','3V3','USB_OC_N'),243.84,297.18,True)
-add('U8','USBLC6-2SC6',[(1,'IO1','passive'),(2,'GND','power_in'),(3,'IO2','passive'),(4,'IO2','passive'),(5,'VBUS','passive'),(6,'IO1','passive')],{1:'USB_DM',2:'GND',3:'USB_DP',4:'USB_DP',5:'USB_VBUS',6:'USB_DM'},'Package_TO_SOT_SMD:SOT-23-6','USBLC6-2SC6','https://www.st.com/resource/en/datasheet/usblc6-2.pdf',note='USB2.0 high-speed rated by ST; 3.5pF max. Verify complete channel in layout.')
-box(s4,'U8',307.34,322.58,left=[1,3,2],right=[6,4,5],width=27.94)
-add('J4','USB-A HOST',[(1,'VBUS','passive'),(2,'D-','passive'),(3,'D+','passive'),(4,'GND','passive'),('SH','SHIELD','passive')],{1:'USB_VBUS',2:'USB_DM',3:'USB_DP',4:'GND','SH':'GND'},'Connector_USB:USB_A_Molex_67643_Horizontal','67643-3910',note='Host-only; no PC-to-PC A-A cable. Shield grounded at connector.')
-box(s4,'J4',388.62,327.66,left=[1,2,3,4,'SH'],width=30.48)
+add('U7','TPS2552DBVR',[(1,'IN','power_in'),(2,'GND','power_in'),(3,'EN_N','input'),(4,'FAULT_N','open_collector'),(5,'ILIM','passive'),(6,'OUT','power_out')],{1:'5V',2:'GND',3:'USB_ID',4:'USB_OC_N',5:'USB_ILIM',6:'USB_VBUS'},'Package_TO_SOT_SMD:SOT-23-6','TPS2552DBVR','https://www.ti.com/lit/ds/symlink/tps2552.pdf',note='Active LOW enable from CC role detection; reverse-voltage protection. Separate source bulk switch on USB control sheet.')
+box(s4,'U7',223.52,327.66,left=[1,3,2],right=[6,4,5],width=35.56)
+bank(s4,[cap('100n / 16V','5V')],157.48,375.92,'5V')
+bulk=cap('150u / 16V','USB_HOST_BULK',size='1206');PARTS[-1].update(footprint='Capacitor_SMD:CP_Elec_6.3x5.8',mpn='EEEFT1C151AP',source='https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf',note='Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.')
+bank(s4,[bulk,cap('100n / 16V','USB_VBUS')],299.72,375.92,'USB_HOST_BULK') if False else None
+passive(s4,bulk,299.72,365.76,True);passive(s4,cap('100n / 16V','USB_VBUS'),340.36,365.76,True)
+passive(s4,res('10k','3V3','USB_OC_N'),279.4,287.02,True)
+# USB protection and Type-C receptacle are on the control sheet.
 s4.section('SWD: NO NOR CONFLICT',448,285)
 soc(s4,[102,103],480.06,320.04,width=35.56,right=[102,103])
 header('J7',['3V3','SWCLK','GND','SWDIO','RESET_N','GND'],['VTREF_ONLY','SWCLK','GND','SWDIO','RESET_N','GND']);box(s4,'J7',543.56,345.44,left=[1,2,3,4,5,6],width=35.56)
-s4.text('VTREF is sense only. Probe must tri-state with target off.\nJTAG pins remain NC; boot straps are not wired to a probe.',310,385,1.27)
+s4.text('VTREF is sense only. Probe must tri-state with target off.\nA7 SWD is separate from onboard ARM926/8051 JTAG.',310,385,1.27)
 
 for idx,pair in enumerate([('SD_D0','SD_D1'),('SD_D2','SD_D3'),('SD_CLK_CARD','SD_CMD')]):
  ref='U'+str(9+idx)
  add(ref,'USBLC6-2SC6',[(1,'IO1','passive'),(2,'GND','power_in'),(3,'IO2','passive'),(4,'IO2','passive'),(5,'VDD','passive'),(6,'IO1','passive')],{1:pair[0],2:'GND',3:pair[1],4:pair[1],5:'3V3',6:pair[0]},'Package_TO_SOT_SMD:SOT-23-6','USBLC6-2SC6','https://www.st.com/resource/en/datasheet/usblc6-2.pdf',note='Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.')
  box(s4,ref,60.96+idx*96.52,243.84,left=[1,3,2],right=[6,4,5],width=27.94)
+
+exec((P/'scripts/compact_additions.py').read_text())
 
 # Page 5 records every intentionally unused lead, instead of silently omitting pins.
 s5=d.sheet('unused_pins','Unused SoC pins and placement requirements','All units marked U1 belong to ONE SP7021-IF. No peripheral connector or hidden power pin is implied.')
@@ -214,12 +224,13 @@ for k in range(0,len(remaining),24):
  ns=remaining[k:k+24];x=71.12+(k//24)*139.7
  soc(s5,ns,x,139.7,width=63.5,right=ns[12:])
 s5.section('PLACEMENT BRIEF FOR THE NEXT STEP',20,255)
-s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail test points must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Use one assembly side and enlarge the board as needed. No inherited 65 x 30 mm constraint.\n10. PCB placement is supplied separately; routing, thermal and first-article qualification remain unfinished.',20,270,1.7)
+s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail test points must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; single BPI 2x20 header, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
 s5.text('Release holds: exact chip marking/revision and conflicting published voltage limits; EP heat removal without vias;\npassive derating / effective capacitance; crystal startup; native board DRC/parity and first article.',20,365,1.4)
 for i in range(6):test(s5,'GND',250.19+i*45.72,228.6)
 # PWR_FLAG assertions only on actual source or passive-filtered power branches.
 register();power_nets=sorted({c['nets'][n] for c in PARTS for n,name,t in c['pins'] if t=='power_in' and c['nets'][n] and c['nets'][n]!='DCDC12_DISABLED'})
 for i,net in enumerate(power_nets):
+ if any(c['nets'][n]==net and t=='power_out' for c in PARTS for n,name,t in c['pins']):continue
  r='#FLG'+str(i+1);add(r,'PWR_FLAG',[(1,'pwr','power_out')],{1:net},'',note='Source assertion at connector / regulator / passive filter; see power tree.')
  register();d.styles[r][1]={'pins':{'1':(0,0,90)},'width':2.54,'height':2.54,'caption':'','shape':poly([(0,0),(0,-1.27),(-1.27,-2.54),(0,-3.81),(1.27,-2.54),(0,-1.27)])}
  # Place a flag directly at a real rail pin, on its existing wire anchor, with fields hidden.
@@ -231,13 +242,13 @@ register();d.finish()
 # Hierarchy lives on the power sheet, with compact navigation in its unused bottom-left region.
 f=P/'sp7021.kicad_sch';text=f.read_text().rstrip();assert text.endswith(')');text=text[:-1]
 for i,sh in enumerate(d.sheets[1:]):
- x=20.32+(i%2)*116.84;y=325.12+(i//2)*27.94
+ x=20.32+(i%2)*116.84;y=304.8+(i//2)*20.32
  text+=f'(sheet (at {x} {y}) (size 106.68 17.78) (stroke (width 0.254) (type default)) (fill (color 0 0 0 0)) (uuid {uid(sh.name)}) '+prop('Sheetname',sh.title,x+2.54,y+5.08,size=1.27,align='left')+prop('Sheetfile',sh.name+'.kicad_sch',x+2.54,y+11.43,size=1.016,align='left')+f'(instances (project "sp7021" (path "/{uid("root")}" (page "{sh.number}")))))'
 text+='(sheet_instances (path "/" (page "1"))))';f.write_text(pretty(text))
 # Save source truth and BOM for independent native-netlist comparison.
 (P/'review/design.json').write_text(json.dumps(PARTS,indent=2)+'\n')
 with (P/'review/bom.csv').open('w') as f:
- w=csv.writer(f);w.writerow(['Reference','Value','MPN','Footprint','DNP','Datasheet','Note'])
+ w=csv.writer(f,lineterminator="\n");w.writerow(['Reference','Value','MPN','Footprint','DNP','Datasheet','Note'])
  for c in PARTS:
   if not c['ref'].startswith('#'):w.writerow([c[k] for k in ['ref','value','mpn','footprint','dnp','source','note']])
 print('Generated',len(d.sheets),'sheets;',len([c for c in PARTS if not c['ref'].startswith('#')]),'physical parts;',unit,'SoC units.')

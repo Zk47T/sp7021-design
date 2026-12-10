@@ -1,288 +1,151 @@
-# SP7021 boot-test baseline — superseded product scope
+# SP7021 compact A1 engineering candidate
 
-**Owner correction, 2026-12-11:** this 100 x 90 mm boot-test board is not the
-requested compact product. The [confirmed replacement requirements and BPI
-header mapping](review/compact-redesign/README.md) now govern the redesign.
-The CAD below remains the old engineering baseline until the complete replacement
-is implemented and checked. Do not mistake its placement previews for the new board.
+The corrected native project is **90 x 50 mm, four layers, two-sided assembly**.
+It implements the owner's HDMI / microSD / three USB-C / BPI-F2S header arrangement.
+The design target is **SP7021-IF, 512 MB RAM, LQFP176 with exposed ground pad 177**.
+The owner identifies the part as IF; the full package marking and revision have not
+been inspected. There is no external DDR bus to route.
 
+**Implemented schematic and placement; routing approval HOLD.** No tracks or vias
+have been added. This is not a fabrication release, successful boot demonstration,
+or quotation package. The [engineering review](review/compact-review.md) separates
+checks that pass from the specific unresolved work.
 
-The five-sheet native schematic is implemented and passes the checks in `review/`.
-It is an engineering review baseline, **not a fabrication release**. The native PCB
-now contains the reviewed, unrouted placement on a 100 x 90 mm four-layer outline.
-Do not order boards from this directory yet. The [pre-routing engineering gate](review/routing-gate/README.md)
-is currently **HOLD**; placement DRC success is not circuit or routing signoff. The earlier empty schematic was reconstructed only
-after inspecting the backups and source evidence in `../recovery-2026-12-10/`.
+## Open and review
 
-Open `sp7021.kicad_pro`, then `sp7021.kicad_sch`. Read the printable
-[schematic PDF](review/sp7021-schematic.pdf), [BOM](review/bom.csv),
-[ERC report](review/erc.rpt) and [verification results](review/verification.json).
-Local symbol and footprint tables make the schematic's dependencies explicit.
-The generator is in `scripts/`; do not regenerate over subsequent manual edits
-without reconciling them. Nothing was staged or committed through the home repository.
+Open `sp7021.kicad_pro`, then the schematic or PCB. Reload files if KiCad still
+shows the previous 100 x 90 mm baseline. Symbols, footprints and preview models
+are project-local. Model envelopes are identified in `review/model-manifest.json`.
 
-## Minimal scope and actual status
+- [Schematic PDF, 10 A2 sheets](review/sp7021-schematic.pdf)
+- [Top](review/placement-top.png), [bottom](review/placement-bottom.png), [perspective](review/placement-isometric.png)
+- [Native top pad/courtyard drawing](review/placement-top-pads.pdf), [bottom drawing](review/placement-bottom-pads.pdf)
+- [Assembly / header / test-point map](review/assembly-map.pdf), [placement coordinates](review/placement.csv), [BOM](review/bom.csv)
+- [ERC](review/erc.rpt), [schematic assertions](review/verification.json), [compact pin/package/distance checks](review/compact-verification.json)
+- [Native placement DRC and parity](review/placement-drc.json), [artifact hashes](review/artifact-sha256.json)
 
-The owner's “512Mb version” is interpreted as the vendor's 512 MB **SP7021-IF**.
-The chip marking and applicable silicon revision remain unconfirmed; 512 Mb and
-512 MB are different capacities. U1 is LQFP176 with exposed ground pad 177.
-There is no external DDR routing. The board includes regulated 5 V input,
-3.3 V and external 1.249 V conversion, internal core/DDR converters,
-all required filtered supplies, 27 MHz and 32.768 kHz crystals, reset supervision,
-removable microSD boot, USB0 host recovery, UART0 and SWD.
-No HDMI, Ethernet, display, eMMC, NOR, USB bridge or inherited board size is included.
+## What is fitted
 
-192 physical parts include 28 test points, decoupling for all supply pins and
-ESD on externally accessible SD/USB signals. “Minimal” here means a serviceable
-boot board, not the smallest possible component count. Unused peripheral supplies
-remain powered. Native netlist comparison covers every component pin and all
-177 SoC package connections, with separate assertions for 37 critical SoC pins.
-Footprint pad coverage passes; all local footprints loaded through KiCad's native
-parser. KiCad emitted three enum-initialization assertions during that Python API
-check, but returned every footprint. ERC reports zero errors and warnings using
-the existing project settings; its four ignored checks are listed in the report.
-These are static checks, not evidence of successful boot or electrical qualification.
+| Connection | Function |
+|---|---|
+| J1, left USB-C | Dedicated regulated 5 V power; no USB data |
+| J3, middle USB-C | Independently powered CH347T JTAG + UART1 bridge |
+| J4, right USB-C | SoC USB0 dual role, TUSB320 CC detection and switched host VBUS |
+| J2, left short edge | Removable microSD, default boot medium |
+| J8, right short edge | HDMI Type A, with level translation and protection |
+| J9, upper long edge | Single 2x20 header, actual BPI-F2S V3 J45 pin assignment |
+| J7 | External A7 SWD, target voltage reference, reset and ground |
+| SW1 / SW2 | Target reset / explicitly arm JTAG after reset |
+| J5 / J6 | Boot service shunts; leave both open for SD; J6 alone selects USB host boot |
 
-## Review decisions
+Do not fit both boot shunts: the resulting eMMC mode is not implemented. USB host
+boot from recovery media is distinct from a proven PC device-flashing procedure.
+USB role firmware and recovery tools still require validation on this board.
 
-- V3 reference topology is followed: external peripheral supply; internal 1.2 V
-  converter disabled, pin 171 NC and pin 172 decoupled without a false power flag.
-  DDR PHY core pins 159/161 use 1.249 V, not the misleading 1.5 V web diagram.
-  Pin 163 uses 3.3 V. OTP pin 173 is grounded through 0 ohms.
-- AP63201WU-7 forced-PWM converter uses 34.8 k/62 k, 0.1% feedback resistors.
-  The reference/resistor-only range is 1.2357–1.2624 V. This is not a total
-  transient/ripple/temperature bound. Its 2 A rating exceeds the vendor's 1.7 A
-  estimate, but the thermal margin still needs layout and measurement.
-- AP63203WU-7 supplies 3.3 V, including both internal-converter inputs. Its 2 A
-  rating is a constraint on their combined demand; it is not a proven rail budget.
-  The 4.7 uH choice is above the datasheet's typical 3.9 uH; transient/startup
-  verification remains required. Wurth inductors have ample published saturation
-  ratings. Final ceramic selections must meet effective capacitance at DC bias.
-- F1 is Littelfuse 1812L300MR, 3 A hold at the specified reference temperature,
-  6 V rated. It is not a precision current limiter; derate it for board temperature.
-  Use regulated 5 V within the converter and USB requirements, a current-limited
-  supply, correct polarity and adequately rated wiring. No reverse-polarity circuit.
-- U4 TLV803EA30DBZR supervises AO_3V3 at nominal 3.08 V, with at least 130 ms
-  reset delay. It does not monitor every rail or prove power sequencing. Capture
-  the complete startup/brownout waveforms; the internal SoC LVD remains relevant.
-- Default MX6..2 straps are 00111 (SD). J6 alone selects 10111 (USB host boot/ISP).
-  Both shunts select an unsupported eMMC mode. Change straps while unpowered.
-  A fitted high-select shunt yields approximately 3.0 V at nominal AO supply.
-- UART0 pins 98/99 connect through two SN74LVC1T45 buffers with independent
-  adapter supply. J3: 1 GND, 2 adapter 3.3 V INPUT, 3 to adapter RX, 4 from
-  adapter TX. Do not use RS-232 levels. The adapter supply must be 3.3 V.
-  Check powered/unpowered backfeed in both directions on the first article.
-- USB-A is a host connector for recovery media. It is not a PC device-flashing
-  port. TPS2051BD supplies current-limited VBUS; OC_N is available on GPIO pin174,
-  but software must configure that GPIO. Do not use a PC-to-PC USB-A cable.
-  The 150 uF bulk is polarized EEEFT1C151AP, 16 V, 6.3 x 5.8 mm, pin1 positive.
-- SWD uses pins 102/103. JTAG is not exposed because it overlaps straps/NOR.
-  The SWD probe must sense VTREF and tri-state when target power is absent.
-- The SD connector's A/B detect contacts close on insertion; KiCad calls them
-  pads9/10. The ESD arrays add capacitance; verify SD timing and USB eye quality.
+The **CH347T is not CH347F**: mode 3 provides JTAG and UART1, not the CH347F SWD
+feature. Onboard JTAG targets the ARM926/8051 TAP. The Cortex-A7 uses separate J7
+SWD. No tested OpenOCD target configuration or successful debug attach is claimed.
+U18/U19 isolate independently powered target/bridge domains. Reset clears U20,
+keeping the JTAG outputs off the shared boot straps until SW2 is pressed after
+reset release. Do not hold ARM through reset.
 
-## Placement review — 2026-12-10
+The [BPI map](review/compact-redesign/bpi-f2s-header.csv) preserves all 40 physical
+positions and 28 GPIO package pins. I2C0 has fitted 4.7k pull-ups. Header UART pins
+8/10 are distinct from the dedicated boot UART on SoC pins 98/99. Examples still
+need matching device-tree pinmux and drivers; wiring reuse is not proof that all
+archived examples run unchanged. GPIO is 3.3 V, not Raspberry Pi HAT compatibility.
 
-Open `sp7021.kicad_pcb` for the actual placement. Review the
-[top view](review/placement-top.png), [populated perspective](review/placement-isometric.png),
-[bottom view](review/placement-bottom.png) and [native pad/courtyard PDF](review/placement-pads.pdf).
-The [machine-readable audit](review/placement-review.json) and
-[coordinates](review/placement.csv) describe this same board. These coordinates are
-engineering review data, not a manufacturing release or an approved assembly upload.
+## Hand assembly
 
-- Outline: 100 x 90 mm; four copper layers; 179 schematic footprints on top and
-  13 bypass capacitors on the bottom, plus four board-only M3 NPTH mounting holes.
-  Bottom components remain outside the exposed-pad projection, enforced by a
-  bottom component keepout. Some are underneath the north edge of U1.
-- 105 passives use 0603, 27 use 0805 and five use 1206. No 0402 is used.
-  Larger capacitors retain voltage/effective-capacitance margin; power inductors,
-  fuse and polarized USB bulk are larger by function. Standard complete KiCad
-  land patterns were used, not stretched pads detached from their courtyards.
-- USB host is at the right edge, SD at the bottom, UART at the bottom-right,
-  SWD at the right, input power at the left, and reset/shunts at the top.
-  UART pin2 is labelled `3V3 IN`: this is the adapter supply, not target power out.
-  Pin legends are generated from the actual pad nets and remain on their pin rows.
-- Every component has a visible reference on its own assembly side. Test points have both references and
-  rail labels; abbreviations are listed in `review/label-review.json`. Bottom bypass
-  reference text is 0.8 mm, with 0.13 mm strokes; other references are 0.85 mm.
-  This print size must be qualified with the fabricator. An enlarged PDF is provided
-  for soldering lookup. DRC checks silk clearance without hiding references.
-- Rotation0 has the lowest weighted pin-to-destination score among all four rotations
-  for the selected connector arrangement. All 31 per-pin SoC 100 nF capacitors have
-  explicit pin anchors recorded in the audit, rather than nearest-rail guesses.
-- Native placement DRC: **zero violations**, including pad clearance, shorts,
-  courtyards, holes, edges and silkscreen. Schematic parity: **zero issues**.
-  All native pad nets, values, footprint IDs and MPN fields also match the exported
-  schematic and source intent. **422 unconnected items remain**, because there are
-  zero tracks and zero vias. This is not a routed-board DRC pass.
-- General clearance is 0.20 mm, with a rule limited to pairs of pads inside U1 for
-  its fixed 0.17 mm adjacent-land gaps. The custom rule uses KiCad10's
-  `memberOfFootprint()` and was checked in native DRC. It does not relax route-to-pad
-  spacing. Default routing presets are 0.20 mm tracks and 0.60/0.30 mm vias.
-- Native rule areas reserve the USB escape strip against component placement and
-  prohibit vias around EP177 on all four copper layers. The separate no-via-in-pad
-  audit reports zero findings (there are no vias yet); repeat it after routing.
+Actual footprint audit: **141 x 0603, 27 x 0805 and 5 x 1206**, plus four larger
+power inductors and one electrolytic. There are **no 0402 passives**. The 248 board
+footprints comprise 244 schematic parts and four mounting holes: 108 front and
+140 back. The counted front total includes the four holes and test points.
 
-The 3D review caught and corrected C89's native schematic instance retaining a
-1206 footprint after the source BOM had changed to the 150 uF polarized can.
-The generator now assigns footprint and MPN before creating the instance, and
-`verify.py` checks native footprint/value/MPN fields in addition to nets. The PCB
-uses the actual 6.3 x 5.8 mm capacitor footprint, and its clearance to USB-A was
-rechecked after the correction. ERC remains zero errors and warnings.
+0603 means imperial 1.6 x 0.8 mm. Larger capacitors preserve practical capacitance
+and voltage margin; they are not smaller 0402 substitutions. Copper spacing is
+0.2 mm except the documented 0.17 mm fixed U1 pad-to-pad geometry. Default vias
+are 0.60/0.30 mm. No via-in-pad, including the SoC EP. References are on the
+component side, at least 0.8 mm high, and have zero native silk DRC findings.
 
-All model paths are local. U1's stock LQFP176 model is a package-envelope aid,
-not a certified Sunplus mechanical model. Wurth inductors and the fuse use explicitly
-identified dimensional envelope models; see `review/model-manifest.json`. A render
-cannot qualify solderability, stencil/reflow, actual component height tolerances or
-an enclosure. U1's 0.4 mm leads and hidden exposed pad still need a suitable reflow
-process even though the surrounding passives are accessible 0603 and larger.
+This is not an iron-only board. U1 has 0.4 mm pitch and an underside EP; U12 is a
+1.6 mm X2QFN CC controller. Both require a suitable paste/hot-air or reflow process.
+They are explicit assembly exceptions. U20 was enlarged to a 0.65 mm-pitch DCT
+package. Bottom components are kept out from beneath the SoC exposed-pad area;
+through-hole connector joints retain access on the opposite side. Full pin and
+rail names are in the assembly map; final board silk still needs those service
+legends reviewed alongside routing. No machine-placement fiducial approval is claimed.
 
-### Routing work still required
+## Power and boot basis
 
-The owner explicitly permitted two-sided hand assembly. Thirteen north-side 0603
-bypass capacitors now occupy three regular bottom rows (2.8 mm column pitch,
-4 mm row pitch). Their minimum courtyard gap is 0.99 mm. Capacitor supply pads
-face their assigned SoC pins. The comparison in
-[the two-sided audit](review/two-sided-review.json) confirms every moved bypass
-has a shorter XY pad-centre separation: 0.515–4.380 mm after the change.
-C53 improves from 11.042 to 2.643 mm, C69 from 9.918 to 0.765 mm and C42 from
-9.527 to 4.190 mm. All other 183 footprints retain position, side and rotation.
-Native footprint UUIDs, schematic associations and pad nets are preserved.
+The Sunplus V3/BPI-F2S reference topology supplies the peripheral rail externally,
+uses the internal core and DDR converters, and leaves the internal peripheral
+converter disabled. DDR PHY core pins 159/161 use the external peripheral supply;
+pin 163 uses 3.3 V. OTP ground is tied through 0 ohms. All required supply domains
+remain powered even where a peripheral is unused. Rail and reset test points are
+accessible on the front.
 
-These are **not routed path lengths**. The bottom connections add vertical travel
-and require dedicated off-pad power/ground vias with short return paths. Do not
-use the small XY number as evidence of low inductance. Keep the exposed pad free
-of vias, reserve supply fanout before other nets, and check the filled reference
-planes and actual loop lengths after routing. The longest remaining top bypass
-separation is C36/core pin57 at 6.886 mm; reassess it during core converter routing.
+U2 AP63203WU-7 produces 3.3 V; U3 AP63201WU-7 with 34.8k/62k 0.1% feedback gives
+1.249 V nominal. Reference/resistor corners alone give 1.2357–1.2624 V. This is not
+a total ripple/transient bound. Published old and newer SP7021 voltage tables
+conflict; IF capacity identification alone does not settle which limits apply.
+The combined 3.3 V load budget, critical capacitor effective capacitance, startup,
+power-entry current advertisement/inrush and thermal design remain open gates.
 
-The 100 x 90 mm outline is retained for test-point, connector and iron access.
-Crystals, regulator cells, bulky parts, all service connectors and all 28 test
-points stay on top. The bottom remains mostly available for routing. This is a
-focused decoupling improvement, not a minimum-area optimization.
+J1, J3 and J4 VBUS domains are separate. A 5.1k USB-C Rd pair does not guarantee
+that a source advertises 3 A. J1 currently requires a qualified regulated 5 V / 3 A
+supply; USB-C power-entry compliance has not been established. U7 TPS2552 uses
+43.2k for a modeled approximately 0.54–0.68 A current-limit range, preserving
+margin for a 500 mA USB2 host load. Opposed PMOS devices disconnect the 150 uF host
+bulk in sink mode; 1k bleeds receptacle VBUS. Role transitions, unpowered attach,
+reverse transients and residual capacitance still need qualification.
 
-### Hand-assembly order
+Y1 is 27 MHz, Y2 32.768 kHz and Y3 8 MHz for CH347T. Their load values are explicit
+starting choices tied to the selected crystals, not measured startup/drive proof.
+The reset supervisor watches AO_3V3; it does not monitor every rail.
 
-1. Qualify and assemble U1 and its hidden exposed pad with the underside still
-   bare; inspect the leads and exposed-pad joint using the chosen process.
-2. Hand-solder the 13 bottom 0603 capacitors using the mirrored bottom view on
-   page 2 of the pad/courtyard PDF. Use an edge-holding fixture; do not rest the
-   board on populated parts. Keep the central EP projection clear.
-3. Populate remaining top SMD parts, then tall connectors and headers. If using
-   further reflow/hot air, account for already populated opposite-side parts;
-   this sequence is a proposed workflow, not a qualified thermal profile.
-4. Inspect both sides and perform the unpowered rail checks before first power.
-   Use standoffs to keep bottom components clear of the bench or enclosure.
+## First-article plan
 
-U1 switch-to-inductor pad-centre distances are 8.64 mm for L5 and 6.47 mm for L6.
-Keep those switch loops direct and away from clocks; qualify ripple and transient
-behavior on the first article. Place ground vias outside solder lands and EP.
-Four layers are provisioned, with two continuous inner ground references planned
-and power on outer layers; no planes are filled yet. Select a real fabrication
-stackup before setting the USB 90-ohm geometry. No signal-integrity, thermal or
-power-integrity signoff is implied by the placement checks.
+Do not order or power this candidate as a released design. After the electrical
+and routing gates close, use a current-limited supply and record measured results:
 
-The empty pre-placement board and original project settings are preserved in
-`../recovery-2026-12-10/pre-placement-A0.zip`. The active project contains only one
-board. `scripts/two_sided.py` builds the current candidate under `/tmp/sp7021-placement`
-from the pinned, hash-checked `ddba914` baseline and never overwrites the active
-board. `place.py` reconstructs the earlier all-top baseline; `placement_labels.py` and `placement_review.py` operate
-on that candidate. `two_sided_review.py` checks movement scope, identities,
-bottom assembly gaps and before/after distances. Promote only after the checks and populated visual review pass.
-To reproduce this placement review without overwriting the active board:
+1. Inspect polarity, pin 1, all QFP leads and the EP solder process. Check each
+   rail-to-ground and adjacent-rail resistance; low core resistance alone is not a short.
+2. Qualify the external regulators with suitable isolation/dummy loads before
+   exposing the SoC to an unreviewed rail. Capture all supply, reset and strap
+   waveforms through startup, reset, brownout and power-off against applicable limits.
+3. Inspect clocks with suitable low-loading probes. Confirm stable SD strap state.
+   Start UART at the vendor X-Boot configuration, 921600 baud, and record the build.
+4. Boot a documented vendor BSP image from SD. Verify the 512 MB memory configuration
+   and test only safe free RAM; record CPU/SD stress, temperature and rail minima.
+5. Test J3 only, J1 only, both plug orders, bridge unplug and target power-off.
+   Check UART enumeration, isolation and absence of unwanted rail back-power.
+6. Test J4 in both cable orientations, sink and source roles, detach/discharge,
+   current-limit/fault operation and recovery media. Verify host-bulk isolation;
+   a successful USB enumeration alone is not a recovery test.
+7. Confirm HDMI 5 V/HPD/DDC behavior and a supported display mode. Check actual
+   differential routing/return planes and signal integrity before compliance claims.
+8. Verify JTAG is disabled during every target reset. Then arm after sampling and
+   test the documented ARM926/8051 TAP configuration at a slow clock. Test A7 SWD
+   separately with an appropriate probe; record tool/config versions and ID results.
+9. Run the mapped BPI I2C, SPI and PWM examples individually with the correct mux
+   profile. Perform 20 cold starts, 20 resets and a one-hour RAM/CPU/SD load run.
 
-```sh
-env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/two_sided.py
-env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/placement_labels.py
-env -u APPDIR -u APPIMAGE kicad-cli pcb drc --schematic-parity --format json -o /tmp/sp7021-placement/drc.json /tmp/sp7021-placement/sp7021.kicad_pcb
-env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/placement_review.py
-env -u APPDIR -u APPIMAGE /usr/bin/python3 scripts/two_sided_review.py
-```
+Software support was rechecked from remote source on 2026-12-10 in the
+[recovery audit](../recovery-2026-12-10/README.md). Upstream source support is partial;
+no ready custom-board upstream boot chain, software build or hardware test has
+been demonstrated. Start from the vendor boot chain and record exact revisions.
 
-Run `prepare_models.py` after rebuilding footprint dependencies. The board-only
-MountingHole library entry must remain in `fp-lib-table`.
+## Regeneration and history
 
-## Placement requirements and release holds
+Do not regenerate over manual work. Work in a separate checkout or review copy.
+`generate.py`, `footprints.py` and `prepare_models.py` produce schematic/dependencies;
+export the netlist/ERC/PDF before `verify.py`. `compact_place.py --output DIR`
+creates a separate unrouted candidate and refuses the active project directory.
+`compact_labels.py --board-dir DIR` labels that candidate;
+`compact_verify.py --board-dir DIR` compares its actual PCB pins and geometry.
+`assembly_map.py` regenerates the current assembly document.
 
-No vias in pads, including EP. Route EP ground to off-pad vias. The custom footprint
-adds the missing 9.3 mm square EP with 16 paste windows, about 60% paste coverage;
-this is a proposed assembly treatment, not a thermally qualified solution. Confirm
-pin-1 orientation, package drawing, stencil and heat removal with the actual part
-and assembly process. Stock connector footprints still need final dimensional
-comparison with purchased MPN drawings, especially USB-A and solderable clearances.
-
-General spacing is at least 0.2 mm. The QFP's 0.23 mm lands at 0.4 mm pitch leave
-0.17 mm adjacent-pad spacing. This is a **proposed board-specific footprint
-exception only**, not authorization to reduce routing clearance everywhere.
-Record fabricator acceptance and mask capability before releasing it. No other
-spacing/no-via-in-pad exceptions are approved. Wurth's between-pad restriction
-is present as a footprint keepout. Review copper clearance at SD socket keepouts.
-
-The release-blocking source issue is the conflict between old SP7021 PDF voltage
-limits and newer vendor web guidance/reference circuits. The old core absolute
-maximum conflicts with newer nominal guidance; old peripheral limits also do not
-cover the full computed 1.249 V tolerance range. Obtain the electrical specification
-applicable to the owned IF silicon before fixing acceptance limits or powering an
-assembled board. A clean ERC cannot resolve that conflict. A package marking alone
-is useful identification, but does not replace applicable electrical documentation.
-
-## First-article sequence
-
-1. Before assembly release: resolve the silicon specification, complete rail/current
-   and temperature budgets, select ceramic MPNs by bias curves, verify all land
-   patterns, complete placement/routing, run native DRC and schematic/PCB parity,
-   review every layer and manufacturing output. No orderable PCB exists now.
-2. Before power: microscope inspection of QFP/EP assembly, polarity and solder bridges;
-   resistance-to-ground checks on each rail with the board unpowered. Record values
-   and instrument conditions; do not impose arbitrary resistance cutoffs on SoC rails.
-3. First controlled power: use a current-limited 5 V supply and qualified current
-   limit appropriate to startup. Capture 5 V, 3.3 V, peripheral, core and DDR rails
-   and RESET_N together. Stop for abnormal current, wrong voltage or rapid heating.
-   Compare sequencing, ripple and limits with the resolved silicon specification.
-   Probe rail test points with short grounds; avoid loading crystal pins directly.
-4. Establish UART: supply the adapter side separately and capture the complete log.
-   Start with the vendor image's configured baud rate (saved reference uses 921600).
-   Verify idle levels and no phantom powering with each side powered alone.
-5. Boot from a known, checksummed vendor SD image compatible with IF memory size.
-   Save image/build IDs, straps, serial log and cold-start conditions. Check detected
-   memory; stress usable RAM without overwriting reserved firmware/device regions.
-   Repeat cold boots, warm reset, slow power ramps and brownouts.
-6. With power off, fit J6 only and test USB host ISP/recovery using the vendor's exact
-   recovery media procedure. Confirm enumeration, VBUS ramp, overload response and
-   recovery from a deliberately nonbootable removable SD card. Do not program OTP.
-7. Exercise SD read/write and USB transfer under CPU/memory load. Measure regulator,
-   inductor and SoC temperature across intended ambient/load. Check crystal startup,
-   reset integrity and SD/USB margins. Log failures as well as successful boots.
-
-Current upstream support, reproducible firmware builds and board-specific tests are
-not established by this schematic. The earlier software audit remains in the recovery
-report; no claim of upstream-ready boot, working hardware or successful RAM tests is made.
-
-## Reproduce static checks
-
-Run from this folder. Unsetting APPDIR/APPIMAGE avoids Orca's unrelated KiCad library lookup.
-
-```sh
-python3 scripts/generate.py
-python3 scripts/footprints.py
-env -u APPDIR -u APPIMAGE kicad-cli sch erc --exit-code-violations -o review/erc.rpt sp7021.kicad_sch
-env -u APPDIR -u APPIMAGE kicad-cli sch export netlist --format kicadxml -o review/sp7021.net.xml sp7021.kicad_sch
-env -u APPDIR -u APPIMAGE kicad-cli sch export pdf -o review/sp7021-schematic.pdf sp7021.kicad_sch
-python3 scripts/verify.py
-```
-
-The five rendered pages were visually reviewed. Native PDF/netlist/ERC output is from
-KiCad 10.0.6. `review/artifact-sha256.json` identifies this review's CAD/output files.
-
-## Primary references
-
-The SoC pin/source comparison, V3 schematics, package drawing, software provenance
-and conflicting rail guidance are preserved in `../recovery-2026-12-10/`.
-Downloaded component manufacturer PDFs are in `datasheets/`; see BOM source URLs.
-Additional checked sources:
-
-- [Littelfuse 1812L family, 2024 revision](https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=ca5c80cb-504e-4a8a-8e74-0107520a1717)
-- [Panasonic EEEFT1C151AP dimensions and ratings](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-smd/models/EEEFT1C151AP)
-- [Wurth 74437346047](https://www.we-online.com/components/products/datasheet/74437346047.pdf)
-- [Wurth 74437346022](https://www.we-online.com/components/products/datasheet/74437346022.pdf)
-- [Hirose DM3D-SF manufacturer drawing EDC3-156814, distributor-hosted](https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf)
+Legacy A0 placement scripts are disabled to prevent accidental replacement of A1.
+Old reports in `review/history-a0/` are historical evidence only. No other board
+project, vendor repository or home-directory Git boundary was modified.

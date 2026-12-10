@@ -1,5 +1,5 @@
 {
-  "status": "reference mapping verified; redesigned CAD implementation pending",
+  "status": "Reference mapping verified; all 40 native A1 header nets and 28 SoC package connections independently checked",
   "reference_connector": "BPI-F2S V3 J45 / CON40A",
   "pins": [
     {

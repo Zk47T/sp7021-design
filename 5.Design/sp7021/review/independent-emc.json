@@ -1,0 +1,708 @@
+{
+  "analyzer_type": "emc",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "review/independent-review.json"
+    ],
+    "source_hashes": {
+      "review/independent-review.json": "a81e96bcb6e423db4ea21d3458b6566b690b1a506a8c7cdf5a4bf42ba2aec6a7"
+    },
+    "run_id": "20261210T232736Z-e4cb88",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "pcb": {
+        "path": "review/independent-review.json",
+        "sha256": "a81e96bcb6e423db4ea21d3458b6566b690b1a506a8c7cdf5a4bf42ba2aec6a7",
+        "schema_version": "1.4.0",
+        "run_id": "20261210T232736Z-e4cb88"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "summary": {
+    "total_findings": 5,
+    "categories_checked": 3,
+    "active": 5,
+    "suppressed": 0,
+    "by_severity": {
+      "error": 1,
+      "warning": 2,
+      "info": 2
+    },
+    "emc_risk_score": 83.5
+  },
+  "target_standard": "fcc-class-b",
+  "findings": [
+    {
+      "category": "ground_plane",
+      "severity": "info",
+      "rule_id": "GP-001",
+      "confidence": "deterministic",
+      "title": "Return path analysis data not available",
+      "description": "PCB analysis did not include return path continuity data. Run the PCB analyzer with --full flag to enable GP-001 reference plane coverage checking.",
+      "components": [],
+      "nets": [],
+      "recommendation": "Re-run PCB analysis with: python3 analyze_pcb.py <file> --full",
+      "detector": "emc_ground_plane",
+      "summary": "Return path analysis data not available",
+      "pins": [],
+      "evidence_source": "topology",
+      "report_context": {
+        "section": "Ground Plane",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "emc:GP-001:c6f889950823"
+    },
+    {
+      "category": "ground_plane",
+      "severity": "error",
+      "rule_id": "GP-002",
+      "confidence": "deterministic",
+      "title": "No ground plane zones detected",
+      "description": "Board has 4 copper layers but no ground plane zones were found. A solid ground plane is the single most important EMC design feature.",
+      "components": [],
+      "nets": [],
+      "recommendation": "Add a solid ground pour on at least one inner layer.",
+      "detector": "emc_ground_plane",
+      "summary": "No ground plane zones detected",
+      "pins": [],
+      "evidence_source": "topology",
+      "report_context": {
+        "section": "Ground Plane",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "emc:GP-002:6ad3eb0974a3"
+    },
+    {
+      "category": "ground_plane",
+      "severity": "warning",
+      "rule_id": "GP-005",
+      "confidence": "deterministic",
+      "title": "2 ground domains detected",
+      "description": "Board has 2 separate ground domains: ?, ?. Multiple ground domains require careful single-point connection to avoid ground loops and EMI.",
+      "components": [],
+      "nets": [
+        "?",
+        "?"
+      ],
+      "recommendation": "Verify ground domains connect at a single, intentional point (typically near the ADC for analog/digital split). Ensure no signal traces cross the domain boundary.",
+      "detector": "emc_ground_plane",
+      "summary": "2 ground domains detected",
+      "pins": [],
+      "evidence_source": "topology",
+      "report_context": {
+        "section": "Ground Plane",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "emc:GP-005:x"
+    },
+    {
+      "category": "via_stitching",
+      "severity": "warning",
+      "rule_id": "VS-001",
+      "confidence": "heuristic",
+      "title": "Via stitching may be insufficient",
+      "description": "Board has 0 vias across 4500 mm\u00b2 (no vias detected). For the highest frequency on this board (50 MHz), \u03bb/20 stitching requires \u2264143mm spacing.",
+      "components": [],
+      "nets": [],
+      "recommendation": "Add ground stitching vias at \u2264143mm intervals, especially at board edges and near connectors.",
+      "detector": "emc_via_stitching",
+      "summary": "Via stitching may be insufficient",
+      "pins": [],
+      "evidence_source": "heuristic_rule",
+      "report_context": {
+        "section": "Via Stitching",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "emc:VS-001:85855106fcd4"
+    },
+    {
+      "category": "emission_estimate",
+      "severity": "info",
+      "rule_id": "EE-001",
+      "confidence": "heuristic",
+      "title": "Board cavity resonance frequencies",
+      "description": "Board (90\u00d750mm, \u03b5r=4.4) cavity resonances: (1,0) at 794 MHz; (0,1) at 1429 MHz; (2,0) at 1588 MHz; (1,1) at 1635 MHz; (2,1) at 2136 MHz. PDN impedance spikes at these frequencies. Ensure adequate decoupling at and around these frequencies.",
+      "components": [],
+      "nets": [],
+      "recommendation": "Add decoupling capacitors with SRF near these frequencies.",
+      "detector": "emc_emission_estimate",
+      "summary": "Board cavity resonance frequencies",
+      "pins": [],
+      "evidence_source": "heuristic_rule",
+      "report_context": {
+        "section": "Emission Estimate",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "emc:EE-001:14ba23cdf0dc"
+    }
+  ],
+  "assessments": [],
+  "per_net_scores": [
+    {
+      "net": "?",
+      "score": 94.0,
+      "finding_count": 2,
+      "rules": [
+        "GP-005"
+      ]
+    }
+  ],
+  "test_plan": {
+    "frequency_bands": [
+      {
+        "band": "30-88 MHz",
+        "freq_min_hz": 30000000.0,
+        "freq_max_hz": 88000000.0,
+        "risk_level": "none",
+        "source_count": 0,
+        "sources": []
+      },
+      {
+        "band": "88-216 MHz",
+        "freq_min_hz": 88000000.0,
+        "freq_max_hz": 216000000.0,
+        "risk_level": "none",
+        "source_count": 0,
+        "sources": []
+      },
+      {
+        "band": "216-960 MHz",
+        "freq_min_hz": 216000000.0,
+        "freq_max_hz": 960000000.0,
+        "risk_level": "none",
+        "source_count": 0,
+        "sources": []
+      },
+      {
+        "band": "960-40000 MHz",
+        "freq_min_hz": 960000000.0,
+        "freq_max_hz": 40000000000.0,
+        "risk_level": "none",
+        "source_count": 0,
+        "sources": []
+      }
+    ],
+    "interface_risks": [
+      {
+        "connector": "J9",
+        "value": "BPI-F2S 2x20 GPIO",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J2",
+        "value": "microSD DM3D-SF",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J4",
+        "value": "USB-C OTG / RECOVERY",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J5",
+        "value": "SERVICE J5",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J7",
+        "value": "SERVICE J7",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J1",
+        "value": "USB-C POWER / 5V 3A",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J6",
+        "value": "SERVICE J6",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J3",
+        "value": "USB-C DEBUG + UART",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      }
+    ],
+    "probe_points": [
+      {
+        "x": 51.2,
+        "y": 42.6,
+        "type": "inductor",
+        "ref": "L21",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 29.8,
+        "y": 22.9,
+        "type": "inductor",
+        "ref": "L5",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 62.2,
+        "y": 20.1,
+        "type": "inductor",
+        "ref": "L6",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 39.2,
+        "y": 11.2,
+        "type": "inductor",
+        "ref": "L11",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 25.0,
+        "y": 31.6,
+        "type": "inductor",
+        "ref": "L3",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 65.5,
+        "y": 14.0,
+        "type": "inductor",
+        "ref": "L4",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 64.8,
+        "y": 28.8,
+        "type": "inductor",
+        "ref": "L15",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 29.2,
+        "y": 15.6,
+        "type": "inductor",
+        "ref": "L10",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 23.0,
+        "y": 13.0,
+        "type": "inductor",
+        "ref": "L1",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 29.4,
+        "type": "inductor",
+        "ref": "L20",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 62.0,
+        "y": 10.6,
+        "type": "inductor",
+        "ref": "L17",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 58.0,
+        "y": 12.8,
+        "type": "inductor",
+        "ref": "L16",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 64.0,
+        "y": 23.8,
+        "type": "inductor",
+        "ref": "L14",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 47.2,
+        "y": 17.8,
+        "type": "inductor",
+        "ref": "L7",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 33.2,
+        "y": 11.2,
+        "type": "inductor",
+        "ref": "L8",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 23.0,
+        "y": 27.0,
+        "type": "inductor",
+        "ref": "L2",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 19.4,
+        "type": "inductor",
+        "ref": "L18",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 34.8,
+        "y": 26.6,
+        "type": "inductor",
+        "ref": "L9",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 50.0,
+        "y": 10.6,
+        "type": "inductor",
+        "ref": "L19",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 64.8,
+        "y": 33.2,
+        "type": "inductor",
+        "ref": "L13",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 47.2,
+        "y": 42.0,
+        "type": "inductor",
+        "ref": "L22",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 23.2,
+        "y": 20.0,
+        "type": "inductor",
+        "ref": "L12",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 45.8,
+        "y": 39.1,
+        "type": "crystal",
+        "ref": "Y1",
+        "reason": "Crystal/oscillator \u2014 clock harmonics source"
+      },
+      {
+        "x": 32.0,
+        "y": 42.8,
+        "type": "crystal",
+        "ref": "Y3",
+        "reason": "Crystal/oscillator \u2014 clock harmonics source"
+      },
+      {
+        "x": 51.2,
+        "y": 33.5,
+        "type": "crystal",
+        "ref": "Y2",
+        "reason": "Crystal/oscillator \u2014 clock harmonics source"
+      }
+    ]
+  },
+  "regulatory_coverage": {
+    "market": "us",
+    "applicable_standards": [
+      "FCC Part 15 Class B",
+      "FCC Part 15 Class B"
+    ],
+    "coverage_matrix": [
+      {
+        "standard": "FCC Part 15 Class B",
+        "test_type": "radiated",
+        "coverage": "minimal",
+        "checked_rules": [
+          "GP-001",
+          "GP-002",
+          "GP-005",
+          "VS-001",
+          "EE-001"
+        ],
+        "total_applicable_rules": 23,
+        "note": "Design rule checks identify common radiation sources. Cannot predict absolute emission levels."
+      },
+      {
+        "standard": "FCC Part 15 Class B",
+        "test_type": "conducted",
+        "coverage": "indirect",
+        "checked_rules": [],
+        "total_applicable_rules": 4,
+        "note": "Switching harmonic analysis and decoupling checks. EMI filter verification not yet implemented."
+      }
+    ]
+  },
+  "category_summary": {
+    "ground_plane": {
+      "count": 3,
+      "max_severity": "error",
+      "severities": {
+        "error": 1,
+        "warning": 1,
+        "info": 1
+      },
+      "suppressed_count": 0
+    },
+    "via_stitching": {
+      "count": 1,
+      "max_severity": "warning",
+      "severities": {
+        "error": 0,
+        "warning": 1,
+        "info": 0
+      },
+      "suppressed_count": 0
+    },
+    "emission_estimate": {
+      "count": 1,
+      "max_severity": "info",
+      "severities": {
+        "error": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "suppressed_count": 0
+    }
+  },
+  "board_info": {
+    "board_width_mm": 90.0,
+    "board_height_mm": 50.0,
+    "layer_count": 4,
+    "footprint_count": 248,
+    "via_count": 0,
+    "has_stackup": false
+  },
+  "elapsed_s": 0.002,
+  "audience_summary": {
+    "designer": {
+      "total_findings": 5,
+      "by_severity": {
+        "error": 1,
+        "warning": 2,
+        "info": 2
+      },
+      "by_category": {
+        "ground_plane": 3,
+        "via_stitching": 1,
+        "emission_estimate": 1
+      },
+      "top_issues": [
+        {
+          "category": "ground_plane",
+          "severity": "error",
+          "rule_id": "GP-002",
+          "confidence": "deterministic",
+          "title": "No ground plane zones detected",
+          "description": "Board has 4 copper layers but no ground plane zones were found. A solid ground plane is the single most important EMC design feature.",
+          "components": [],
+          "nets": [],
+          "recommendation": "Add a solid ground pour on at least one inner layer.",
+          "detector": "emc_ground_plane",
+          "summary": "No ground plane zones detected",
+          "pins": [],
+          "evidence_source": "topology",
+          "report_context": {
+            "section": "Ground Plane",
+            "impact": "",
+            "standard_ref": ""
+          },
+          "suppressed": false,
+          "suppression_reason": "",
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "emc:GP-002:6ad3eb0974a3"
+        },
+        {
+          "category": "ground_plane",
+          "severity": "warning",
+          "rule_id": "GP-005",
+          "confidence": "deterministic",
+          "title": "2 ground domains detected",
+          "description": "Board has 2 separate ground domains: ?, ?. Multiple ground domains require careful single-point connection to avoid ground loops and EMI.",
+          "components": [],
+          "nets": [
+            "?",
+            "?"
+          ],
+          "recommendation": "Verify ground domains connect at a single, intentional point (typically near the ADC for analog/digital split). Ensure no signal traces cross the domain boundary.",
+          "detector": "emc_ground_plane",
+          "summary": "2 ground domains detected",
+          "pins": [],
+          "evidence_source": "topology",
+          "report_context": {
+            "section": "Ground Plane",
+            "impact": "",
+            "standard_ref": ""
+          },
+          "suppressed": false,
+          "suppression_reason": "",
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "emc:GP-005:x"
+        },
+        {
+          "category": "via_stitching",
+          "severity": "warning",
+          "rule_id": "VS-001",
+          "confidence": "heuristic",
+          "title": "Via stitching may be insufficient",
+          "description": "Board has 0 vias across 4500 mm\u00b2 (no vias detected). For the highest frequency on this board (50 MHz), \u03bb/20 stitching requires \u2264143mm spacing.",
+          "components": [],
+          "nets": [],
+          "recommendation": "Add ground stitching vias at \u2264143mm intervals, especially at board edges and near connectors.",
+          "detector": "emc_via_stitching",
+          "summary": "Via stitching may be insufficient",
+          "pins": [],
+          "evidence_source": "heuristic_rule",
+          "report_context": {
+            "section": "Via Stitching",
+            "impact": "",
+            "standard_ref": ""
+          },
+          "suppressed": false,
+          "suppression_reason": "",
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "emc:VS-001:85855106fcd4"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 3,
+      "by_category": {
+        "ground_plane": 2,
+        "via_stitching": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "GP-002",
+          "severity": "error",
+          "summary": "No ground plane zones detected",
+          "recommendation": "Add a solid ground pour on at least one inner layer.",
+          "category": "ground_plane"
+        },
+        {
+          "rule_id": "GP-005",
+          "severity": "warning",
+          "summary": "2 ground domains detected",
+          "recommendation": "Verify ground domains connect at a single, intentional point (typically near the ADC for analog/digital split). Ensure no signal traces cross the domain boundary.",
+          "category": "ground_plane"
+        },
+        {
+          "rule_id": "VS-001",
+          "severity": "warning",
+          "summary": "Via stitching may be insufficient",
+          "recommendation": "Add ground stitching vias at \u2264143mm intervals, especially at board edges and near connectors.",
+          "category": "via_stitching"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "moderate",
+      "blocker_count": 1,
+      "warning_count": 2,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "needs_work",
+        "pre_fab": "pass",
+        "bring_up": "pass"
+      },
+      "one_liner": "1 error, 2 warnings across 2 categories. Layout stage has blockers."
+    }
+  },
+  "trust_summary": {
+    "total_findings": 5,
+    "trust_level": "mixed",
+    "by_confidence": {
+      "deterministic": 3,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 3,
+      "heuristic_rule": 2,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261210T232736Z-e4cb88"
+  }
+}

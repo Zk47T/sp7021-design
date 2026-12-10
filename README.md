@@ -3,27 +3,24 @@
 Standalone hardware-design repository for the SP7021 project. The repository root
 is this folder, not `/home/zk47` and not any of the nested vendor/tool repositories.
 
-**Design correction in progress:** the requested board is compact and elongated,
-with HDMI and microSD at opposite ends, one BPI-F2S-mapped 2x20 GPIO header,
-and three USB-C ports for power, OTG and onboard debug/UART on the opposite
-long edge. 0603 passives may occupy both sides. See the
-[confirmed requirements and verified header map](5.Design/sp7021/review/compact-redesign/README.md).
+The current A1 engineering candidate is **90 x 50 mm**, with HDMI and microSD at
+opposite short edges, a BPI-F2S-mapped 2x20 header, and three USB-C ports for
+power, OTG and onboard JTAG/UART. Passives are 0603 imperial or larger on both
+sides. The target is the owner's reported **SP7021-IF / 512 MB**.
 
-The existing 100 x 90 mm boot-test schematic/placement is **superseded as the
-product design**. It remains an unrouted engineering baseline while the corrected
-schematic and placement are rebuilt. It does not contain the requested HDMI,
-three USB-C ports or GPIO header. No fabrication or quotation release exists.
+The corrected schematic and placement are implemented. **Routing approval remains
+on hold; this is not a fabrication or quotation release.** Native ERC and placement
+DRC pass, but electrical qualification and the layer stack still need closure.
 
-- [Design notes, checks and first-article plan](5.Design/sp7021/README.md)
-- [Schematic PDF](5.Design/sp7021/review/sp7021-schematic.pdf)
-- [Placement preview](5.Design/sp7021/review/placement-top.png)
-- [Placement review](5.Design/sp7021/review/placement-review.json)
+- [Current design status, checks and first-article plan](5.Design/sp7021/README.md)
+- [Ten-sheet schematic PDF](5.Design/sp7021/review/sp7021-schematic.pdf)
+- [Top placement](5.Design/sp7021/review/placement-top.png) / [bottom placement](5.Design/sp7021/review/placement-bottom.png)
+- [Engineering review and remaining gates](5.Design/sp7021/review/compact-review.md)
+- [Assembly and pin map](5.Design/sp7021/review/assembly-map.pdf)
 
-Local history is organized into recovery/source audit, schematic implementation,
-and reviewed placement milestones. These commits group the existing work; they are
-not claims of tested hardware. The schematic milestone retains the saved empty PCB,
-and the placement milestone supplies the current board. Current CAD is authoritative;
-older milestone files and pre-placement ZIPs are historical evidence.
+The former 100 x 90 mm design is superseded. Its CAD remains in Git history;
+its retained review reports are explicitly under `review/history-a0/`.
+Milestone commits represent engineering progress, not successful hardware tests.
 
 The [recovery and source audit](5.Design/recovery-2026-12-10/README.md) records the
 empty recovered CAD, package/pin-map corrections, software-support evidence and

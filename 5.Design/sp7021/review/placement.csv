@@ -1,197 +1,249 @@
-Reference,Value,Footprint,X_mm,Y_mm,Rotation_deg,Side
-C1,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,65.0,79.0,90.0,Top
-C10,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,115.2,90.0,Top
-C11,10u / 10V X7R,Capacitor_SMD:C_0805_2012Metric,65.0,115.8,0.0,Top
-C12,100n / 16V,Capacitor_SMD:C_0603_1608Metric,65.0,118.5,0.0,Top
-C13,10u / 10V,Capacitor_SMD:C_0805_2012Metric,96.0,120.0,90.0,Top
-C14,100n / 16V,Capacitor_SMD:C_0603_1608Metric,99.0,113.5,0.0,Top
-C15,10u / 10V,Capacitor_SMD:C_0805_2012Metric,89.0,77.3,90.0,Top
-C16,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.5,85.0,90.0,Top
-C17,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,108.7,118.0,90.0,Top
-C18,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,108.7,122.3,90.0,Top
-C19,1u / 10V,Capacitor_SMD:C_0603_1608Metric,112.0,121.0,90.0,Top
-C2,100n / 16V X7R,Capacitor_SMD:C_0603_1608Metric,68.0,79.0,90.0,Top
-C20,100n / 16V,Capacitor_SMD:C_0603_1608Metric,115.0,121.0,90.0,Top
-C21,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,82.0,81.5,90.0,Top
-C22,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,82.0,85.5,90.0,Top
-C23,1u / 10V,Capacitor_SMD:C_0603_1608Metric,78.5,82.0,90.0,Top
-C24,100n / 16V,Capacitor_SMD:C_0603_1608Metric,78.5,85.5,90.0,Top
-C25,10u / 10V,Capacitor_SMD:C_0805_2012Metric,85.0,75.0,90.0,Top
-C26,100n / 16V,Capacitor_SMD:C_0603_1608Metric,88.0,73.5,90.0,Top
-C27,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,80.0,101.6,90.0,Top
-C28,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,93.1,180.0,Top
-C29,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,100.0,180.0,Top
-C3,100n / 16V,Capacitor_SMD:C_0603_1608Metric,65.599999,87.5,0.0,Top
-C30,100n / 16V,Capacitor_SMD:C_0603_1608Metric,89.0,114.0,-90.0,Top
-C31,100n / 16V,Capacitor_SMD:C_0603_1608Metric,103.5,113.8,-90.0,Top
-C32,100n / 16V,Capacitor_SMD:C_0603_1608Metric,114.6,98.5,0.0,Top
-C33,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,84.0,114.5,90.0,Top
-C34,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,102.3,180.0,Top
-C35,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,109.2,180.0,Top
-C36,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.0,118.0,-90.0,Top
-C37,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,112.0,114.5,90.0,Top
-C38,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,97.7,180.0,Top
-C39,100n / 16V,Capacitor_SMD:C_0603_1608Metric,91.5,114.0,-90.0,Top
-C4,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,89.5,90.0,Top
-C40,100n / 16V,Capacitor_SMD:C_0603_1608Metric,106.0,113.8,-90.0,Top
-C41,100n / 16V,Capacitor_SMD:C_0603_1608Metric,114.6,102.0,0.0,Top
-C42,100n / 16V,Capacitor_SMD:C_0603_1608Metric,103.2,93.0,-90.0,Bottom
-C43,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,88.0,118.8,90.0,Top
-C44,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,106.9,180.0,Top
-C45,100n / 16V,Capacitor_SMD:C_0603_1608Metric,96.5,114.0,-90.0,Top
-C46,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,80.0,105.9,90.0,Top
-C47,100n / 16V,Capacitor_SMD:C_0603_1608Metric,85.4,104.6,180.0,Top
-C48,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,84.0,123.1,90.0,Top
-C49,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.0,114.0,-90.0,Top
-C5,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,94.2,90.0,Top
-C50,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,116.0,84.4,90.0,Top
-C51,100n / 16V,Capacitor_SMD:C_0603_1608Metric,108.8,89.0,90.0,Bottom
-C52,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,104.0,75.8,90.0,Top
-C53,100n / 16V,Capacitor_SMD:C_0603_1608Metric,103.2,89.0,90.0,Bottom
-C54,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,92.0,75.8,90.0,Top
-C55,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,93.0,-90.0,Bottom
-C56,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,112.0,80.1,90.0,Top
-C57,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,85.0,90.0,Bottom
-C58,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,85.0,90.0,Bottom
-C59,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,96.0,71.5,90.0,Top
-C6,10u / 10V X7R,Capacitor_SMD:C_0805_2012Metric,65.0,94.8,0.0,Top
-C60,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,85.0,90.0,Bottom
-C61,100n / 16V,Capacitor_SMD:C_0603_1608Metric,92.0,89.0,90.0,Bottom
-C62,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,104.0,71.5,90.0,Top
-C63,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,93.0,-90.0,Bottom
-C64,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.6,89.0,90.0,Bottom
-C65,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,93.0,-90.0,Bottom
-C66,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,76.0,84.4,90.0,Top
-C67,100n / 16V,Capacitor_SMD:C_0603_1608Metric,94.8,89.0,90.0,Bottom
-C68,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,116.0,75.8,90.0,Top
-C69,100n / 16V,Capacitor_SMD:C_0603_1608Metric,100.4,89.0,90.0,Bottom
-C7,100n / 16V,Capacitor_SMD:C_0603_1608Metric,65.0,97.5,0.0,Top
-C70,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,120.0,80.1,90.0,Top
-C71,100n / 16V,Capacitor_SMD:C_0603_1608Metric,113.4,94.2,90.0,Top
-C72,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,116.0,110.199999,90.0,Top
-C73,100n / 16V,Capacitor_SMD:C_0603_1608Metric,113.8,96.8,0.0,Top
-C74,33p / C0G,Capacitor_SMD:C_0603_1608Metric,116.5,106.5,90.0,Top
-C75,33p / C0G,Capacitor_SMD:C_0603_1608Metric,122.7,100.0,90.0,Top
-C76,18p / C0G,Capacitor_SMD:C_0603_1608Metric,119.2,95.8,0.0,Top
-C77,18p / C0G,Capacitor_SMD:C_0603_1608Metric,119.2,92.8,0.0,Top
-C78,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,122.7,96.0,90.0,Top
-C79,100n / 16V,Capacitor_SMD:C_0603_1608Metric,124.0,80.0,0.0,Top
-C8,100n / 16V,Capacitor_SMD:C_0603_1608Metric,65.599999,108.5,0.0,Top
-C80,100n / 16V,Capacitor_SMD:C_0603_1608Metric,101.0,75.0,90.0,Top
-C81,100n / 16V,Capacitor_SMD:C_0603_1608Metric,97.5,80.2,90.0,Top
-C82,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,119.3,133.8,90.0,Top
-C83,100n / 16V,Capacitor_SMD:C_0603_1608Metric,121.7,133.8,90.0,Top
-C84,100n / 16V,Capacitor_SMD:C_0603_1608Metric,130.0,115.8,90.0,Top
-C85,100n / 16V,Capacitor_SMD:C_0603_1608Metric,138.0,115.8,90.0,Top
-C86,100n / 16V,Capacitor_SMD:C_0603_1608Metric,130.0,123.8,90.0,Top
-C87,100n / 16V,Capacitor_SMD:C_0603_1608Metric,138.0,123.8,90.0,Top
-C88,100n / 16V,Capacitor_SMD:C_0603_1608Metric,120.7,84.5,90.0,Top
-C89,150u / 16V,Capacitor_SMD:CP_Elec_6.3x5.8,134.5,76.3,0.0,Top
-C9,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,78.7,110.5,90.0,Top
-C90,100n / 16V,Capacitor_SMD:C_0603_1608Metric,132.0,82.5,0.0,Top
-F1,3A / 6V resettable,Fuse:Fuse_1812_4532Metric,60.0,78.0,0.0,Top
-H1,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,54.0,59.0,0.0,Top
-H2,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,146.0,59.0,0.0,Top
-H3,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,54.0,141.0,0.0,Top
-H4,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,146.0,141.0,0.0,Top
-J1,SERVICE J1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,54.0,78.0,0.0,Top
-J2,microSD DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,110.0,137.9,180.0,Top
-J3,SERVICE J3,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,130.0,141.0,90.0,Top
-J4,USB-A HOST,Connector_USB:USB_A_Molex_67643_Horizontal,136.5,92.0,90.0,Top
-J5,SERVICE J5,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,123.0,62.0,90.0,Top
-J6,SERVICE J6,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,132.0,62.0,90.0,Top
-J7,SERVICE J7,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,146.0,104.0,0.0,Top
-L1,4.7u / Isat>=3.5A,SP7021:WE_LHMI_7030,72.0,91.0,0.0,Top
-L10,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,88.0,123.0,90.0,Top
-L11,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,76.4,105.9,90.0,Top
-L12,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,80.4,123.1,90.0,Top
-L13,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,116.0,80.2,90.0,Top
-L14,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,107.6,75.8,90.0,Top
-L15,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,92.0,71.6,90.0,Top
-L16,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,112.0,75.899999,90.0,Top
-L17,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,100.0,71.5,90.0,Top
-L18,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,107.6,71.5,90.0,Top
-L19,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,72.4,84.4,90.0,Top
-L2,2.2u / Isat>=3.5A,SP7021:WE_LHMI_7030,72.0,112.0,0.0,Top
-L20,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,119.6,75.8,90.0,Top
-L21,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,120.0,71.5,90.0,Top
-L22,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,119.6,110.199999,90.0,Top
-L3,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,92.5,122.0,90.0,Top
-L4,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,82.0,91.0,0.0,Top
-L5,4.7u / Isat>=3A,SP7021:WE_LHMI_7030,103.0,120.0,-90.0,Top
-L6,4.7u / Isat>=3A,SP7021:WE_LHMI_7030,89.0,83.5,180.0,Top
-L7,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,76.4,101.6,90.0,Top
-L8,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,84.0,118.7,90.0,Top
-L9,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,115.6,114.5,90.0,Top
-R1,34.8k / 0.1%,Resistor_SMD:R_0603_1608Metric,59.5,109.2,90.0,Top
-R10,240R / 1%,Resistor_SMD:R_0603_1608Metric,96.8,85.1,0.0,Top
-R11,10k,Resistor_SMD:R_0603_1608Metric,123.0,103.0,90.0,Top
-R12,10k,Resistor_SMD:R_0603_1608Metric,123.0,106.8,90.0,Top
-R13,10k,Resistor_SMD:R_0603_1608Metric,126.2,103.0,90.0,Top
-R14,10k,Resistor_SMD:R_0603_1608Metric,126.2,106.8,90.0,Top
-R15,10k,Resistor_SMD:R_0603_1608Metric,129.4,103.0,90.0,Top
-R16,1k,Resistor_SMD:R_0603_1608Metric,123.0,67.0,90.0,Top
-R17,10k,Resistor_SMD:R_0603_1608Metric,129.4,106.8,90.0,Top
-R18,1k,Resistor_SMD:R_0603_1608Metric,132.0,67.0,90.0,Top
-R19,22R,Resistor_SMD:R_0603_1608Metric,109.0,114.5,90.0,Top
-R2,62k / 0.1%,Resistor_SMD:R_0603_1608Metric,59.5,113.2,90.0,Top
-R20,47k,Resistor_SMD:R_0603_1608Metric,112.3,124.5,90.0,Top
-R21,47k,Resistor_SMD:R_0603_1608Metric,115.399999,124.5,90.0,Top
-R22,47k,Resistor_SMD:R_0603_1608Metric,100.0,125.5,0.0,Top
-R23,47k,Resistor_SMD:R_0603_1608Metric,100.0,128.0,0.0,Top
-R24,47k,Resistor_SMD:R_0603_1608Metric,100.0,130.5,0.0,Top
-R25,47k,Resistor_SMD:R_0603_1608Metric,118.5,124.5,90.0,Top
-R26,10k,Resistor_SMD:R_0603_1608Metric,141.6,121.0,90.0,Top
-R27,100k,Resistor_SMD:R_0603_1608Metric,141.6,125.0,90.0,Top
-R28,100k,Resistor_SMD:R_0603_1608Metric,130.0,128.0,90.0,Top
-R29,100k,Resistor_SMD:R_0603_1608Metric,114.8,89.0,0.0,Top
-R3,0R,Resistor_SMD:R_0603_1608Metric,97.0,124.0,90.0,Top
-R30,10k,Resistor_SMD:R_0603_1608Metric,126.0,88.0,0.0,Top
-R4,4.7k,Resistor_SMD:R_0603_1608Metric,119.3,104.4,0.0,Top
-R5,0R,Resistor_SMD:R_0603_1608Metric,94.4,75.0,90.0,Top
-R6,10k,Resistor_SMD:R_0603_1608Metric,124.8,96.0,90.0,Top
-R7,10k,Resistor_SMD:R_0603_1608Metric,128.0,76.0,90.0,Top
-R8,2k / 1%,Resistor_SMD:R_0603_1608Metric,98.0,75.0,90.0,Top
-R9,2k / 1%,Resistor_SMD:R_0603_1608Metric,98.0,71.2,90.0,Top
-SW1,RESET,Button_Switch_SMD:SW_SPST_EVQP7A,136.0,56.8,180.0,Top
-TP1,5V,TestPoint:TestPoint_Pad_D1.5mm,60.0,60.0,0.0,Top
-TP10,HDMI_1V25,TestPoint:TestPoint_Pad_D1.5mm,109.5,60.0,0.0,Top
-TP11,MIPI_1V25,TestPoint:TestPoint_Pad_D1.5mm,115.0,60.0,0.0,Top
-TP12,PLL_1V25,TestPoint:TestPoint_Pad_D1.5mm,60.0,66.0,0.0,Top
-TP13,DDR_PHY_1V25,TestPoint:TestPoint_Pad_D1.5mm,65.5,66.0,0.0,Top
-TP14,DDR_K_1V5,TestPoint:TestPoint_Pad_D1.5mm,71.0,66.0,0.0,Top
-TP15,DDR_PHY_1V5,TestPoint:TestPoint_Pad_D1.5mm,76.5,66.0,0.0,Top
-TP16,DDR_PLL_3V3,TestPoint:TestPoint_Pad_D1.5mm,82.0,66.0,0.0,Top
-TP17,PLL_3V3,TestPoint:TestPoint_Pad_D1.5mm,87.5,66.0,0.0,Top
-TP18,USB_3V3,TestPoint:TestPoint_Pad_D1.5mm,93.0,66.0,0.0,Top
-TP19,AO_3V3,TestPoint:TestPoint_Pad_D1.5mm,98.5,66.0,0.0,Top
-TP2,3V3,TestPoint:TestPoint_Pad_D1.5mm,65.5,60.0,0.0,Top
-TP20,PWR_EN,TestPoint:TestPoint_Pad_D1.5mm,104.0,66.0,0.0,Top
-TP21,RESET_N,TestPoint:TestPoint_Pad_D1.5mm,109.5,66.0,0.0,Top
-TP22,DDR_VREF,TestPoint:TestPoint_Pad_D1.5mm,115.0,66.0,0.0,Top
-TP23,GND,TestPoint:TestPoint_Pad_D1.5mm,58.0,84.0,0.0,Top
-TP24,GND,TestPoint:TestPoint_Pad_D1.5mm,58.0,120.0,0.0,Top
-TP25,GND,TestPoint:TestPoint_Pad_D1.5mm,85.0,136.0,0.0,Top
-TP26,GND,TestPoint:TestPoint_Pad_D1.5mm,126.0,137.0,0.0,Top
-TP27,GND,TestPoint:TestPoint_Pad_D1.5mm,141.0,99.8,0.0,Top
-TP28,GND,TestPoint:TestPoint_Pad_D1.5mm,117.0,68.8,0.0,Top
-TP3,1V25,TestPoint:TestPoint_Pad_D1.5mm,71.0,60.0,0.0,Top
-TP4,IO_3V3,TestPoint:TestPoint_Pad_D1.5mm,76.5,60.0,0.0,Top
-TP5,CORE_0V9,TestPoint:TestPoint_Pad_D1.5mm,82.0,60.0,0.0,Top
-TP6,PERIPH_1V25,TestPoint:TestPoint_Pad_D1.5mm,87.5,60.0,0.0,Top
-TP7,A_1V25,TestPoint:TestPoint_Pad_D1.5mm,93.0,60.0,0.0,Top
-TP8,STH_1V25,TestPoint:TestPoint_Pad_D1.5mm,98.5,60.0,0.0,Top
-TP9,EST_1V25,TestPoint:TestPoint_Pad_D1.5mm,104.0,60.0,0.0,Top
-U1,SP7021-IF / 512 MB,SP7021:SP7021_LQFP176_EP,100.0,100.0,0.0,Top
-U10,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,104.3,129.4,90.0,Top
-U11,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,109.8,129.4,90.0,Top
-U2,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,65.0,91.0,0.0,Top
-U3,AP63201WU-7,Package_TO_SOT_SMD:TSOT-23-6,65.0,112.0,0.0,Top
-U4,TLV803EA30DBZR,Package_TO_SOT_SMD:SOT-23,124.0,76.0,0.0,Top
-U5,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,134.0,117.0,0.0,Top
-U6,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,134.0,125.0,0.0,Top
-U7,TPS2051BD,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,126.0,83.8,0.0,Top
-U8,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,130.5,89.0,180.0,Top
-U9,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,115.3,129.4,90.0,Top
-Y1,27MHz / CL20pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,118.5,100.8,90.0,Top
-Y2,32.768kHz / CL12.5pF,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,116.5,94.8,90.0,Top
+ref,value,footprint,side,x_mm,y_mm,rotation_deg
+C1,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,F,19.3,35.5,90.0
+C10,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,B,29.1,29.799999,90.0
+C100,18p / C0G,Capacitor_SMD:C_0603_1608Metric,B,32.0,46.5,180.0
+C101,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,55.0,36.7,0.0
+C102,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,79.5,45.8,0.0
+C103,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,21.5,32.5,0.0
+C11,10u / 10V X7R,Capacitor_SMD:C_0805_2012Metric,B,16.0,21.6,0.0
+C12,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,16.0,24.3,0.0
+C13,10u / 10V,Capacitor_SMD:C_0805_2012Metric,B,32.5,19.2,180.0
+C14,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,32.5,22.5,180.0
+C15,10u / 10V,Capacitor_SMD:C_0805_2012Metric,B,64.5,16.5,0.0
+C16,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,59.8,18.9,0.0
+C17,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,23.8,21.0,90.0
+C18,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,23.8,25.0,90.0
+C19,1u / 10V,Capacitor_SMD:C_0603_1608Metric,F,20.8,21.0,90.0
+C2,100n / 16V X7R,Capacitor_SMD:C_0603_1608Metric,F,19.3,39.5,90.0
+C20,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,20.8,24.5,90.0
+C21,22u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,68.0,18.3,90.0
+C22,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,F,68.0,22.5,90.0
+C23,1u / 10V,Capacitor_SMD:C_0603_1608Metric,F,71.3,18.3,90.0
+C24,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,71.3,22.0,90.0
+C25,10u / 10V,Capacitor_SMD:C_0805_2012Metric,F,61.5,9.3,90.0
+C26,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,57.7,9.3,90.0
+C27,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,50.0,17.8,90.0
+C28,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.099999,13.3,180.0
+C29,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,46.5,15.8,0.0
+C3,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,16.0,16.3,180.0
+C30,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,33.299999,15.8,180.0
+C31,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,36.6,28.3,0.0
+C32,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,43.2,35.8,180.0
+C33,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,36.0,11.2,90.0
+C34,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,43.2,13.3,0.0
+C35,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,39.9,13.3,180.0
+C36,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,36.6,23.3,0.0
+C37,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,32.0,26.6,90.0
+C38,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,46.5,13.3,0.0
+C39,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,36.6,15.8,0.0
+C4,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,B,29.1,10.6,90.0
+C40,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,33.299999,30.8,180.0
+C41,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,43.2,38.3,180.0
+C42,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.5,28.9,180.0
+C43,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,32.0,15.6,90.0
+C44,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,39.9,15.8,180.0
+C45,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,36.6,20.8,0.0
+C46,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,42.0,11.2,90.0
+C47,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,43.2,15.8,0.0
+C48,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,26.0,20.0,90.0
+C49,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,36.6,18.3,0.0
+C5,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,B,29.1,15.8,90.0
+C50,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,62.0,33.2,90.0
+C51,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,59.3,32.5,0.0
+C52,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,64.0,26.6,90.0
+C53,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,60.1,28.9,0.0
+C54,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,62.0,28.8,90.0
+C55,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,59.3,27.5,0.0
+C56,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,58.0,15.6,90.0
+C57,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,56.8,26.4,0.0
+C58,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.5,23.9,180.0
+C59,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,62.0,13.4,90.0
+C6,10u / 10V X7R,Capacitor_SMD:C_0805_2012Metric,B,16.0,7.6,0.0
+C60,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,60.1,26.4,0.0
+C61,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,60.1,21.4,0.0
+C62,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,68.0,22.2,90.0
+C63,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.5,26.4,180.0
+C64,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,60.1,23.9,0.0
+C65,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,56.8,23.9,0.0
+C66,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,50.0,13.4,90.0
+C67,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,56.8,21.4,0.0
+C68,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,68.0,26.6,90.0
+C69,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,56.8,28.9,0.0
+C7,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,16.0,10.3,0.0
+C70,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,F,54.0,39.8,90.0
+C71,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,49.8,38.3,180.0
+C72,10u / 6.3V X7R,Capacitor_SMD:C_0805_2012Metric,B,50.0,42.0,90.0
+C73,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,46.5,38.3,180.0
+C74,33p / C0G,Capacitor_SMD:C_0603_1608Metric,F,42.0,39.5,180.0
+C75,33p / C0G,Capacitor_SMD:C_0603_1608Metric,F,49.6,39.5,0.0
+C76,18p / C0G,Capacitor_SMD:C_0603_1608Metric,B,47.9,34.0,90.0
+C77,18p / C0G,Capacitor_SMD:C_0603_1608Metric,B,54.2,34.0,90.0
+C78,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,B,58.0,34.0,90.0
+C79,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,73.0,35.5,0.0
+C8,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,16.0,30.3,180.0
+C80,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.5,16.5,0.0
+C81,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,53.5,21.7,180.0
+C82,10u / 6.3V,Capacitor_SMD:C_0805_2012Metric,F,10.5,15.0,90.0
+C83,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,7.0,15.0,90.0
+C84,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,39.0,31.0,0.0
+C85,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,42.8,33.0,90.0
+C86,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,46.7,46.8,90.0
+C87,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,54.0,47.699999,90.0
+C88,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,73.5,34.0,0.0
+C89,150u / 16V,Capacitor_SMD:CP_Elec_6.3x5.8,B,75.5,15.2,0.0
+C9,22u / 10V X7R,Capacitor_SMD:C_1206_3216Metric,B,29.1,24.6,90.0
+C90,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,69.6,38.5,90.0
+C91,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,56.4,44.0,90.0
+C92,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,64.0,36.7,0.0
+C93,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,67.3,26.2,90.0
+C94,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,77.8,33.299999,0.0
+C95,100n / 16V,Capacitor_SMD:C_0603_1608Metric,F,78.399999,28.0,90.0
+C96,1u / 10V X7R,Capacitor_SMD:C_0603_1608Metric,B,22.9,46.4,90.0
+C97,1u / 10V X7R,Capacitor_SMD:C_0603_1608Metric,B,29.5,46.4,90.0
+C98,100n / 16V,Capacitor_SMD:C_0603_1608Metric,B,34.6,35.5,90.0
+C99,18p / C0G,Capacitor_SMD:C_0603_1608Metric,B,28.6,42.3,90.0
+F1,3A / 6V resettable,Fuse:Fuse_1812_4532Metric,F,15.0,36.0,90.0
+H1,M2.5 NPTH,MountingHole:MountingHole_2.7mm_M2.5,F,3.5,3.5,0.0
+H2,M2.5 NPTH,MountingHole:MountingHole_2.7mm_M2.5,F,86.5,3.5,0.0
+H3,M2.5 NPTH,MountingHole:MountingHole_2.7mm_M2.5,F,3.5,46.5,0.0
+H4,M2.5 NPTH,MountingHole:MountingHole_2.7mm_M2.5,F,86.5,46.5,0.0
+J1,USB-C POWER / 5V 3A,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,F,15.0,46.5,0.0
+J2,microSD DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,F,6.9,25.0,90.0
+J3,USB-C DEBUG + UART,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,F,40.0,46.5,0.0
+J4,USB-C OTG / RECOVERY,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,F,66.0,46.5,0.0
+J5,SERVICE J5,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,F,5.0,37.0,90.0
+J6,SERVICE J6,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,F,5.0,41.0,90.0
+J7,SERVICE J7,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,F,75.5,10.0,90.0
+J8,HDMI-A OUTPUT,Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal,F,86.0,28.5,90.0
+J9,BPI-F2S 2x20 GPIO,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,F,20.0,5.2,90.0
+L1,4.7u / Isat>=3.5A,SP7021:WE_LHMI_7030,B,23.0,13.0,0.0
+L10,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,29.2,15.6,0.0
+L11,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,39.2,11.2,0.0
+L12,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,23.2,20.0,0.0
+L13,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,64.8,33.2,0.0
+L14,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,64.0,23.8,0.0
+L15,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,64.8,28.8,0.0
+L16,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,58.0,12.8,0.0
+L17,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,62.0,10.6,0.0
+L18,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,68.0,19.4,0.0
+L19,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,50.0,10.6,0.0
+L2,2.2u / Isat>=3.5A,SP7021:WE_LHMI_7030,B,23.0,27.0,0.0
+L20,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,68.0,29.4,0.0
+L21,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,51.2,42.6,90.0
+L22,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,47.2,42.0,0.0
+L3,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,25.0,31.6,90.0
+L4,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,F,65.5,14.0,90.0
+L5,4.7u / Isat>=3A,SP7021:WE_LHMI_7030,F,29.8,22.9,180.0
+L6,4.7u / Isat>=3A,SP7021:WE_LHMI_7030,F,62.2,20.1,0.0
+L7,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,47.2,17.8,0.0
+L8,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,33.2,11.2,0.0
+L9,60R@100MHz / 3A,Inductor_SMD:L_0603_1608Metric,B,34.8,26.6,0.0
+Q1,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,B,77.5,34.5,0.0
+Q2,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,B,79.0,27.0,180.0
+Q3,2N7002,Package_TO_SOT_SMD:SOT-23,B,77.5,30.8,0.0
+R1,34.8k / 0.1%,Resistor_SMD:R_0603_1608Metric,B,12.0,28.1,0.0
+R10,240R / 1%,Resistor_SMD:R_0603_1608Metric,F,60.0,25.2,0.0
+R11,10k,Resistor_SMD:R_0603_1608Metric,B,51.6,35.6,0.0
+R12,10k,Resistor_SMD:R_0603_1608Metric,B,43.6,40.4,0.0
+R13,10k,Resistor_SMD:R_0603_1608Metric,B,45.2,32.4,90.0
+R14,10k,Resistor_SMD:R_0603_1608Metric,B,53.2,30.8,0.0
+R15,10k,Resistor_SMD:R_0603_1608Metric,F,27.6,37.2,0.0
+R16,1k,Resistor_SMD:R_0603_1608Metric,B,2.0,37.2,90.0
+R17,10k,Resistor_SMD:R_0603_1608Metric,B,37.2,38.8,0.0
+R18,1k,Resistor_SMD:R_0603_1608Metric,B,5.2,43.6,0.0
+R19,22R,Resistor_SMD:R_0603_1608Metric,F,31.0,34.0,0.0
+R2,62k / 0.1%,Resistor_SMD:R_0603_1608Metric,B,12.0,30.3,180.0
+R20,47k,Resistor_SMD:R_0603_1608Metric,F,21.2,29.2,0.0
+R21,47k,Resistor_SMD:R_0603_1608Metric,F,18.0,30.8,0.0
+R22,47k,Resistor_SMD:R_0603_1608Metric,B,19.6,21.2,0.0
+R23,47k,Resistor_SMD:R_0603_1608Metric,B,21.2,18.0,0.0
+R24,47k,Resistor_SMD:R_0603_1608Metric,B,16.399999,19.6,0.0
+R25,47k,Resistor_SMD:R_0603_1608Metric,B,18.0,32.4,0.0
+R26,10k,Resistor_SMD:R_0603_1608Metric,F,24.4,40.4,0.0
+R27,100k,Resistor_SMD:R_0603_1608Metric,B,38.8,42.0,0.0
+R28,100k,Resistor_SMD:R_0603_1608Metric,B,40.4,38.8,90.0
+R29,100k,Resistor_SMD:R_0603_1608Metric,F,58.0,38.8,0.0
+R3,0R,Resistor_SMD:R_0603_1608Metric,F,27.0,18.0,0.0
+R30,10k,Resistor_SMD:R_0603_1608Metric,F,64.4,26.0,0.0
+R31,900k / 1%,Resistor_SMD:R_0603_1608Metric,B,67.6,40.4,90.0
+R32,10k,Resistor_SMD:R_0603_1608Metric,F,61.2,38.8,0.0
+R33,43.2k / 1%,Resistor_SMD:R_0603_1608Metric,F,77.2,37.2,90.0
+R34,1k / 1%,Resistor_SMD:R_0603_1608Metric,B,67.6,37.2,0.0
+R35,10k,Resistor_SMD:R_0603_1608Metric,B,80.4,30.8,90.0
+R36,100k,Resistor_SMD:R_0603_1608Metric,B,69.2,34.0,0.0
+R37,100k,Resistor_SMD:R_0603_1608Metric,B,75.6,26.0,90.0
+R38,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,B,13.2,42.0,0.0
+R39,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,B,16.399999,42.0,0.0
+R4,4.7k,Resistor_SMD:R_0603_1608Metric,F,48.5,43.3,0.0
+R40,4.7k,Resistor_SMD:R_0603_1608Metric,B,37.2,8.4,0.0
+R41,4.7k,Resistor_SMD:R_0603_1608Metric,B,38.8,11.6,0.0
+R42,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,B,38.8,45.2,90.0
+R43,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,B,42.0,46.8,90.0
+R44,4.7k,Resistor_SMD:R_0603_1608Metric,B,26.0,32.4,0.0
+R45,4.7k,Resistor_SMD:R_0603_1608Metric,F,32.4,37.2,90.0
+R46,10k,Resistor_SMD:R_0603_1608Metric,B,23.0,42.0,0.0
+R47,10k,Resistor_SMD:R_0603_1608Metric,B,75.6,43.6,90.0
+R48,100k,Resistor_SMD:R_0603_1608Metric,B,34.0,38.8,90.0
+R49,100k,Resistor_SMD:R_0603_1608Metric,F,32.4,40.4,0.0
+R5,0R,Resistor_SMD:R_0603_1608Metric,F,66.3,9.5,90.0
+R50,100k,Resistor_SMD:R_0603_1608Metric,F,32.4,30.8,90.0
+R51,100k,Resistor_SMD:R_0603_1608Metric,B,38.8,26.0,0.0
+R52,100k,Resistor_SMD:R_0603_1608Metric,F,27.6,34.0,0.0
+R53,10k,Resistor_SMD:R_0603_1608Metric,B,59.6,42.0,90.0
+R6,10k,Resistor_SMD:R_0603_1608Metric,F,59.4,34.4,0.0
+R7,10k,Resistor_SMD:R_0603_1608Metric,B,76.5,39.0,90.0
+R8,2k / 1%,Resistor_SMD:R_0603_1608Metric,B,56.4,18.9,0.0
+R9,2k / 1%,Resistor_SMD:R_0603_1608Metric,B,64.0,19.0,0.0
+SW1,RESET,Button_Switch_SMD:SW_SPST_EVQP7A,F,76.0,42.0,0.0
+SW2,DEBUG ARM,Button_Switch_SMD:SW_SPST_EVQP7A,F,81.9,40.9,0.0
+TP1,5V,TestPoint:TestPoint_Pad_D1.5mm,F,29.2,30.8,0.0
+TP10,HDMI_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,82.0,15.0,0.0
+TP11,MIPI_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,8.0,11.0,0.0
+TP12,PLL_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,86.0,15.0,0.0
+TP13,DDR_PHY_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,61.2,14.8,0.0
+TP14,DDR_K_1V5,TestPoint:TestPoint_Pad_D1.5mm,F,54.8,11.6,0.0
+TP15,DDR_PHY_1V5,TestPoint:TestPoint_Pad_D1.5mm,F,3.0,11.0,0.0
+TP16,DDR_PLL_3V3,TestPoint:TestPoint_Pad_D1.5mm,F,69.2,14.8,0.0
+TP17,PLL_3V3,TestPoint:TestPoint_Pad_D1.5mm,F,13.0,11.0,0.0
+TP18,USB_3V3,TestPoint:TestPoint_Pad_D1.5mm,F,48.4,46.8,0.0
+TP19,AO_3V3,TestPoint:TestPoint_Pad_D1.5mm,F,18.0,11.0,0.0
+TP2,3V3,TestPoint:TestPoint_Pad_D1.5mm,F,78.0,15.0,0.0
+TP20,PWR_EN,TestPoint:TestPoint_Pad_D1.5mm,F,62.8,35.6,0.0
+TP21,RESET_N,TestPoint:TestPoint_Pad_D1.5mm,F,66.0,35.6,0.0
+TP22,DDR_VREF,TestPoint:TestPoint_Pad_D1.5mm,F,8.0,7.5,0.0
+TP23,GND,TestPoint:TestPoint_Pad_D1.5mm,F,18.0,8.5,0.0
+TP24,GND,TestPoint:TestPoint_Pad_D1.5mm,F,23.0,8.5,0.0
+TP25,GND,TestPoint:TestPoint_Pad_D1.5mm,F,29.2,42.0,0.0
+TP26,GND,TestPoint:TestPoint_Pad_D1.5mm,F,25.5,45.0,0.0
+TP27,GND,TestPoint:TestPoint_Pad_D1.5mm,F,32.4,45.2,0.0
+TP28,GND,TestPoint:TestPoint_Pad_D1.5mm,F,24.4,37.2,0.0
+TP3,1V25,TestPoint:TestPoint_Pad_D1.5mm,F,45.2,11.6,0.0
+TP4,IO_3V3,TestPoint:TestPoint_Pad_D1.5mm,F,48.4,11.6,0.0
+TP5,CORE_0V9,TestPoint:TestPoint_Pad_D1.5mm,F,35.6,11.6,0.0
+TP6,PERIPH_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,32.4,11.6,0.0
+TP7,A_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,29.2,13.2,0.0
+TP8,STH_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,51.6,11.6,0.0
+TP9,EST_1V25,TestPoint:TestPoint_Pad_D1.5mm,F,26.0,14.8,0.0
+U1,SP7021-IF / 512 MB,SP7021:SP7021_LQFP176_EP,F,46.0,25.5,-90.0
+U10,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,F,17.0,22.0,90.0
+U11,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,F,17.0,17.0,90.0
+U12,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,F,59.0,42.0,0.0
+U13,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,B,64.0,40.0,0.0
+U14,TPD12S016PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,F,73.2,28.5,90.0
+U15,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,F,38.0,39.0,0.0
+U16,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,B,26.0,46.0,0.0
+U17,CH347T,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,B,29.0,37.0,0.0
+U18,"74LVC125APW,118",Package_SO:TSSOP-14_4.4x5mm_P0.65mm,B,55.8,41.8,90.0
+U19,SN74LVC1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,B,21.5,36.0,0.0
+U2,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,B,16.0,13.0,0.0
+U20,SN74LVC1G74DCTR,SP7021:SSOP8_TI_DCT0008A,B,79.5,42.8,0.0
+U3,AP63201WU-7,Package_TO_SOT_SMD:TSOT-23-6,B,16.0,27.0,0.0
+U4,TLV803EA30DBZR,Package_TO_SOT_SMD:SOT-23,B,73.0,39.4,0.0
+U5,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,B,39.0,34.0,0.0
+U6,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,B,50.4,46.0,0.0
+U7,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,F,73.5,37.5,0.0
+U8,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,F,66.0,39.0,0.0
+U9,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,F,17.0,27.0,90.0
+Y1,27MHz / CL20pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,F,45.8,39.1,0.0
+Y2,32.768kHz / CL12.5pF,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,B,51.2,33.5,0.0
+Y3,8MHz / CL12pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,B,32.0,42.8,0.0
