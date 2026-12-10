@@ -1,0 +1,50 @@
+[
+  {
+    "path": "4.Docs/page/001_sp7021-datasheet/files/PLUS1 SP7021 Datasheet.pdf",
+    "sha256": "d67c027f995e6b9d04a1e2a36c2ee9237561033cd6d9ee5b5e3013bba4acfb6e"
+  },
+  {
+    "path": "4.Docs/page/006_8-electrical-characteristics/page.md",
+    "sha256": "c0356d1b50d42cd93c5e9cc8c8aa3e0667f531991afd387ac84f4f22d0483975"
+  },
+  {
+    "path": "1.Hardware-BPI/1.Schematic/BPI-F2S-SCH_V3.0.pdf",
+    "sha256": "e43a6bfd16d51a0fa640a7fe372694c41becf2f0c1c511a58a2d2f8c1625d9d5"
+  },
+  {
+    "path": "1.Hardware-BPI/BPI-F2S-DXF/BPI-F2S-TOP.dxf",
+    "sha256": "b43de3c42c842e21a504ade22e637761b9ea66a26df685e3c5fdb61a9ce7298d"
+  },
+  {
+    "path": "1.Hardware-BPI/BPI-F2S-DXF/BPI-F2S-BOT.dxf",
+    "sha256": "35641d767f0d38b3a8975a38c82d888cccd223567d7a4e3cd6927af3de17a8ef"
+  },
+  {
+    "path": "5.Design/sp7021/datasheets/ap6320.pdf",
+    "sha256": "ef99daa3789d835bc025dfcb4c605c5c2e6d3e7223e86d40b33e6b497ea5a722"
+  },
+  {
+    "path": "5.Design/sp7021/datasheets/abm8.pdf",
+    "sha256": "564ac331d8bf38b4ae1222444b0d9cfea3a6ba29148a8be906b2e0ffe40471d8"
+  },
+  {
+    "path": "5.Design/sp7021/datasheets/abs07.pdf",
+    "sha256": "5b21d42d9ca704d86cfb8f1b93488f3f3671c55ca90f334aa66f931866277dd1"
+  },
+  {
+    "path": "/home/zk47/orca/workspaces/5.elb1-t113/sp7021/7.Hardware-design/2.design/ch347f-module/hardware-handoff.md",
+    "sha256": "335a79e8b514f9cb1bef29c5e4c8418307e940eb9d0cefd54acecc8eea6659b5"
+  },
+  {
+    "path": "/home/zk47/orca/workspaces/5.elb1-t113/sp7021/7.Hardware-design/2.design/ch347f-module/pcb/results/routing-rules-review-2026-12-09.md",
+    "sha256": "1acb163f2e8b21ce08f454539fd75a090da7b23fd36f799bfc0f1c6b84fca075"
+  },
+  {
+    "path": "/home/zk47/orca/workspaces/5.elb1-t113/sp7021/7.Hardware-design/2.design/ch347f-module/pcb/results/reference-electrical-review.md",
+    "sha256": "c52bebd714f71b8be5d50d8b47b7008001e5f01910d8a948ab4622671226eb31"
+  },
+  {
+    "path": "/home/zk47/orca/workspaces/5.elb1-t113/sp7021/7.Hardware-design/2.design/ch347f-module/pcb/via_pad_audit.py",
+    "sha256": "8a0e924ec5443ce56c8d4e7fa9229c45e2d8842f2587825bf1641e3db0c279b0"
+  }
+]

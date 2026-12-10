@@ -1,0 +1,556 @@
+{
+  "board_sha256": "55ef4d5a173ade751c8ede1295d9216cba569cc8caea9f7b97f25c9f98cf43d6",
+  "distance_definition": "Straight-line XY pad-centre distance only; not routed length or electrical qualification.",
+  "critical_placement": [
+    {
+      "from": "U1.60",
+      "to": "L5.1",
+      "distance_mm": 8.637
+    },
+    {
+      "from": "U1.168",
+      "to": "L6.1",
+      "distance_mm": 6.473
+    },
+    {
+      "from": "U1.59",
+      "to": "C14.1",
+      "distance_mm": 3.056
+    },
+    {
+      "from": "U1.167",
+      "to": "C16.1",
+      "distance_mm": 3.56
+    },
+    {
+      "from": "U1.110",
+      "to": "Y1.1",
+      "distance_mm": 8.815
+    },
+    {
+      "from": "U1.111",
+      "to": "Y1.3",
+      "distance_mm": 6.951
+    },
+    {
+      "from": "U1.123",
+      "to": "Y2.1",
+      "distance_mm": 5.979
+    },
+    {
+      "from": "U1.124",
+      "to": "Y2.2",
+      "distance_mm": 5.979
+    },
+    {
+      "from": "U2.3",
+      "to": "C6.1",
+      "distance_mm": 2.856
+    },
+    {
+      "from": "U2.4",
+      "to": "C6.2",
+      "distance_mm": 2.856
+    },
+    {
+      "from": "U2.5",
+      "to": "L1.1",
+      "distance_mm": 3.138
+    },
+    {
+      "from": "U3.3",
+      "to": "C11.1",
+      "distance_mm": 2.856
+    },
+    {
+      "from": "U3.4",
+      "to": "C11.2",
+      "distance_mm": 2.856
+    },
+    {
+      "from": "U3.5",
+      "to": "L2.1",
+      "distance_mm": 3.138
+    }
+  ],
+  "unspecified_passive_mpns": [
+    {
+      "reference": "C1",
+      "value": "22u / 10V X7R"
+    },
+    {
+      "reference": "C2",
+      "value": "100n / 16V X7R"
+    },
+    {
+      "reference": "C3",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C4",
+      "value": "22u / 10V X7R"
+    },
+    {
+      "reference": "C5",
+      "value": "22u / 10V X7R"
+    },
+    {
+      "reference": "C6",
+      "value": "10u / 10V X7R"
+    },
+    {
+      "reference": "C7",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C8",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C9",
+      "value": "22u / 10V X7R"
+    },
+    {
+      "reference": "C10",
+      "value": "22u / 10V X7R"
+    },
+    {
+      "reference": "C11",
+      "value": "10u / 10V X7R"
+    },
+    {
+      "reference": "C12",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R1",
+      "value": "34.8k / 0.1%"
+    },
+    {
+      "reference": "R2",
+      "value": "62k / 0.1%"
+    },
+    {
+      "reference": "C13",
+      "value": "10u / 10V"
+    },
+    {
+      "reference": "C14",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C15",
+      "value": "10u / 10V"
+    },
+    {
+      "reference": "C16",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R3",
+      "value": "0R"
+    },
+    {
+      "reference": "C17",
+      "value": "22u / 6.3V X7R"
+    },
+    {
+      "reference": "C18",
+      "value": "22u / 6.3V X7R"
+    },
+    {
+      "reference": "C19",
+      "value": "1u / 10V"
+    },
+    {
+      "reference": "C20",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C21",
+      "value": "22u / 6.3V X7R"
+    },
+    {
+      "reference": "C22",
+      "value": "10u / 6.3V"
+    },
+    {
+      "reference": "C23",
+      "value": "1u / 10V"
+    },
+    {
+      "reference": "C24",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C25",
+      "value": "10u / 10V"
+    },
+    {
+      "reference": "C26",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C27",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C28",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C29",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C30",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C31",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C32",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C33",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C34",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C35",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C36",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C37",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C38",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C39",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C40",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C41",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C42",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C43",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C44",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C45",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C46",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C47",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C48",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C49",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C50",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C51",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C52",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C53",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C54",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C55",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C56",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C57",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C58",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C59",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C60",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C61",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C62",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C63",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C64",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C65",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C66",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C67",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C68",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C69",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C70",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C71",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C72",
+      "value": "10u / 6.3V X7R"
+    },
+    {
+      "reference": "C73",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C74",
+      "value": "33p / C0G"
+    },
+    {
+      "reference": "C75",
+      "value": "33p / C0G"
+    },
+    {
+      "reference": "R4",
+      "value": "4.7k"
+    },
+    {
+      "reference": "C76",
+      "value": "18p / C0G"
+    },
+    {
+      "reference": "C77",
+      "value": "18p / C0G"
+    },
+    {
+      "reference": "C78",
+      "value": "10u / 6.3V"
+    },
+    {
+      "reference": "R5",
+      "value": "0R"
+    },
+    {
+      "reference": "R6",
+      "value": "10k"
+    },
+    {
+      "reference": "C79",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R7",
+      "value": "10k"
+    },
+    {
+      "reference": "R8",
+      "value": "2k / 1%"
+    },
+    {
+      "reference": "R9",
+      "value": "2k / 1%"
+    },
+    {
+      "reference": "C80",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C81",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R10",
+      "value": "240R / 1%"
+    },
+    {
+      "reference": "R11",
+      "value": "10k"
+    },
+    {
+      "reference": "R12",
+      "value": "10k"
+    },
+    {
+      "reference": "R13",
+      "value": "10k"
+    },
+    {
+      "reference": "R14",
+      "value": "10k"
+    },
+    {
+      "reference": "R15",
+      "value": "10k"
+    },
+    {
+      "reference": "R16",
+      "value": "1k"
+    },
+    {
+      "reference": "R17",
+      "value": "10k"
+    },
+    {
+      "reference": "R18",
+      "value": "1k"
+    },
+    {
+      "reference": "R19",
+      "value": "22R"
+    },
+    {
+      "reference": "R20",
+      "value": "47k"
+    },
+    {
+      "reference": "R21",
+      "value": "47k"
+    },
+    {
+      "reference": "R22",
+      "value": "47k"
+    },
+    {
+      "reference": "R23",
+      "value": "47k"
+    },
+    {
+      "reference": "R24",
+      "value": "47k"
+    },
+    {
+      "reference": "R25",
+      "value": "47k"
+    },
+    {
+      "reference": "C82",
+      "value": "10u / 6.3V"
+    },
+    {
+      "reference": "C83",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C84",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C85",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C86",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C87",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R26",
+      "value": "10k"
+    },
+    {
+      "reference": "R27",
+      "value": "100k"
+    },
+    {
+      "reference": "R28",
+      "value": "100k"
+    },
+    {
+      "reference": "R29",
+      "value": "100k"
+    },
+    {
+      "reference": "C88",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "C90",
+      "value": "100n / 16V"
+    },
+    {
+      "reference": "R30",
+      "value": "10k"
+    }
+  ],
+  "tracks": 0,
+  "vias": 0
+}

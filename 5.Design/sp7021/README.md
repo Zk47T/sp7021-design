@@ -3,7 +3,8 @@
 The five-sheet native schematic is implemented and passes the checks in `review/`.
 It is an engineering review baseline, **not a fabrication release**. The native PCB
 now contains the reviewed, unrouted placement on a 100 x 90 mm four-layer outline.
-Do not order boards from this directory yet. The earlier empty schematic was reconstructed only
+Do not order boards from this directory yet. The [pre-routing engineering gate](review/routing-gate/README.md)
+is currently **HOLD**; placement DRC success is not circuit or routing signoff. The earlier empty schematic was reconstructed only
 after inspecting the backups and source evidence in `../recovery-2026-12-10/`.
 
 Open `sp7021.kicad_pro`, then `sp7021.kicad_sch`. Read the printable
