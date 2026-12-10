@@ -1,0 +1,346 @@
+{
+  "status": "reference mapping verified; redesigned CAD implementation pending",
+  "reference_connector": "BPI-F2S V3 J45 / CON40A",
+  "pins": [
+    {
+      "header_pin": 1,
+      "signal": "3V3",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 2,
+      "signal": "5V",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 3,
+      "signal": "P1_4",
+      "sp7021_package_pin": 11,
+      "gpio_mux_index": 12
+    },
+    {
+      "header_pin": 4,
+      "signal": "5V",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 5,
+      "signal": "P1_5",
+      "sp7021_package_pin": 12,
+      "gpio_mux_index": 13
+    },
+    {
+      "header_pin": 6,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 7,
+      "signal": "P1_7",
+      "sp7021_package_pin": 14,
+      "gpio_mux_index": 15
+    },
+    {
+      "header_pin": 8,
+      "signal": "P1_6",
+      "sp7021_package_pin": 13,
+      "gpio_mux_index": 14
+    },
+    {
+      "header_pin": 9,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 10,
+      "signal": "P2_0",
+      "sp7021_package_pin": 15,
+      "gpio_mux_index": 16
+    },
+    {
+      "header_pin": 11,
+      "signal": "P2_2",
+      "sp7021_package_pin": 17,
+      "gpio_mux_index": 18
+    },
+    {
+      "header_pin": 12,
+      "signal": "P2_1",
+      "sp7021_package_pin": 16,
+      "gpio_mux_index": 17
+    },
+    {
+      "header_pin": 13,
+      "signal": "P2_3",
+      "sp7021_package_pin": 18,
+      "gpio_mux_index": 19
+    },
+    {
+      "header_pin": 14,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 15,
+      "signal": "P2_5",
+      "sp7021_package_pin": 20,
+      "gpio_mux_index": 21
+    },
+    {
+      "header_pin": 16,
+      "signal": "P2_4",
+      "sp7021_package_pin": 19,
+      "gpio_mux_index": 20
+    },
+    {
+      "header_pin": 17,
+      "signal": "3V3",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 18,
+      "signal": "P2_6",
+      "sp7021_package_pin": 21,
+      "gpio_mux_index": 22
+    },
+    {
+      "header_pin": 19,
+      "signal": "P2_7",
+      "sp7021_package_pin": 22,
+      "gpio_mux_index": 23
+    },
+    {
+      "header_pin": 20,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 21,
+      "signal": "P3_1",
+      "sp7021_package_pin": 26,
+      "gpio_mux_index": 25
+    },
+    {
+      "header_pin": 22,
+      "signal": "P3_0",
+      "sp7021_package_pin": 25,
+      "gpio_mux_index": 24
+    },
+    {
+      "header_pin": 23,
+      "signal": "P3_3",
+      "sp7021_package_pin": 28,
+      "gpio_mux_index": 27
+    },
+    {
+      "header_pin": 24,
+      "signal": "P3_2",
+      "sp7021_package_pin": 27,
+      "gpio_mux_index": 26
+    },
+    {
+      "header_pin": 25,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 26,
+      "signal": "P3_4",
+      "sp7021_package_pin": 29,
+      "gpio_mux_index": 28
+    },
+    {
+      "header_pin": 27,
+      "signal": "P3_6",
+      "sp7021_package_pin": 31,
+      "gpio_mux_index": 30
+    },
+    {
+      "header_pin": 28,
+      "signal": "P3_5",
+      "sp7021_package_pin": 30,
+      "gpio_mux_index": 29
+    },
+    {
+      "header_pin": 29,
+      "signal": "P3_7",
+      "sp7021_package_pin": 32,
+      "gpio_mux_index": 31
+    },
+    {
+      "header_pin": 30,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 31,
+      "signal": "P4_1",
+      "sp7021_package_pin": 38,
+      "gpio_mux_index": 33
+    },
+    {
+      "header_pin": 32,
+      "signal": "P4_0",
+      "sp7021_package_pin": 37,
+      "gpio_mux_index": 32
+    },
+    {
+      "header_pin": 33,
+      "signal": "P4_2",
+      "sp7021_package_pin": 39,
+      "gpio_mux_index": 34
+    },
+    {
+      "header_pin": 34,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 35,
+      "signal": "P4_4",
+      "sp7021_package_pin": 41,
+      "gpio_mux_index": 36
+    },
+    {
+      "header_pin": 36,
+      "signal": "P4_3",
+      "sp7021_package_pin": 40,
+      "gpio_mux_index": 35
+    },
+    {
+      "header_pin": 37,
+      "signal": "P4_6",
+      "sp7021_package_pin": 43,
+      "gpio_mux_index": 38
+    },
+    {
+      "header_pin": 38,
+      "signal": "P4_5",
+      "sp7021_package_pin": 42,
+      "gpio_mux_index": 37
+    },
+    {
+      "header_pin": 39,
+      "signal": "GND",
+      "sp7021_package_pin": null,
+      "gpio_mux_index": null
+    },
+    {
+      "header_pin": 40,
+      "signal": "P4_7",
+      "sp7021_package_pin": 44,
+      "gpio_mux_index": 39
+    }
+  ],
+  "tutorial_pinmux_checks": [
+    {
+      "example": "BH1750_I2C0",
+      "source": "4.Docs/page/053_install-rohm-digital-ambient-light-sensor-ic-bh1750-on-sp702/page.md",
+      "source_sha256": "e19de1e0769d849079fc27578846e9b8a4cbc60c77db230a15e9b5ab622f47c5",
+      "pins": [
+        {
+          "header_pin": 3,
+          "gpio": "P1_4",
+          "mux_index": 12,
+          "function": "I2CM0_DAT",
+          "package_pin": 11
+        },
+        {
+          "header_pin": 5,
+          "gpio": "P1_5",
+          "mux_index": 13,
+          "function": "I2CM0_CLK",
+          "package_pin": 12
+        }
+      ]
+    },
+    {
+      "example": "MCP2515_SPI0",
+      "source": "4.Docs/page/049_install-spi-can-bus-module-mcp2515-on-sp7021-demo-board-v3/page.md",
+      "source_sha256": "2e905ad11a17253495ee525e82dd22eeeca11334853f74c0496972d5fbfcc542",
+      "pins": [
+        {
+          "header_pin": 22,
+          "gpio": "P3_0",
+          "mux_index": 24,
+          "function": "SPIM0_EN",
+          "package_pin": 25
+        },
+        {
+          "header_pin": 24,
+          "gpio": "P3_2",
+          "mux_index": 26,
+          "function": "SPIM0_DI",
+          "package_pin": 27
+        },
+        {
+          "header_pin": 26,
+          "gpio": "P3_4",
+          "mux_index": 28,
+          "function": "SPIM0_DO",
+          "package_pin": 29
+        },
+        {
+          "header_pin": 28,
+          "gpio": "P3_5",
+          "mux_index": 29,
+          "function": "SPIM0_CLK",
+          "package_pin": 30
+        },
+        {
+          "header_pin": 32,
+          "gpio": "P4_0",
+          "mux_index": 32,
+          "function": "GPIO_INT0",
+          "package_pin": 37
+        }
+      ]
+    },
+    {
+      "example": "PWM0_to_PWM3",
+      "source": "4.Docs/page/042_how-to-setup-and-use-pwm-on-sp7021-demo-board-v3/page.md",
+      "source_sha256": "420d9173c8e3a0619d54954f5086e5487e507699fab0c7f4698c85cc7469efc5",
+      "pins": [
+        {
+          "header_pin": 35,
+          "gpio": "P4_4",
+          "mux_index": 36,
+          "function": "PWM0",
+          "package_pin": 41
+        },
+        {
+          "header_pin": 38,
+          "gpio": "P4_5",
+          "mux_index": 37,
+          "function": "PWM1",
+          "package_pin": 42
+        },
+        {
+          "header_pin": 37,
+          "gpio": "P4_6",
+          "mux_index": 38,
+          "function": "PWM2",
+          "package_pin": 43
+        },
+        {
+          "header_pin": 40,
+          "gpio": "P4_7",
+          "mux_index": 39,
+          "function": "PWM3",
+          "package_pin": 44
+        }
+      ]
+    }
+  ]
+}

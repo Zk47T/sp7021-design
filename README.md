@@ -3,12 +3,16 @@
 Standalone hardware-design repository for the SP7021 project. The repository root
 is this folder, not `/home/zk47` and not any of the nested vendor/tool repositories.
 
-The active [KiCad project](5.Design/sp7021/sp7021.kicad_pro) contains a five-sheet
-minimal boot schematic and a reviewed **100 x 90 mm, two-sided placement**.
-13 bypass capacitors are on the bottom; connectors and test points remain on top.
-105 passives are 0603; no 0402 parts are used. The board is **unrouted** and is not
-released for fabrication. Applicable silicon voltage limits, routing, thermal
-performance and first-article operation remain to be qualified.
+**Design correction in progress:** the requested board is compact and elongated,
+with HDMI and microSD at opposite ends, one BPI-F2S-mapped 2x20 GPIO header,
+and three USB-C ports for power, OTG and onboard debug/UART on the opposite
+long edge. 0603 passives may occupy both sides. See the
+[confirmed requirements and verified header map](5.Design/sp7021/review/compact-redesign/README.md).
+
+The existing 100 x 90 mm boot-test schematic/placement is **superseded as the
+product design**. It remains an unrouted engineering baseline while the corrected
+schematic and placement are rebuilt. It does not contain the requested HDMI,
+three USB-C ports or GPIO header. No fabrication or quotation release exists.
 
 - [Design notes, checks and first-article plan](5.Design/sp7021/README.md)
 - [Schematic PDF](5.Design/sp7021/review/sp7021-schematic.pdf)

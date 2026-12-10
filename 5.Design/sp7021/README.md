@@ -1,4 +1,11 @@
-# SP7021 minimal boot board — schematic A0
+# SP7021 boot-test baseline — superseded product scope
+
+**Owner correction, 2026-12-11:** this 100 x 90 mm boot-test board is not the
+requested compact product. The [confirmed replacement requirements and BPI
+header mapping](review/compact-redesign/README.md) now govern the redesign.
+The CAD below remains the old engineering baseline until the complete replacement
+is implemented and checked. Do not mistake its placement previews for the new board.
+
 
 The five-sheet native schematic is implemented and passes the checks in `review/`.
 It is an engineering review baseline, **not a fabrication release**. The native PCB
