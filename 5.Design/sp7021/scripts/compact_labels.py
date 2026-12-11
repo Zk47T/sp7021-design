@@ -47,8 +47,18 @@ def candidates(ref,t):
     arr.append((i*.5+gap+abs(shift)*.8,xx,yy))
  return sorted(arr)
 active_side=k.F_Cu
-legends=[('SP7021-IF A1',13,4.5,1.0),('UNROUTED',13,6.7,1.0),('BPI-F2S GPIO',44,8,1.0),('POWER 5V',25,47.5,.8),('DEBUG',34.5,48,.8),('USB OTG',56.5,48.5,.8),('HDMI',85,17,.9),('SD BOOT',6,16,.9),('RESET',76,44.8,.8),('DBG ARM',82,38,.8),('A7 SWD',81.5,7.4,.8),('USB BOOT',12.8,40.8,.8),('SD: NO SHUNT',9,33.3,.8)]
+legends=[('SP7021-IF A2',12.5,2.2,.8),('UNROUTED',12.5,4.6,.8),('BPI GPIO',76,3,0.8),('POWER 5V',25,48,.8),('DEBUG',34,48,.8),('USB OTG',56.5,48.5,.8),('HDMI',85,17,.9),('SD',3,15,.9),('RESET',74.5,45.6,.8),('BOOT',80.5,45.6,.8),('A7 SWD',75.5,12.5,.8),('CH347F',23,39.8,.8)]
 legend_failed=[]
+# Rail names replace TP reference designators on silk; the assembly map records both.
+rail_names=['5V','3V3','1V25','IO3V3','C0V9','PER1V25','A1V25','S1V25','E1V25','H1V25','M1V25','P1V25','DP1V25','DK1V5','DP1V5','DP3V3','P3V3','U3V3','AO3V3','PWREN','RESET','VREF']
+for i,label in enumerate(rail_names):
+ x=7.5+(i%11)*5;y=7.4 if i<11 else 13.65
+ t=k.PCB_TEXT(b);t.SetText(label);t.SetLayer(k.F_SilkS);t.SetTextSize(V(.8,.8));t.SetTextThickness(k.FromMM(.13));t.SetPosition(V(x,y));g=bbox(t).buffer(.02)
+ if clear(g):b.Add(t);placed.append(obs(g,active_side))
+ else:legend_failed.append('TP'+str(i+1)+' '+label)
+for ref in ['TP23','TP24']:
+ x,y=k.ToMM(F[ref].GetPosition().x),k.ToMM(F[ref].GetPosition().y);legends.append(('GND',x,y-1.8,.8))
+
 for label,x,y,size in legends:
  t=k.PCB_TEXT(b);t.SetText(label);t.SetLayer(k.F_SilkS);t.SetTextSize(V(size,size));t.SetTextThickness(k.FromMM(.13));ok=False
  options=sorted([(math.hypot(dx,dy),x+dx,y+dy) for dx in [0,-1,1,-2,2,-3,3] for dy in [0,-1,1,-2,2,-3,3]])
@@ -56,8 +66,15 @@ for label,x,y,size in legends:
   t.SetPosition(V(xx,yy));g=bbox(t).buffer(.02)
   if clear(g):b.Add(t);placed.append(obs(g,active_side));ok=True;break
  if not ok:legend_failed.append(label)
+# Label the target JTAG pads on their own (bottom) side.
+active_side=k.B_Cu
+t=k.PCB_TEXT(b);t.SetText('A926 JTAG');t.SetLayer(k.B_SilkS);t.SetMirrored(True);t.SetTextSize(V(.8,.8));t.SetTextThickness(k.FromMM(.13));t.SetPosition(V(23,35.8));g=bbox(t).buffer(.02)
+if clear(g):b.Add(t);placed.append(obs(g,active_side))
+else:legend_failed.append('A926 JTAG')
 refs=sorted(F,key=lambda r:(0 if r in plan['decoupling_anchors'] else 1 if r.startswith(('U','Y','J')) else 2,r))
 for ref in refs:
+ if ref.startswith('TP'):
+  F[ref].Reference().SetVisible(False);continue
  active_side=F[ref].GetLayer()
  t=F[ref].Reference();t.SetLayer(k.B_SilkS if active_side==k.B_Cu else k.F_SilkS);t.SetMirrored(active_side==k.B_Cu);t.SetTextThickness(k.FromMM(.13));t.SetVisible(True)
  north=plan['decoupling_anchors'].get(ref,{}).get('side')=='T'
@@ -73,5 +90,5 @@ for ref in refs:
 # Exact pad positions and comprehensive header pin names are included in the assembly map.
 # Do not automatically move a pin label to another pad or print it under a populated header.
 k.SaveBoard(str(P/'sp7021.kicad_pcb'),b)
-(P/'label-review.json').write_text(json.dumps({'reference_failures':failed,'legend_failures':legend_failed,'text_height_mm':.8,'stroke_mm':.13,'status':'References placed; full pin/testpoint legends and visual ownership review still required'},indent=2)+'\n')
+(P/'label-review.json').write_text(json.dumps({'reference_failures':failed,'legend_failures':legend_failed,'text_height_mm':.8,'stroke_mm':.13,'status':'Component references and rail names placed; verify visual ownership and service-pad pin map'},indent=2)+'\n')
 print('Unplaced references',failed,'legends',legend_failed)

@@ -6,7 +6,7 @@
   (title_block
     (title "SoC supply domains and decoupling")
     (date "2026-12-11")
-    (rev "A1")
+    (rev "A2")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:L7"
@@ -1039,8 +1039,8 @@
                 (size 1.016 1.016))))))
       (symbol "U1_22_0"
         (rectangle
-          (start -19.05 10.16)
-          (end 19.05 -10.16)
+          (start -22.86 10.16)
+          (end 22.86 -10.16)
           (stroke
             (width 0.254)
             (type default))
@@ -1048,7 +1048,7 @@
             (type none))))
       (symbol "U1_22_1"
         (pin output line
-          (at 24.13 2.54 180)
+          (at 27.94 2.54 180)
           (length 5.08)
           (name "UA0_TX"
             (effects
@@ -1059,7 +1059,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 24.13 -2.54 180)
+          (at 27.94 -2.54 180)
           (length 5.08)
           (name "UA0_RX"
             (effects
@@ -1661,38 +1661,16 @@
                 (size 1.016 1.016))))))
       (symbol "U1_27_0"
         (rectangle
-          (start -26.67 15.24)
-          (end 26.67 -15.24)
+          (start -19.05 12.7)
+          (end 19.05 -12.7)
           (stroke
             (width 0.254)
             (type default))
           (fill
             (type none))))
       (symbol "U1_27_1"
-        (pin output line
-          (at 31.75 7.62 180)
-          (length 5.08)
-          (name "JTAG_TDO_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "104"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin output line
-          (at 31.75 2.54 180)
-          (length 5.08)
-          (name "JTAG_RTCK_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "105"
-            (effects
-              (font
-                (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -2.54 180)
+          (at 24.13 10.16 180)
           (length 5.08)
           (name "JTAG_TCK_A926"
             (effects
@@ -1703,13 +1681,24 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -7.62 180)
+          (at 24.13 5.08 180)
           (length 5.08)
           (name "JTAG_TMS_A926"
             (effects
               (font
                 (size 1.27 1.27))))
           (number "107"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 24.13 -0 180)
+          (length 5.08)
+          (name "JTAG_TDO_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "104"
             (effects
               (font
                 (size 1.016 1.016))))))
@@ -2206,8 +2195,19 @@
             (effects
               (font
                 (size 1.016 1.016)))))
-        (pin bidirectional line
+        (pin output line
           (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "JTAG_RTCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "105"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "MIPI_D3N"
             (effects
@@ -2218,7 +2218,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "MIPI_D3P"
             (effects
@@ -2229,7 +2229,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "MIPI_D1N"
             (effects
@@ -2240,7 +2240,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "MIPI_D1P"
             (effects
@@ -2249,9 +2249,19 @@
           (number "146"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_30_0"
+        (rectangle
+          (start -31.75 25.4)
+          (end 31.75 -25.4)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_30_1"
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at -36.83 17.78 0)
           (length 5.08)
           (name "MIPI_SN"
             (effects
@@ -2260,19 +2270,9 @@
           (number "147"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_30_0"
-        (rectangle
-          (start -31.75 22.86)
-          (end 31.75 -22.86)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_30_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 15.24 0)
+          (at -36.83 12.7 0)
           (length 5.08)
           (name "MIPI_SP"
             (effects
@@ -2283,7 +2283,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 10.16 0)
+          (at -36.83 7.62 0)
           (length 5.08)
           (name "MIPI_D0N"
             (effects
@@ -2294,7 +2294,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 5.08 0)
+          (at -36.83 2.54 0)
           (length 5.08)
           (name "MIPI_D0P"
             (effects
@@ -2305,7 +2305,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -0 0)
+          (at -36.83 -2.54 0)
           (length 5.08)
           (name "MIPI_D2N"
             (effects
@@ -2316,7 +2316,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -5.08 0)
+          (at -36.83 -7.62 0)
           (length 5.08)
           (name "MIPI_D2P"
             (effects
@@ -2327,7 +2327,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -10.16 0)
+          (at -36.83 -12.7 0)
           (length 5.08)
           (name "GPIO_P0_01"
             (effects
@@ -2338,7 +2338,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -15.24 0)
+          (at -36.83 -17.78 0)
           (length 5.08)
           (name "GPIO_P0_02"
             (effects
@@ -8969,7 +8969,7 @@
     (lib_id "SP7021:TP4")
     (at 132.08 116.84 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid b85b9290-ea44-56c9-8519-eb551cc1aa48)
@@ -8991,7 +8991,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 132.08 116.84 0)
       (effects
         (font
@@ -9388,7 +9388,7 @@
     (lib_id "SP7021:TP5")
     (at 274.32 116.84 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid b738119d-8d58-54ac-9611-e8505c2849d2)
@@ -9410,7 +9410,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 274.32 116.84 0)
       (effects
         (font
@@ -9933,7 +9933,7 @@
     (lib_id "SP7021:TP6")
     (at 416.56 116.84 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid b3e1f81e-1d92-57d5-991a-64abe783ccca)
@@ -9955,7 +9955,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 416.56 116.84 0)
       (effects
         (font
@@ -10289,7 +10289,7 @@
     (lib_id "SP7021:TP7")
     (at 558.8 116.84 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 4d326cd0-af7b-5e07-aa50-62421ea0b69e)
@@ -10311,7 +10311,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 558.8 116.84 0)
       (effects
         (font
@@ -10582,7 +10582,7 @@
     (lib_id "SP7021:TP8")
     (at 132.08 199.39 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid acf039d8-c1ca-585d-8d4d-05b50ceb04a8)
@@ -10604,7 +10604,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 132.08 199.39 0)
       (effects
         (font
@@ -10875,7 +10875,7 @@
     (lib_id "SP7021:TP9")
     (at 274.32 199.39 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 1b68b3a8-0aa0-55d4-9c78-79f51b729d47)
@@ -10897,7 +10897,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 274.32 199.39 0)
       (effects
         (font
@@ -11168,7 +11168,7 @@
     (lib_id "SP7021:TP10")
     (at 416.56 199.39 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 5de1235a-c534-531f-acd8-749203e38c48)
@@ -11190,7 +11190,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 416.56 199.39 0)
       (effects
         (font
@@ -11461,7 +11461,7 @@
     (lib_id "SP7021:TP11")
     (at 558.8 199.39 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid fa46c4f7-0b3c-5535-9004-f6f78ea3496e)
@@ -11483,7 +11483,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 558.8 199.39 0)
       (effects
         (font
@@ -11754,7 +11754,7 @@
     (lib_id "SP7021:TP12")
     (at 132.08 281.94 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid cdec09d8-3188-5229-8d7e-09f7a0b56f37)
@@ -11776,7 +11776,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 132.08 281.94 0)
       (effects
         (font
@@ -12110,7 +12110,7 @@
     (lib_id "SP7021:TP13")
     (at 274.32 281.94 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 8e5838a3-821d-5055-8629-0e12b743ffde)
@@ -12132,7 +12132,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 274.32 281.94 0)
       (effects
         (font
@@ -12466,7 +12466,7 @@
     (lib_id "SP7021:TP14")
     (at 416.56 281.94 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 31915f22-ee09-59f9-973e-ba2e25c0759a)
@@ -12488,7 +12488,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 416.56 281.94 0)
       (effects
         (font
@@ -12885,7 +12885,7 @@
     (lib_id "SP7021:TP15")
     (at 558.8 281.94 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid a3bd360f-7284-5592-b906-e4d4b08b2ae2)
@@ -12907,7 +12907,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 558.8 281.94 0)
       (effects
         (font
@@ -13178,7 +13178,7 @@
     (lib_id "SP7021:TP16")
     (at 132.08 364.49 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid be140227-8afa-52a5-84d2-14ab23fdd815)
@@ -13200,7 +13200,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 132.08 364.49 0)
       (effects
         (font
@@ -13471,7 +13471,7 @@
     (lib_id "SP7021:TP17")
     (at 274.32 364.49 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 2879c361-f6ae-5e6d-b374-1a1e29c91ad9)
@@ -13493,7 +13493,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 274.32 364.49 0)
       (effects
         (font
@@ -13764,7 +13764,7 @@
     (lib_id "SP7021:TP18")
     (at 416.56 364.49 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 9b8c16ff-bed7-56b2-8113-38d8b185fe85)
@@ -13786,7 +13786,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 416.56 364.49 0)
       (effects
         (font
@@ -14057,7 +14057,7 @@
     (lib_id "SP7021:TP19")
     (at 558.8 364.49 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid f66583ab-44f5-50c9-b8c4-efedd4c49622)
@@ -14079,7 +14079,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 558.8 364.49 0)
       (effects
         (font

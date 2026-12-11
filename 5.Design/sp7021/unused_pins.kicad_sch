@@ -6,7 +6,7 @@
   (title_block
     (title "Unused SoC pins and placement requirements")
     (date "2026-12-11")
-    (rev "A1")
+    (rev "A2")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:U1"
@@ -962,8 +962,8 @@
                 (size 1.016 1.016))))))
       (symbol "U1_22_0"
         (rectangle
-          (start -19.05 10.16)
-          (end 19.05 -10.16)
+          (start -22.86 10.16)
+          (end 22.86 -10.16)
           (stroke
             (width 0.254)
             (type default))
@@ -971,7 +971,7 @@
             (type none))))
       (symbol "U1_22_1"
         (pin output line
-          (at 24.13 2.54 180)
+          (at 27.94 2.54 180)
           (length 5.08)
           (name "UA0_TX"
             (effects
@@ -982,7 +982,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 24.13 -2.54 180)
+          (at 27.94 -2.54 180)
           (length 5.08)
           (name "UA0_RX"
             (effects
@@ -1584,38 +1584,16 @@
                 (size 1.016 1.016))))))
       (symbol "U1_27_0"
         (rectangle
-          (start -26.67 15.24)
-          (end 26.67 -15.24)
+          (start -19.05 12.7)
+          (end 19.05 -12.7)
           (stroke
             (width 0.254)
             (type default))
           (fill
             (type none))))
       (symbol "U1_27_1"
-        (pin output line
-          (at 31.75 7.62 180)
-          (length 5.08)
-          (name "JTAG_TDO_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "104"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin output line
-          (at 31.75 2.54 180)
-          (length 5.08)
-          (name "JTAG_RTCK_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "105"
-            (effects
-              (font
-                (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -2.54 180)
+          (at 24.13 10.16 180)
           (length 5.08)
           (name "JTAG_TCK_A926"
             (effects
@@ -1626,13 +1604,24 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -7.62 180)
+          (at 24.13 5.08 180)
           (length 5.08)
           (name "JTAG_TMS_A926"
             (effects
               (font
                 (size 1.27 1.27))))
           (number "107"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 24.13 -0 180)
+          (length 5.08)
+          (name "JTAG_TDO_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "104"
             (effects
               (font
                 (size 1.016 1.016))))))
@@ -2129,8 +2118,19 @@
             (effects
               (font
                 (size 1.016 1.016)))))
-        (pin bidirectional line
+        (pin output line
           (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "JTAG_RTCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "105"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "MIPI_D3N"
             (effects
@@ -2141,7 +2141,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "MIPI_D3P"
             (effects
@@ -2152,7 +2152,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "MIPI_D1N"
             (effects
@@ -2163,7 +2163,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "MIPI_D1P"
             (effects
@@ -2172,9 +2172,19 @@
           (number "146"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_30_0"
+        (rectangle
+          (start -31.75 25.4)
+          (end 31.75 -25.4)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_30_1"
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at -36.83 17.78 0)
           (length 5.08)
           (name "MIPI_SN"
             (effects
@@ -2183,19 +2193,9 @@
           (number "147"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_30_0"
-        (rectangle
-          (start -31.75 22.86)
-          (end 31.75 -22.86)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_30_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 15.24 0)
+          (at -36.83 12.7 0)
           (length 5.08)
           (name "MIPI_SP"
             (effects
@@ -2206,7 +2206,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 10.16 0)
+          (at -36.83 7.62 0)
           (length 5.08)
           (name "MIPI_D0N"
             (effects
@@ -2217,7 +2217,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 5.08 0)
+          (at -36.83 2.54 0)
           (length 5.08)
           (name "MIPI_D0P"
             (effects
@@ -2228,7 +2228,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -0 0)
+          (at -36.83 -2.54 0)
           (length 5.08)
           (name "MIPI_D2N"
             (effects
@@ -2239,7 +2239,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -5.08 0)
+          (at -36.83 -7.62 0)
           (length 5.08)
           (name "MIPI_D2P"
             (effects
@@ -2250,7 +2250,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -10.16 0)
+          (at -36.83 -12.7 0)
           (length 5.08)
           (name "GPIO_P0_01"
             (effects
@@ -2261,7 +2261,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -15.24 0)
+          (at -36.83 -17.78 0)
           (length 5.08)
           (name "GPIO_P0_02"
             (effects
@@ -2332,150 +2332,6 @@
           (fill
             (type none))))
       (symbol "TP24_1_1"
-        (pin passive line
-          (at -6.35 -0 0)
-          (length 5.08)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "1"
-            (effects
-              (font
-                (size 1.016 1.016)))))))
-    (symbol "SP7021:TP25"
-      (pin_names
-        (offset 1.016))
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "TP"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (property "Value" "GND"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (symbol "TP25_1_0"
-        (rectangle
-          (start -1.27 1.27)
-          (end 1.27 -1.27)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "TP25_1_1"
-        (pin passive line
-          (at -6.35 -0 0)
-          (length 5.08)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "1"
-            (effects
-              (font
-                (size 1.016 1.016)))))))
-    (symbol "SP7021:TP26"
-      (pin_names
-        (offset 1.016))
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "TP"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (property "Value" "GND"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (symbol "TP26_1_0"
-        (rectangle
-          (start -1.27 1.27)
-          (end 1.27 -1.27)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "TP26_1_1"
-        (pin passive line
-          (at -6.35 -0 0)
-          (length 5.08)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "1"
-            (effects
-              (font
-                (size 1.016 1.016)))))))
-    (symbol "SP7021:TP27"
-      (pin_names
-        (offset 1.016))
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "TP"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (property "Value" "GND"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (symbol "TP27_1_0"
-        (rectangle
-          (start -1.27 1.27)
-          (end 1.27 -1.27)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "TP27_1_1"
-        (pin passive line
-          (at -6.35 -0 0)
-          (length 5.08)
-          (name "~"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "1"
-            (effects
-              (font
-                (size 1.016 1.016)))))))
-    (symbol "SP7021:TP28"
-      (pin_names
-        (offset 1.016))
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "TP"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (property "Value" "GND"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1.27 1.27))))
-      (symbol "TP28_1_0"
-        (rectangle
-          (start -1.27 1.27)
-          (end 1.27 -1.27)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "TP28_1_1"
         (pin passive line
           (at -6.35 -0 0)
           (length 5.08)
@@ -2751,6 +2607,8 @@
       (uuid f64ca8f4-98b2-5c52-9986-e6687ec9186f))
     (pin "101"
       (uuid 1e1c552d-7d8c-5005-9dff-8b72bf335d62))
+    (pin "105"
+      (uuid aba3eaf4-75f1-59d1-a43c-a2b267fa3259))
     (pin "143"
       (uuid 587fae95-fc83-5871-b8a1-6eefe388eae3))
     (pin "144"
@@ -2759,8 +2617,6 @@
       (uuid d3835bd5-3c9a-51b3-96c8-6a1a8af7f735))
     (pin "146"
       (uuid 3e543754-f7a3-5eee-9033-08d91df785ea))
-    (pin "147"
-      (uuid e05885b7-0b21-5174-9c64-260588bdcd9e))
     (instances
       (project "sp7021"
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
@@ -2775,13 +2631,13 @@
     (dnp no)
     (uuid 028f6f30-4ba7-50c5-bcf2-70a9bf4dafea)
     (property "Reference" "U1"
-      (at 318.77 110.49 0)
+      (at 318.77 107.95 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "SP7021-IF / 512 MB"
-      (at 318.77 113.03 0)
+      (at 318.77 110.49 0)
       (effects
         (font
           (size 1.016 1.016))
@@ -2810,6 +2666,8 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
+    (pin "147"
+      (uuid e05885b7-0b21-5174-9c64-260588bdcd9e))
     (pin "148"
       (uuid 3f3d1462-f536-5a63-bce4-fc51a6c1bf05))
     (pin "149"
@@ -2855,7 +2713,7 @@
     (lib_id "SP7021:TP23")
     (at 250.19 228.6 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 62a03a48-c395-516c-a4d2-7ea98bac86a3)
@@ -2877,7 +2735,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 250.19 228.6 0)
       (effects
         (font
@@ -2906,7 +2764,7 @@
     (lib_id "SP7021:TP24")
     (at 295.91 228.6 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid ab2f8465-a1e0-581e-9225-547ab836ccb3)
@@ -2928,7 +2786,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 295.91 228.6 0)
       (effects
         (font
@@ -2952,210 +2810,6 @@
       (project "sp7021"
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
           (reference "TP24")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:TP25")
-    (at 341.63 228.6 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid 792bf099-9ac0-55a9-8348-acfb42f77952)
-    (property "Reference" "TP25"
-      (at 345.44 226.06 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "GND"
-      (at 345.44 228.6 0)
-      (effects
-        (font
-          (size 1.016 1.016))
-        (justify left)))
-    (property "MPN" ""
-      (at 341.63 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-      (at 341.63 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" ""
-      (at 341.63 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Review" "Top-side probe access, no via in test land."
-      (at 341.63 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid ee2bbe42-1f04-59de-8143-73b891dc72fc))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "TP25")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:TP26")
-    (at 387.35 228.6 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid b2e758f0-8f36-5c2c-9666-915be73a3013)
-    (property "Reference" "TP26"
-      (at 391.16 226.06 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "GND"
-      (at 391.16 228.6 0)
-      (effects
-        (font
-          (size 1.016 1.016))
-        (justify left)))
-    (property "MPN" ""
-      (at 387.35 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-      (at 387.35 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" ""
-      (at 387.35 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Review" "Top-side probe access, no via in test land."
-      (at 387.35 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid dc825bb5-75f2-5ae0-8c39-2f0b99fadb90))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "TP26")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:TP27")
-    (at 433.07 228.6 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid 87c78be1-3ebc-51c8-a76c-6440006501ea)
-    (property "Reference" "TP27"
-      (at 436.88 226.06 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "GND"
-      (at 436.88 228.6 0)
-      (effects
-        (font
-          (size 1.016 1.016))
-        (justify left)))
-    (property "MPN" ""
-      (at 433.07 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-      (at 433.07 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" ""
-      (at 433.07 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Review" "Top-side probe access, no via in test land."
-      (at 433.07 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid a11bc030-8268-5d3e-a1bd-16c8425cf7ea))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "TP27")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:TP28")
-    (at 478.79 228.6 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid bc0976c0-d06c-532f-87ac-4369629c82bd)
-    (property "Reference" "TP28"
-      (at 482.6 226.06 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "GND"
-      (at 482.6 228.6 0)
-      (effects
-        (font
-          (size 1.016 1.016))
-        (justify left)))
-    (property "MPN" ""
-      (at 478.79 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-      (at 478.79 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" ""
-      (at 478.79 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Review" "Top-side probe access, no via in test land."
-      (at 478.79 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid ef96a462-875b-5eed-bf2f-bce3c5d15ed3))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "TP28")
           (unit 1)))))
   (no_connect
     (at 34.29 111.76)
@@ -3288,39 +2942,42 @@
     (uuid 11fe22e0-5e14-5e7d-82f5-80276ca2ff7d))
   (no_connect
     (at 247.65 147.32)
-    (uuid 5898fcc6-818c-56f4-902f-3c68d688b9fb))
+    (uuid 5eebe6a0-e7ff-5601-9ff0-45264a12ca59))
   (no_connect
     (at 247.65 152.4)
-    (uuid 72758699-e381-58e6-83e8-7121b88a365f))
+    (uuid 5898fcc6-818c-56f4-902f-3c68d688b9fb))
   (no_connect
     (at 247.65 157.48)
-    (uuid 080d2acb-6539-58ef-b210-6e364fcf66ff))
+    (uuid 72758699-e381-58e6-83e8-7121b88a365f))
   (no_connect
     (at 247.65 162.56)
-    (uuid a152a117-b4b3-58db-bb9f-99c5cea241ad))
+    (uuid 080d2acb-6539-58ef-b210-6e364fcf66ff))
   (no_connect
     (at 247.65 167.64)
+    (uuid a152a117-b4b3-58db-bb9f-99c5cea241ad))
+  (no_connect
+    (at 313.69 121.92)
     (uuid 64d242d4-113a-5a64-abd3-366c1530b83c))
   (no_connect
-    (at 313.69 124.46)
+    (at 313.69 127)
     (uuid 348c4772-d83f-5145-b4c0-03fffca2a89e))
   (no_connect
-    (at 313.69 129.54)
+    (at 313.69 132.08)
     (uuid 10b755d5-0fd4-51ec-b2b2-45f4c3cb6bd1))
   (no_connect
-    (at 313.69 134.62)
+    (at 313.69 137.16)
     (uuid dcfa2236-d6bd-5f56-9aeb-89d4f1c2c333))
   (no_connect
-    (at 313.69 139.7)
+    (at 313.69 142.24)
     (uuid 2fe8d2dc-84df-53b4-b669-007eb8c9f614))
   (no_connect
-    (at 313.69 144.78)
+    (at 313.69 147.32)
     (uuid 051f0e93-72cd-5804-948f-cc06e58d39c6))
   (no_connect
-    (at 313.69 149.86)
+    (at 313.69 152.4)
     (uuid 3d3682c4-8b85-5381-bf4b-b697a6ff39cf))
   (no_connect
-    (at 313.69 154.94)
+    (at 313.69 157.48)
     (uuid f8f3c844-e1c9-5bd3-94e3-12940b05afbb))
   (wire
     (pts
@@ -3338,38 +2995,6 @@
       (width 0)
       (type default))
     (uuid 3ad793ca-6430-52e4-8017-a1f49e074df6))
-  (wire
-    (pts
-      (xy 332.74 228.6)
-      (xy 335.28 228.6))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid 09d4b660-4445-5948-9116-df7a905e610e))
-  (wire
-    (pts
-      (xy 378.46 228.6)
-      (xy 381 228.6))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid 85ab43ac-14e0-5b44-adea-005e6ea3ea31))
-  (wire
-    (pts
-      (xy 424.18 228.6)
-      (xy 426.72 228.6))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid cea5b757-1f57-5738-a449-4ba5c924d99a))
-  (wire
-    (pts
-      (xy 469.9 228.6)
-      (xy 472.44 228.6))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid b015983a-f3dd-5f05-ae07-d893301084a3))
   (symbol
     (lib_id "SP7021:GND")
     (at 241.3 228.6 270)
@@ -3423,112 +3048,4 @@
       (project "sp7021"
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
           (reference "#PWR10001")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:GND")
-    (at 332.74 228.6 270)
-    (unit 1)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (uuid 5bc913f8-c76b-5ce2-8071-e67b75036b67)
-    (property "Reference" "#PWR10002"
-      (at 332.74 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Value" "GND"
-      (at 332.74 233.68 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid 1cdda39c-f38a-56b6-bece-f0427afe435b))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "#PWR10002")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:GND")
-    (at 378.46 228.6 270)
-    (unit 1)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (uuid 3999a449-461e-572f-97c0-66c52b6f8361)
-    (property "Reference" "#PWR10003"
-      (at 378.46 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Value" "GND"
-      (at 378.46 233.68 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid b10702ae-586d-5fc7-b8aa-8cf7d5b98d95))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "#PWR10003")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:GND")
-    (at 424.18 228.6 270)
-    (unit 1)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (uuid 0837e449-dac0-564a-9e14-b42ef976262a)
-    (property "Reference" "#PWR10004"
-      (at 424.18 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Value" "GND"
-      (at 424.18 233.68 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid 845810ca-2e91-5b52-b0de-0b7eca8940e2))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "#PWR10004")
-          (unit 1)))))
-  (symbol
-    (lib_id "SP7021:GND")
-    (at 469.9 228.6 270)
-    (unit 1)
-    (in_bom no)
-    (on_board no)
-    (dnp no)
-    (uuid b23b3aff-0b7a-56d1-89f8-f1987bd071a8)
-    (property "Reference" "#PWR10005"
-      (at 469.9 228.6 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Value" "GND"
-      (at 469.9 233.68 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid 78554327-3c5f-507a-9192-84e538428026))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "#PWR10005")
           (unit 1))))))

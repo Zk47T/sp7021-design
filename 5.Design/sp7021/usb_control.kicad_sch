@@ -6,7 +6,7 @@
   (title_block
     (title "USB-C roles and isolated VBUS paths")
     (date "2026-12-11")
-    (rev "A1")
+    (rev "A2")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:J4"

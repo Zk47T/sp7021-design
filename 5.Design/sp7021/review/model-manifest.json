@@ -5,7 +5,7 @@
     "U1 stock KiCad LQFP176 body/lead envelope; exact Sunplus EP height not represented.",
     "L1/L2/L5/L6 dimensioned 7.3x6.6x3mm envelope, not supplier STEP.",
     "U12 TUSB320 dimensioned 1.6x1.6mm envelope; no exposed leads visible.",
-    "U20 DCT8 dimensioned body envelope; pad drawing is the assembly reference.",
+    "U17 CH347F 4x4x0.75mm body envelope; pad drawing is the assembly reference.",
     "USB-C supplier STEP reused from the owner CH347 reference, filename preserves LCSC C165948 provenance."
   ]
 }

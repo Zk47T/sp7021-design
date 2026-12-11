@@ -1072,7 +1072,8 @@
     "mpn": "SP7021-IF",
     "source": "https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579",
     "note": "One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J1",
@@ -1187,7 +1188,8 @@
     "mpn": "TYPE-C-31-M-12",
     "source": "",
     "note": "USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "F1",
@@ -1212,7 +1214,8 @@
     "mpn": "1812L300MR",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C1",
@@ -1237,7 +1240,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C2",
@@ -1262,7 +1266,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP1",
@@ -1277,11 +1282,12 @@
     "nets": {
       "1": "5V"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "U2",
@@ -1330,7 +1336,8 @@
     "mpn": "AP63203WU-7",
     "source": "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C3",
@@ -1355,7 +1362,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L1",
@@ -1380,7 +1388,8 @@
     "mpn": "74437346047",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C4",
@@ -1405,7 +1414,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C5",
@@ -1430,7 +1440,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C6",
@@ -1455,7 +1466,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C7",
@@ -1480,7 +1492,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP2",
@@ -1495,11 +1508,12 @@
     "nets": {
       "1": "3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "U3",
@@ -1548,7 +1562,8 @@
     "mpn": "AP63201WU-7",
     "source": "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C8",
@@ -1573,7 +1588,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L2",
@@ -1598,7 +1614,8 @@
     "mpn": "74437346022",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C9",
@@ -1623,7 +1640,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C10",
@@ -1648,7 +1666,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C11",
@@ -1673,7 +1692,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C12",
@@ -1698,7 +1718,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R1",
@@ -1723,7 +1744,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R2",
@@ -1748,7 +1770,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP3",
@@ -1763,11 +1786,12 @@
     "nets": {
       "1": "1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L3",
@@ -1792,7 +1816,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C13",
@@ -1817,7 +1842,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C14",
@@ -1842,7 +1868,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L4",
@@ -1867,7 +1894,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C15",
@@ -1892,7 +1920,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C16",
@@ -1917,7 +1946,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L5",
@@ -1942,7 +1972,8 @@
     "mpn": "74437346047",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R3",
@@ -1967,7 +1998,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C17",
@@ -1992,7 +2024,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C18",
@@ -2017,7 +2050,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C19",
@@ -2042,7 +2076,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C20",
@@ -2067,7 +2102,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L6",
@@ -2092,7 +2128,8 @@
     "mpn": "74437346047",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C21",
@@ -2117,7 +2154,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C22",
@@ -2142,7 +2180,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C23",
@@ -2167,7 +2206,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C24",
@@ -2192,7 +2232,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C25",
@@ -2217,7 +2258,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C26",
@@ -2242,7 +2284,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "L7",
@@ -2267,7 +2310,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C27",
@@ -2292,7 +2336,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C28",
@@ -2317,7 +2362,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C29",
@@ -2342,7 +2388,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C30",
@@ -2367,7 +2414,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C31",
@@ -2392,7 +2440,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C32",
@@ -2417,7 +2466,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP4",
@@ -2432,11 +2482,12 @@
     "nets": {
       "1": "IO_3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L8",
@@ -2461,7 +2512,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C33",
@@ -2486,7 +2538,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C34",
@@ -2511,7 +2564,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C35",
@@ -2536,7 +2590,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C36",
@@ -2561,7 +2616,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP5",
@@ -2576,11 +2632,12 @@
     "nets": {
       "1": "CORE_0V9"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L9",
@@ -2605,7 +2662,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C37",
@@ -2630,7 +2688,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C38",
@@ -2655,7 +2714,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C39",
@@ -2680,7 +2740,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C40",
@@ -2705,7 +2766,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C41",
@@ -2730,7 +2792,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C42",
@@ -2755,7 +2818,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP6",
@@ -2770,11 +2834,12 @@
     "nets": {
       "1": "PERIPH_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L10",
@@ -2799,7 +2864,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C43",
@@ -2824,7 +2890,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C44",
@@ -2849,7 +2916,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C45",
@@ -2874,7 +2942,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP7",
@@ -2889,11 +2958,12 @@
     "nets": {
       "1": "A_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L11",
@@ -2918,7 +2988,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C46",
@@ -2943,7 +3014,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C47",
@@ -2968,7 +3040,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP8",
@@ -2983,11 +3056,12 @@
     "nets": {
       "1": "STH_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L12",
@@ -3012,7 +3086,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C48",
@@ -3037,7 +3112,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C49",
@@ -3062,7 +3138,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP9",
@@ -3077,11 +3154,12 @@
     "nets": {
       "1": "EST_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L13",
@@ -3106,7 +3184,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C50",
@@ -3131,7 +3210,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C51",
@@ -3156,7 +3236,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP10",
@@ -3171,11 +3252,12 @@
     "nets": {
       "1": "HDMI_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L14",
@@ -3200,7 +3282,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C52",
@@ -3225,7 +3308,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C53",
@@ -3250,7 +3334,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP11",
@@ -3265,11 +3350,12 @@
     "nets": {
       "1": "MIPI_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L15",
@@ -3294,7 +3380,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C54",
@@ -3319,7 +3406,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C55",
@@ -3344,7 +3432,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP12",
@@ -3359,11 +3448,12 @@
     "nets": {
       "1": "PLL_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L16",
@@ -3388,7 +3478,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C56",
@@ -3413,7 +3504,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C57",
@@ -3438,7 +3530,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C58",
@@ -3463,7 +3556,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP13",
@@ -3478,11 +3572,12 @@
     "nets": {
       "1": "DDR_PHY_1V25"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L17",
@@ -3507,7 +3602,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C59",
@@ -3532,7 +3628,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C60",
@@ -3557,7 +3654,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C61",
@@ -3582,7 +3680,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP14",
@@ -3597,11 +3696,12 @@
     "nets": {
       "1": "DDR_K_1V5"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L18",
@@ -3626,7 +3726,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C62",
@@ -3651,7 +3752,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C63",
@@ -3676,7 +3778,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C64",
@@ -3701,7 +3804,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C65",
@@ -3726,7 +3830,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP15",
@@ -3741,11 +3846,12 @@
     "nets": {
       "1": "DDR_PHY_1V5"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L19",
@@ -3770,7 +3876,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C66",
@@ -3795,7 +3902,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C67",
@@ -3820,7 +3928,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP16",
@@ -3835,11 +3944,12 @@
     "nets": {
       "1": "DDR_PLL_3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L20",
@@ -3864,7 +3974,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C68",
@@ -3889,7 +4000,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C69",
@@ -3914,7 +4026,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP17",
@@ -3929,11 +4042,12 @@
     "nets": {
       "1": "PLL_3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L21",
@@ -3958,7 +4072,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C70",
@@ -3983,7 +4098,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C71",
@@ -4008,7 +4124,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP18",
@@ -4023,11 +4140,12 @@
     "nets": {
       "1": "USB_3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "L22",
@@ -4052,7 +4170,8 @@
     "mpn": "ACMS160808A600",
     "source": "",
     "note": "Vendor reference bead: DCR <=40mR. Verify current and DC bias.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C72",
@@ -4077,7 +4196,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C73",
@@ -4102,7 +4222,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP19",
@@ -4117,11 +4238,12 @@
     "nets": {
       "1": "AO_3V3"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "Y1",
@@ -4158,7 +4280,8 @@
     "mpn": "ABM8-27.000MHZ-20-D4Y-T",
     "source": "https://abracon.com/Resonators/ABM8.pdf",
     "note": "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C74",
@@ -4183,7 +4306,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C75",
@@ -4208,7 +4332,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R4",
@@ -4233,7 +4358,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "Y2",
@@ -4258,7 +4384,8 @@
     "mpn": "ABS07-32.768KHZ-T",
     "source": "https://abracon.com/Resonators/ABS07.pdf",
     "note": "Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C76",
@@ -4283,7 +4410,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C77",
@@ -4308,7 +4436,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C78",
@@ -4333,7 +4462,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R5",
@@ -4358,7 +4488,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R6",
@@ -4383,7 +4514,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP20",
@@ -4398,11 +4530,12 @@
     "nets": {
       "1": "PWR_EN"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "U4",
@@ -4433,7 +4566,8 @@
     "mpn": "TLV803EA30DBZR",
     "source": "https://www.ti.com/lit/ds/symlink/tlv803e.pdf",
     "note": "3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C79",
@@ -4458,7 +4592,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R7",
@@ -4483,7 +4618,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "SW1",
@@ -4508,7 +4644,8 @@
     "mpn": "EVQP7A01P",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP21",
@@ -4523,11 +4660,12 @@
     "nets": {
       "1": "RESET_N"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "R8",
@@ -4552,7 +4690,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R9",
@@ -4577,7 +4716,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C80",
@@ -4602,7 +4742,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C81",
@@ -4627,7 +4768,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R10",
@@ -4652,7 +4794,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP22",
@@ -4667,11 +4810,12 @@
     "nets": {
       "1": "DDR_VREF"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "R11",
@@ -4696,7 +4840,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R12",
@@ -4721,7 +4866,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R13",
@@ -4746,7 +4892,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R14",
@@ -4771,7 +4918,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R15",
@@ -4796,57 +4944,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R16",
-    "value": "1k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "AO_3V3",
-      "2": "BOOT_MX5_SEL"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "J5",
-    "value": "SERVICE J5",
-    "pins": [
-      [
-        "1",
-        "BOOT_MX5_SEL",
-        "passive"
-      ],
-      [
-        "2",
-        "BOOT_MX5",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "BOOT_MX5_SEL",
-      "2": "BOOT_MX5"
-    },
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
-    "mpn": "",
-    "source": "",
-    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R17",
@@ -4871,7 +4970,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R18",
@@ -4896,20 +4996,21 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
-    "ref": "J6",
-    "value": "SERVICE J6",
+    "ref": "SW2",
+    "value": "USB BOOT",
     "pins": [
       [
         "1",
-        "BOOT_MX6_SEL",
+        "1",
         "passive"
       ],
       [
         "2",
-        "BOOT_MX6",
+        "2",
         "passive"
       ]
     ],
@@ -4917,11 +5018,12 @@
       "1": "BOOT_MX6_SEL",
       "2": "BOOT_MX6"
     },
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
-    "mpn": "",
+    "footprint": "Button_Switch_SMD:SW_SPST_EVQP7A",
+    "mpn": "EVQP7A01P",
     "source": "",
-    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
-    "dnp": false
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R19",
@@ -4946,7 +5048,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J2",
@@ -5025,7 +5128,8 @@
     "mpn": "DM3D-SF",
     "source": "https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf",
     "note": "Hirose EDC3-156814: switch A/B closes on insertion. KiCad assigns 9/10 to these interchangeable switch contacts.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R20",
@@ -5050,7 +5154,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R21",
@@ -5075,7 +5180,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R22",
@@ -5100,7 +5206,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R23",
@@ -5125,7 +5232,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R24",
@@ -5150,7 +5258,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R25",
@@ -5175,7 +5284,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C82",
@@ -5200,7 +5310,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C83",
@@ -5225,280 +5336,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "U5",
-    "value": "SN74LVC1T45DBVR",
-    "pins": [
-      [
-        "1",
-        "VCCA",
-        "power_in"
-      ],
-      [
-        "2",
-        "GND",
-        "power_in"
-      ],
-      [
-        "3",
-        "A",
-        "bidirectional"
-      ],
-      [
-        "4",
-        "B",
-        "bidirectional"
-      ],
-      [
-        "5",
-        "DIR",
-        "input"
-      ],
-      [
-        "6",
-        "VCCB",
-        "power_in"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND",
-      "3": "UART_TX",
-      "4": "ADAPTER_RX",
-      "5": "3V3",
-      "6": "UART_ADAPTER_3V3"
-    },
-    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
-    "mpn": "SN74LVC1T45DBVR",
-    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf",
-    "note": "VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.",
-    "dnp": false
-  },
-  {
-    "ref": "C84",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "C85",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "UART_ADAPTER_3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "U6",
-    "value": "SN74LVC1T45DBVR",
-    "pins": [
-      [
-        "1",
-        "VCCA",
-        "power_in"
-      ],
-      [
-        "2",
-        "GND",
-        "power_in"
-      ],
-      [
-        "3",
-        "A",
-        "bidirectional"
-      ],
-      [
-        "4",
-        "B",
-        "bidirectional"
-      ],
-      [
-        "5",
-        "DIR",
-        "input"
-      ],
-      [
-        "6",
-        "VCCB",
-        "power_in"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND",
-      "3": "UART_RX",
-      "4": "ADAPTER_TX",
-      "5": "GND",
-      "6": "UART_ADAPTER_3V3"
-    },
-    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
-    "mpn": "SN74LVC1T45DBVR",
-    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf",
-    "note": "VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.",
-    "dnp": false
-  },
-  {
-    "ref": "C86",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "C87",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "UART_ADAPTER_3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R26",
-    "value": "10k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "UART_ADAPTER_3V3",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R27",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "UART_ADAPTER_3V3",
-      "2": "ADAPTER_TX"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R28",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "UART_RX"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R29",
@@ -5523,7 +5362,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U7",
@@ -5572,7 +5412,8 @@
     "mpn": "TPS2552DBVR",
     "source": "https://www.ti.com/lit/ds/symlink/tps2552.pdf",
     "note": "Active LOW enable from CC role detection; reverse-voltage protection. Separate source bulk switch on USB control sheet.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C88",
@@ -5597,7 +5438,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C89",
@@ -5622,11 +5464,12 @@
     "mpn": "EEEFT1C151AP",
     "source": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf",
     "note": "Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C90",
-    "value": "100n / 16V",
+    "value": "2.2u / 16V X7R",
     "pins": [
       [
         "1",
@@ -5646,8 +5489,9 @@
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
     "mpn": "",
     "source": "",
-    "note": "",
-    "dnp": false
+    "note": "UFP effective capacitance must be 1..10uF including DC bias at 5V; 2.2uF nominal is provisional pending qualified MPN. TUSB320 Rev F Table8-2.",
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R30",
@@ -5672,7 +5516,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J7",
@@ -5710,18 +5555,19 @@
       ]
     ],
     "nets": {
-      "1": "3V3",
+      "1": "IO_3V3",
       "2": "SWCLK",
       "3": "GND",
       "4": "SWDIO",
       "5": "RESET_N",
       "6": "GND"
     },
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "footprint": "SP7021:ServicePads_1x06_P2mm",
     "mpn": "",
     "source": "",
-    "note": "Pin labels are from board viewpoint; no unlabelled power output.",
-    "dnp": false
+    "note": "Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.",
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "U9",
@@ -5770,7 +5616,8 @@
     "mpn": "USBLC6-2SC6",
     "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
     "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U10",
@@ -5819,7 +5666,8 @@
     "mpn": "USBLC6-2SC6",
     "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
     "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U11",
@@ -5868,7 +5716,8 @@
     "mpn": "USBLC6-2SC6",
     "source": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
     "note": "Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J4",
@@ -5983,7 +5832,8 @@
     "mpn": "TYPE-C-31-M-12",
     "source": "",
     "note": "USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U8",
@@ -6020,7 +5870,8 @@
     "mpn": "PRTR5V0U2X",
     "source": "https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf",
     "note": "1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U12",
@@ -6105,7 +5956,8 @@
     "mpn": "TUSB320IRWBR",
     "source": "https://www.ti.com/lit/ds/symlink/tusb320.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R31",
@@ -6130,7 +5982,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R32",
@@ -6155,7 +6008,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C91",
@@ -6180,7 +6034,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R33",
@@ -6205,7 +6060,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R34",
@@ -6230,7 +6086,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "Q1",
@@ -6261,7 +6118,8 @@
     "mpn": "DMP2035U-7",
     "source": "https://www.diodes.com/datasheet/download/DMP2035U.pdf",
     "note": "Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "Q2",
@@ -6292,7 +6150,8 @@
     "mpn": "DMP2035U-7",
     "source": "https://www.diodes.com/datasheet/download/DMP2035U.pdf",
     "note": "Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U13",
@@ -6335,7 +6194,8 @@
     "mpn": "SN74LVC1G04DBVR",
     "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "Q3",
@@ -6366,7 +6226,8 @@
     "mpn": "2N7002",
     "source": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R35",
@@ -6391,7 +6252,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R36",
@@ -6416,7 +6278,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R37",
@@ -6441,7 +6304,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C92",
@@ -6466,7 +6330,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R38",
@@ -6491,7 +6356,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R39",
@@ -6516,7 +6382,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J8",
@@ -6649,7 +6516,8 @@
     "mpn": "10029449-001RLF",
     "source": "",
     "note": "Type A 19 contacts plus four SH pads. Footprint manufacturer drawing must be checked against purchased connector.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U14",
@@ -6806,7 +6674,8 @@
     "mpn": "TPD12S016PWR",
     "source": "https://www.ti.com/lit/ds/symlink/tpd12s016.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C93",
@@ -6831,7 +6700,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C94",
@@ -6856,7 +6726,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C95",
@@ -6881,7 +6752,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J9",
@@ -7134,7 +7006,8 @@
     "mpn": "",
     "source": "",
     "note": "Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R40",
@@ -7159,7 +7032,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R41",
@@ -7184,7 +7058,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "J3",
@@ -7299,7 +7174,8 @@
     "mpn": "TYPE-C-31-M-12",
     "source": "",
     "note": "USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R42",
@@ -7324,7 +7200,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R43",
@@ -7349,7 +7226,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U15",
@@ -7386,7 +7264,8 @@
     "mpn": "PRTR5V0U2X",
     "source": "https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf",
     "note": "1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U16",
@@ -7429,7 +7308,8 @@
     "mpn": "TLV75533PDBVR",
     "source": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C96",
@@ -7454,11 +7334,12 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C97",
-    "value": "1u / 10V X7R",
+    "value": "4.7u / 16V X7R",
     "pins": [
       [
         "1",
@@ -7479,144 +7360,200 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "U17",
-    "value": "CH347T",
+    "value": "CH347F",
     "pins": [
       [
         "1",
-        "RST_N",
-        "input"
-      ],
-      [
-        "2",
-        "CTS1",
-        "input"
-      ],
-      [
-        "3",
-        "TXD1",
-        "output"
-      ],
-      [
-        "4",
-        "RXD1",
-        "input"
-      ],
-      [
-        "5",
-        "TMS",
-        "output"
-      ],
-      [
-        "6",
-        "TCK",
-        "output"
-      ],
-      [
-        "7",
-        "TDO",
-        "input"
-      ],
-      [
-        "8",
-        "TDI",
-        "output"
-      ],
-      [
-        "9",
-        "TRST",
-        "output"
-      ],
-      [
-        "10",
-        "DTR1_MODE0",
-        "bidirectional"
-      ],
-      [
-        "11",
-        "GPIO",
-        "bidirectional"
-      ],
-      [
-        "12",
-        "GPIO",
-        "bidirectional"
-      ],
-      [
-        "13",
-        "RTS1_MODE1",
-        "bidirectional"
-      ],
-      [
-        "14",
-        "VCC",
-        "power_in"
-      ],
-      [
-        "15",
-        "ACT",
-        "output"
-      ],
-      [
-        "16",
-        "UD_N",
-        "bidirectional"
-      ],
-      [
-        "17",
-        "UD_P",
-        "bidirectional"
-      ],
-      [
-        "18",
-        "GND",
-        "power_in"
-      ],
-      [
-        "19",
         "XI",
         "input"
       ],
       [
-        "20",
+        "2",
         "XO",
         "output"
+      ],
+      [
+        "3",
+        "RST_N",
+        "input"
+      ],
+      [
+        "4",
+        "TXD1",
+        "output"
+      ],
+      [
+        "5",
+        "RXD1",
+        "input"
+      ],
+      [
+        "6",
+        "VIO",
+        "power_in"
+      ],
+      [
+        "7",
+        "DTR1_CS1",
+        "bidirectional"
+      ],
+      [
+        "8",
+        "ACT_TRST",
+        "output"
+      ],
+      [
+        "9",
+        "GPIO3_SRST",
+        "bidirectional"
+      ],
+      [
+        "10",
+        "DTR0_STRAP",
+        "bidirectional"
+      ],
+      [
+        "11",
+        "CTS1_SCL",
+        "bidirectional"
+      ],
+      [
+        "12",
+        "RTS1_SDA",
+        "bidirectional"
+      ],
+      [
+        "13",
+        "CS0",
+        "output"
+      ],
+      [
+        "14",
+        "SCK",
+        "output"
+      ],
+      [
+        "15",
+        "MISO",
+        "input"
+      ],
+      [
+        "16",
+        "MOSI",
+        "output"
+      ],
+      [
+        "17",
+        "CTS0",
+        "input"
+      ],
+      [
+        "18",
+        "RTS0_STRAP",
+        "bidirectional"
+      ],
+      [
+        "19",
+        "TXD0",
+        "output"
+      ],
+      [
+        "20",
+        "GND",
+        "power_in"
+      ],
+      [
+        "21",
+        "VCC",
+        "power_in"
+      ],
+      [
+        "22",
+        "RXD0_FT",
+        "input"
+      ],
+      [
+        "23",
+        "TCK_SWCLK",
+        "output"
+      ],
+      [
+        "24",
+        "TDO",
+        "input"
+      ],
+      [
+        "25",
+        "TDI",
+        "output"
+      ],
+      [
+        "26",
+        "TMS_SWDIO",
+        "bidirectional"
+      ],
+      [
+        "27",
+        "UD_N",
+        "bidirectional"
+      ],
+      [
+        "28",
+        "UD_P",
+        "bidirectional"
+      ],
+      [
+        "29",
+        "EP_GND",
+        "power_in"
       ]
     ],
     "nets": {
-      "1": "BR_RESET_N",
-      "2": "GND",
-      "3": "ADAPTER_TX",
-      "4": "ADAPTER_RX",
-      "5": "BR_TMS",
-      "6": "BR_TCK",
-      "7": "BR_TDO",
-      "8": "BR_TDI",
-      "9": "BR_TRST",
-      "10": "BR_MODE0",
+      "1": "BR_XI",
+      "2": "BR_XO",
+      "3": "BR_RESET_N",
+      "4": null,
+      "5": null,
+      "6": "UART_ADAPTER_3V3",
+      "7": null,
+      "8": null,
+      "9": "BR_SRST",
+      "10": null,
       "11": null,
       "12": null,
-      "13": "BR_MODE1",
-      "14": "UART_ADAPTER_3V3",
+      "13": null,
+      "14": null,
       "15": null,
-      "16": "DEBUG_DM",
-      "17": "DEBUG_DP",
-      "18": "GND",
-      "19": "BR_XI",
-      "20": "BR_XO"
+      "16": null,
+      "17": "GND",
+      "18": null,
+      "19": "ADAPTER_TX",
+      "20": "GND",
+      "21": "UART_ADAPTER_3V3",
+      "22": "ADAPTER_RX",
+      "23": "BR_TCK",
+      "24": null,
+      "25": null,
+      "26": "BR_TMS",
+      "27": "DEBUG_DM",
+      "28": "DEBUG_DP",
+      "29": "GND"
     },
-    "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
-    "mpn": "CH347T",
+    "footprint": "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm",
+    "mpn": "CH347F",
     "source": "https://www.wch-ic.com/downloads/CH347DS1_PDF.html",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R44",
-    "value": "4.7k",
+    "value": "33R",
     "pins": [
       [
         "1",
@@ -7630,18 +7567,19 @@
       ]
     ],
     "nets": {
-      "1": "BR_MODE0",
-      "2": "GND"
+      "1": "BR_TCK",
+      "2": "BR_SWCLK"
     },
     "footprint": "Resistor_SMD:R_0603_1608Metric",
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R45",
-    "value": "4.7k",
+    "value": "33R",
     "pins": [
       [
         "1",
@@ -7655,14 +7593,15 @@
       ]
     ],
     "nets": {
-      "1": "BR_MODE1",
-      "2": "GND"
+      "1": "BR_TMS",
+      "2": "BR_SWDIO"
     },
     "footprint": "Resistor_SMD:R_0603_1608Metric",
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "R46",
@@ -7687,7 +7626,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C98",
@@ -7712,7 +7652,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "Y3",
@@ -7748,8 +7689,9 @@
     "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
     "mpn": "1C208000BC0R",
     "source": "",
-    "note": "CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.",
-    "dnp": false
+    "note": "Owner CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.",
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C99",
@@ -7774,7 +7716,8 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C100",
@@ -7799,436 +7742,11 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "U18",
-    "value": "74LVC125APW,118",
-    "pins": [
-      [
-        "1",
-        "OE1_N",
-        "input"
-      ],
-      [
-        "2",
-        "A1",
-        "input"
-      ],
-      [
-        "3",
-        "Y1",
-        "tri_state"
-      ],
-      [
-        "4",
-        "OE2_N",
-        "input"
-      ],
-      [
-        "5",
-        "A2",
-        "input"
-      ],
-      [
-        "6",
-        "Y2",
-        "tri_state"
-      ],
-      [
-        "7",
-        "GND",
-        "power_in"
-      ],
-      [
-        "8",
-        "Y3",
-        "tri_state"
-      ],
-      [
-        "9",
-        "A3",
-        "input"
-      ],
-      [
-        "10",
-        "OE3_N",
-        "input"
-      ],
-      [
-        "11",
-        "Y4",
-        "tri_state"
-      ],
-      [
-        "12",
-        "A4",
-        "input"
-      ],
-      [
-        "13",
-        "OE4_N",
-        "input"
-      ],
-      [
-        "14",
-        "VCC",
-        "power_in"
-      ]
-    ],
-    "nets": {
-      "1": "JTAG_DISABLE",
-      "2": "BR_TCK",
-      "3": "A926_TCK",
-      "4": "JTAG_DISABLE",
-      "5": "BR_TMS",
-      "6": "A926_TMS",
-      "7": "GND",
-      "8": "BOOT_MX2",
-      "9": "BR_TDI",
-      "10": "JTAG_DISABLE",
-      "11": "BOOT_MX6",
-      "12": "BR_TRST",
-      "13": "JTAG_DISABLE",
-      "14": "3V3"
-    },
-    "footprint": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
-    "mpn": "74LVC125APW,118",
-    "source": "https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "U19",
-    "value": "SN74LVC1G125DBVR",
-    "pins": [
-      [
-        "1",
-        "OE_N",
-        "input"
-      ],
-      [
-        "2",
-        "A",
-        "input"
-      ],
-      [
-        "3",
-        "GND",
-        "power_in"
-      ],
-      [
-        "4",
-        "Y",
-        "tri_state"
-      ],
-      [
-        "5",
-        "VCC",
-        "power_in"
-      ]
-    ],
-    "nets": {
-      "1": "GND",
-      "2": "A926_TDO",
-      "3": "GND",
-      "4": "BR_TDO",
-      "5": "UART_ADAPTER_3V3"
-    },
-    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
-    "mpn": "SN74LVC1G125DBVR",
-    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "U20",
-    "value": "SN74LVC1G74DCTR",
-    "pins": [
-      [
-        "1",
-        "CLK",
-        "input"
-      ],
-      [
-        "2",
-        "D",
-        "input"
-      ],
-      [
-        "3",
-        "Q_N",
-        "output"
-      ],
-      [
-        "4",
-        "GND",
-        "power_in"
-      ],
-      [
-        "5",
-        "Q",
-        "output"
-      ],
-      [
-        "6",
-        "CLR_N",
-        "input"
-      ],
-      [
-        "7",
-        "PRE_N",
-        "input"
-      ],
-      [
-        "8",
-        "VCC",
-        "power_in"
-      ]
-    ],
-    "nets": {
-      "1": "DEBUG_ARM",
-      "2": "3V3",
-      "3": "JTAG_DISABLE",
-      "4": "GND",
-      "5": null,
-      "6": "RESET_N",
-      "7": "3V3",
-      "8": "3V3"
-    },
-    "footprint": "SP7021:SSOP8_TI_DCT0008A",
-    "mpn": "SN74LVC1G74DCTR",
-    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "SW2",
-    "value": "DEBUG ARM",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "DEBUG_ARM"
-    },
-    "footprint": "Button_Switch_SMD:SW_SPST_EVQP7A",
-    "mpn": "EVQP7A01P",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R47",
-    "value": "10k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DEBUG_ARM",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R48",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "BR_TCK",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R49",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "BR_TMS",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R50",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "BR_TDI",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R51",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "BR_TRST",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "R52",
-    "value": "100k",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "A926_TDO",
-      "2": "GND"
-    },
-    "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "C101",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "C102",
-    "value": "100n / 16V",
-    "pins": [
-      [
-        "1",
-        "1",
-        "passive"
-      ],
-      [
-        "2",
-        "2",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3",
-      "2": "GND"
-    },
-    "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "mpn": "",
-    "source": "",
-    "note": "",
-    "dnp": false
-  },
-  {
-    "ref": "C103",
     "value": "100n / 16V",
     "pins": [
       [
@@ -8250,10 +7768,255 @@
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
-    "ref": "R53",
+    "ref": "U5",
+    "value": "SN74CB3Q3245PWR",
+    "pins": [
+      [
+        "1",
+        "NC",
+        "no_connect"
+      ],
+      [
+        "2",
+        "A1",
+        "passive"
+      ],
+      [
+        "3",
+        "A2",
+        "passive"
+      ],
+      [
+        "4",
+        "A3",
+        "passive"
+      ],
+      [
+        "5",
+        "A4",
+        "passive"
+      ],
+      [
+        "6",
+        "A5",
+        "passive"
+      ],
+      [
+        "7",
+        "A6",
+        "passive"
+      ],
+      [
+        "8",
+        "A7",
+        "passive"
+      ],
+      [
+        "9",
+        "A8",
+        "passive"
+      ],
+      [
+        "10",
+        "GND",
+        "power_in"
+      ],
+      [
+        "11",
+        "B8",
+        "passive"
+      ],
+      [
+        "12",
+        "B7",
+        "passive"
+      ],
+      [
+        "13",
+        "B6",
+        "passive"
+      ],
+      [
+        "14",
+        "B5",
+        "passive"
+      ],
+      [
+        "15",
+        "B4",
+        "passive"
+      ],
+      [
+        "16",
+        "B3",
+        "passive"
+      ],
+      [
+        "17",
+        "B2",
+        "passive"
+      ],
+      [
+        "18",
+        "B1",
+        "passive"
+      ],
+      [
+        "19",
+        "OE_N",
+        "input"
+      ],
+      [
+        "20",
+        "VCC",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": null,
+      "2": "ADAPTER_TX",
+      "3": "ADAPTER_RX",
+      "4": "BR_SWCLK",
+      "5": "BR_SWDIO",
+      "6": null,
+      "7": null,
+      "8": null,
+      "9": null,
+      "10": "GND",
+      "11": null,
+      "12": null,
+      "13": null,
+      "14": null,
+      "15": "SWDIO",
+      "16": "SWCLK",
+      "17": "UART_TX",
+      "18": "UART_RX",
+      "19": "DEBUG_DISABLE",
+      "20": "UART_ADAPTER_3V3"
+    },
+    "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+    "mpn": "SN74CB3Q3245PWR",
+    "source": "https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "Q4",
+    "value": "BSS138P",
+    "pins": [
+      [
+        "1",
+        "G",
+        "input"
+      ],
+      [
+        "2",
+        "S",
+        "passive"
+      ],
+      [
+        "3",
+        "D",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RESET_N",
+      "2": "GND",
+      "3": "DEBUG_DISABLE"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "BSS138P,215",
+    "source": "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R47",
+    "value": "47k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "DEBUG_DISABLE"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R48",
+    "value": "1M",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "RESET_N",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "C84",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R26",
     "value": "10k",
     "pins": [
       [
@@ -8268,14 +8031,277 @@
       ]
     ],
     "nets": {
-      "1": "3V3",
-      "2": "JTAG_DISABLE"
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
     },
     "footprint": "Resistor_SMD:R_0603_1608Metric",
     "mpn": "",
     "source": "",
     "note": "",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R27",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "ADAPTER_TX"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R28",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "UART_RX"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "U6",
+    "value": "SN74LVC1G07DBVR",
+    "pins": [
+      [
+        "1",
+        "NC",
+        "no_connect"
+      ],
+      [
+        "2",
+        "A",
+        "input"
+      ],
+      [
+        "3",
+        "GND",
+        "power_in"
+      ],
+      [
+        "4",
+        "Y",
+        "open_collector"
+      ],
+      [
+        "5",
+        "VCC",
+        "power_in"
+      ]
+    ],
+    "nets": {
+      "1": null,
+      "2": "BR_SRST",
+      "3": "GND",
+      "4": "RESET_N",
+      "5": "UART_ADAPTER_3V3"
+    },
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "SN74LVC1G07DBVR",
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R49",
+    "value": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "BR_SRST"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "C86",
+    "value": "100n / 16V",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "UART_ADAPTER_3V3",
+      "2": "GND"
+    },
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "J5",
+    "value": "ARM926 JTAG SERVICE",
+    "pins": [
+      [
+        "1",
+        "VTREF_ONLY",
+        "passive"
+      ],
+      [
+        "2",
+        "GND",
+        "passive"
+      ],
+      [
+        "3",
+        "TCK",
+        "passive"
+      ],
+      [
+        "4",
+        "TMS",
+        "passive"
+      ],
+      [
+        "5",
+        "TDI / MX2",
+        "passive"
+      ],
+      [
+        "6",
+        "TDO",
+        "passive"
+      ],
+      [
+        "7",
+        "TRST / MX6",
+        "passive"
+      ],
+      [
+        "8",
+        "SYS_RESET_N",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "GND",
+      "3": "A926_TCK",
+      "4": "A926_TMS",
+      "5": "BOOT_MX2",
+      "6": "A926_TDO",
+      "7": "BOOT_MX6",
+      "8": "RESET_N"
+    },
+    "footprint": "SP7021:ServicePads_2x04_P1.27mm",
+    "mpn": "",
+    "source": "",
+    "note": "Bare target pads for external probe, NOT wired to CH347. TDI/TRST share boot straps: probe must remain high-Z through every reset and power-off; connect/enable after sampling. VTref sense only. Fixed TCK, no RTCK.",
+    "dnp": false,
+    "bare_pad": true
+  },
+  {
+    "ref": "R50",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "SWCLK",
+      "2": "GND"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "R51",
+    "value": "100k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "SWDIO"
+    },
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "source": "",
+    "note": "",
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "TP23",
@@ -8290,11 +8316,12 @@
     "nets": {
       "1": "GND"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "TP24",
@@ -8309,87 +8336,12 @@
     "nets": {
       "1": "GND"
     },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "footprint": "SP7021:TestPoint_D1.5_Bare",
     "mpn": "",
     "source": "",
     "note": "Top-side probe access, no via in test land.",
-    "dnp": false
-  },
-  {
-    "ref": "TP25",
-    "value": "GND",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "GND"
-    },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false
-  },
-  {
-    "ref": "TP26",
-    "value": "GND",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "GND"
-    },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false
-  },
-  {
-    "ref": "TP27",
-    "value": "GND",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "GND"
-    },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false
-  },
-  {
-    "ref": "TP28",
-    "value": "GND",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "GND"
-    },
-    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": true
   },
   {
     "ref": "#FLG1",
@@ -8408,7 +8360,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG2",
@@ -8427,7 +8380,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG3",
@@ -8446,7 +8400,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG4",
@@ -8465,7 +8420,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG5",
@@ -8484,7 +8440,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG6",
@@ -8503,7 +8460,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG7",
@@ -8522,7 +8480,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG8",
@@ -8541,7 +8500,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG9",
@@ -8560,7 +8520,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG10",
@@ -8579,7 +8540,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG11",
@@ -8598,7 +8560,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG12",
@@ -8617,7 +8580,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG13",
@@ -8636,7 +8600,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG14",
@@ -8655,7 +8620,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG15",
@@ -8674,7 +8640,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG16",
@@ -8693,7 +8660,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG17",
@@ -8712,7 +8680,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG18",
@@ -8731,7 +8700,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG19",
@@ -8750,7 +8720,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG20",
@@ -8769,7 +8740,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG21",
@@ -8788,7 +8760,8 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   },
   {
     "ref": "#FLG23",
@@ -8807,6 +8780,7 @@
     "mpn": "",
     "source": "",
     "note": "Source assertion at connector / regulator / passive filter; see power tree.",
-    "dnp": false
+    "dnp": false,
+    "bare_pad": false
   }
 ]

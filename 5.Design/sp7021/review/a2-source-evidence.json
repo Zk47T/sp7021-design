@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-12-11",
+  "local_primary_sources": [
+    {
+      "local_path": "/home/zk47/Project/4.sp7021/1.Hardware-BPI/1.Schematic/BPI-F2S-SCH_V3.0.pdf",
+      "purpose": "BPI-F2S V3 power topology and J45 header",
+      "sha256": "e43a6bfd16d51a0fa640a7fe372694c41becf2f0c1c511a58a2d2f8c1625d9d5"
+    },
+    {
+      "local_path": "/home/zk47/Project/4.sp7021/4.Docs/page/074_sp7021-schematic/files/plus1 sp7021 176 demo board mp1484 V3_191119.pdf",
+      "purpose": "Sunplus V3 power/filter/reset/strap reference",
+      "sha256": "e43a6bfd16d51a0fa640a7fe372694c41becf2f0c1c511a58a2d2f8c1625d9d5"
+    },
+    {
+      "local_path": "/home/zk47/Project/5.elb1-t113/4.docs/1.manual/CH347/CH347-datasheet-v1.4-zh.pdf",
+      "purpose": "WCH CH347DS1 v1.4; CH347F pin table and package page12",
+      "sha256": "5f360d0a5e78f7b5b46f13cbc9d971b84ebe907b0351fa7aed35d5aa6cbb1c74"
+    }
+  ],
+  "live_primary_urls": [
+    "https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf",
+    "https://www.ti.com/lit/ds/symlink/tusb320.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf",
+    "https://raw.githubusercontent.com/openocd-org/openocd/master/src/jtag/drivers/ch347.c"
+  ],
+  "limits": "Pin/package/topology and software-source review only; not measured board operation or target configuration validation."
+}

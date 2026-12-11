@@ -1,22 +1,25 @@
 {
   "result": "PASS_STATIC_CHECKS_ONLY",
   "errors": [],
-  "independent_pin_assertions": 281,
-  "physical_parts": 244,
+  "independent_pin_assertions": 323,
+  "schematic_references": 230,
+  "soldered_components": 204,
+  "bare_test_pads": 24,
+  "bare_service_pad_groups": 2,
   "board_only_holes": 4,
   "footprints_by_side": {
-    "F": 108,
-    "B": 140
+    "F": 95,
+    "B": 139
   },
   "RCL_package_counts": {
     "1206": 5,
-    "0603": 141,
+    "0603": 134,
     "0805": 27,
     "larger/special": 5
   },
   "tracks": 0,
   "vias": 0,
-  "native_unconnected_count": 647,
+  "native_unconnected_count": 615,
   "critical_pad_distances": [
     {
       "from": "U2.3",
@@ -61,12 +64,42 @@
     {
       "from": "U16.1",
       "to": "C96.1",
-      "straight_mm": 1.975
+      "straight_mm": 2.373
     },
     {
       "from": "U16.5",
       "to": "C97.1",
-      "straight_mm": 2.373
+      "straight_mm": 2.444
+    },
+    {
+      "from": "U17.21",
+      "to": "C98.1",
+      "straight_mm": 2.52
+    },
+    {
+      "from": "U17.6",
+      "to": "C101.1",
+      "straight_mm": 3.06
+    },
+    {
+      "from": "U17.1",
+      "to": "Y3.1",
+      "straight_mm": 3.04
+    },
+    {
+      "from": "U17.2",
+      "to": "Y3.3",
+      "straight_mm": 3.7
+    },
+    {
+      "from": "U5.20",
+      "to": "C84.1",
+      "straight_mm": 2.287
+    },
+    {
+      "from": "U6.5",
+      "to": "C86.1",
+      "straight_mm": 2.4
     }
   ],
   "soc_decoupling": [
@@ -91,13 +124,13 @@
     {
       "ref": "C31",
       "pin": 78,
-      "straight_mm": 1.875,
+      "straight_mm": 2.177,
       "side": "B"
     },
     {
       "ref": "C32",
       "pin": 109,
-      "straight_mm": 1.48,
+      "straight_mm": 4.189,
       "side": "B"
     },
     {
@@ -139,7 +172,7 @@
     {
       "ref": "C41",
       "pin": 108,
-      "straight_mm": 2.337,
+      "straight_mm": 2.222,
       "side": "B"
     },
     {
@@ -247,13 +280,13 @@
     {
       "ref": "C71",
       "pin": 129,
-      "straight_mm": 3.52,
+      "straight_mm": 3.06,
       "side": "B"
     },
     {
       "ref": "C73",
       "pin": 121,
-      "straight_mm": 3.601,
+      "straight_mm": 2.988,
       "side": "B"
     }
   ],
@@ -262,7 +295,7 @@
     "nom": 604.5578950873335,
     "max": 673.1288729430745
   },
-  "board_sha256": "906b5235179b5f2e50cb02d31dd67f7e41a048426db3ee3a752d62a043ab5606",
+  "board_sha256": "157ce7a1885d7b85851886e3de5396897ba0a2d8e456bdffcbf9656838fc7d48",
   "limitations": [
     "Unrouted candidate; no routed-loop, impedance or boot signoff.",
     "Straight-line pad distances do not establish routed decoupling quality.",

@@ -1,245 +1,231 @@
-Reference,Value,MPN,Footprint,DNP,Datasheet,Note
-U1,SP7021-IF / 512 MB,SP7021-IF,SP7021:SP7021_LQFP176_EP,False,https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579,One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.
-J1,USB-C POWER / 5V 3A,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
-F1,3A / 6V resettable,1812L300MR,Fuse:Fuse_1812_4532Metric,False,,
-C1,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
-C2,100n / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP1,5V,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-U2,AP63203WU-7,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,
-C3,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L1,4.7u / Isat>=3.5A,74437346047,SP7021:WE_LHMI_7030,False,,
-C4,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
-C5,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
-C6,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C7,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP2,3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-U3,AP63201WU-7,AP63201WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,
-C8,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L2,2.2u / Isat>=3.5A,74437346022,SP7021:WE_LHMI_7030,False,,
-C9,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
-C10,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,
-C11,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C12,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R1,34.8k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R2,62k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,
-TP3,1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L3,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C13,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,
-C14,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L4,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C15,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,
-C16,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L5,4.7u / Isat>=3A,74437346047,SP7021:WE_LHMI_7030,False,,
-R3,0R,,Resistor_SMD:R_0603_1608Metric,False,,
-C17,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C18,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C19,1u / 10V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C20,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L6,4.7u / Isat>=3A,74437346047,SP7021:WE_LHMI_7030,False,,
-C21,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C22,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,
-C23,1u / 10V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C24,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C25,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,
-C26,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-L7,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C27,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C28,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C29,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C30,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C31,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C32,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP4,IO_3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L8,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C33,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C34,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C35,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C36,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP5,CORE_0V9,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L9,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C37,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C38,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C39,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C40,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C41,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C42,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP6,PERIPH_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L10,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C43,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C44,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C45,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP7,A_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L11,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C46,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C47,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP8,STH_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L12,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C48,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C49,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP9,EST_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L13,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C50,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C51,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP10,HDMI_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L14,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C52,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C53,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP11,MIPI_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L15,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C54,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C55,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP12,PLL_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L16,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C56,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C57,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C58,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP13,DDR_PHY_1V25,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L17,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C59,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C60,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C61,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP14,DDR_K_1V5,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L18,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C62,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C63,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C64,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C65,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP15,DDR_PHY_1V5,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L19,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C66,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C67,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP16,DDR_PLL_3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L20,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C68,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C69,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP17,PLL_3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L21,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C70,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C71,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP18,USB_3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-L22,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.
-C72,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,
-C73,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-TP19,AO_3V3,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-Y1,27MHz / CL20pF,ABM8-27.000MHZ-20-D4Y-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,https://abracon.com/Resonators/ABM8.pdf,Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.
-C74,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-C75,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-R4,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
-Y2,32.768kHz / CL12.5pF,ABS07-32.768KHZ-T,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,False,https://abracon.com/Resonators/ABS07.pdf,Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.
-C76,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-C77,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-C78,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,
-R5,0R,,Resistor_SMD:R_0603_1608Metric,False,,
-R6,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-TP20,PWR_EN,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-U4,TLV803EA30DBZR,TLV803EA30DBZR,Package_TO_SOT_SMD:SOT-23,False,https://www.ti.com/lit/ds/symlink/tlv803e.pdf,"3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix."
-C79,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R7,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-SW1,RESET,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,
-TP21,RESET_N,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-R8,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R9,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-C80,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C81,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R10,240R / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-TP22,DDR_VREF,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-R11,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R12,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R13,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R14,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R15,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R16,1k,,Resistor_SMD:R_0603_1608Metric,False,,
-J5,SERVICE J5,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
-R17,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R18,1k,,Resistor_SMD:R_0603_1608Metric,False,,
-J6,SERVICE J6,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
-R19,22R,,Resistor_SMD:R_0603_1608Metric,False,,
-J2,microSD DM3D-SF,DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,False,https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf,Hirose EDC3-156814: switch A/B closes on insertion. KiCad assigns 9/10 to these interchangeable switch contacts.
-R20,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-R21,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-R22,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-R23,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-R24,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-R25,47k,,Resistor_SMD:R_0603_1608Metric,False,,
-C82,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,
-C83,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-U5,SN74LVC1T45DBVR,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf,VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.
-C84,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C85,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-U6,SN74LVC1T45DBVR,SN74LVC1T45DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf,VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.
-C86,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C87,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R26,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R27,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R28,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R29,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-U7,TPS2552DBVR,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/tps2552.pdf,Active LOW enable from CC role detection; reverse-voltage protection. Separate source bulk switch on USB control sheet.
-C88,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C89,150u / 16V,EEEFT1C151AP,Capacitor_SMD:CP_Elec_6.3x5.8,False,https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf,Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.
-C90,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R30,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-J7,SERVICE J7,,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,False,,Pin labels are from board viewpoint; no unlabelled power output.
-U9,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
-U10,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
-U11,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.
-J4,USB-C OTG / RECOVERY,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
-U8,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.
-U12,TUSB320IRWBR,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,False,https://www.ti.com/lit/ds/symlink/tusb320.pdf,
-R31,900k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R32,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-C91,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R33,43.2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R34,1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-Q1,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article."
-Q2,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article."
-U13,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,
-Q3,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,False,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,
-R35,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R36,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R37,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-C92,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R38,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R39,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-J8,HDMI-A OUTPUT,10029449-001RLF,Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal,False,,Type A 19 contacts plus four SH pads. Footprint manufacturer drawing must be checked against purchased connector.
-U14,TPD12S016PWR,TPD12S016PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,False,https://www.ti.com/lit/ds/symlink/tpd12s016.pdf,
-C93,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C94,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C95,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-J9,BPI-F2S 2x20 GPIO,,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,False,,Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.
-R40,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
-R41,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
-J3,USB-C DEBUG + UART,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND."
-R42,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-R43,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,
-U15,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.
-U16,TLV75533PDBVR,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,
-C96,1u / 10V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
-C97,1u / 10V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,
-U17,CH347T,CH347T,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,False,https://www.wch-ic.com/downloads/CH347DS1_PDF.html,
-R44,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
-R45,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,
-R46,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-C98,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-Y3,8MHz / CL12pF,1C208000BC0R,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,,CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.
-C99,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-C100,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,
-U18,"74LVC125APW,118","74LVC125APW,118",Package_SO:TSSOP-14_4.4x5mm_P0.65mm,False,https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf,
-U19,SN74LVC1G125DBVR,SN74LVC1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf,
-U20,SN74LVC1G74DCTR,SN74LVC1G74DCTR,SP7021:SSOP8_TI_DCT0008A,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf,
-SW2,DEBUG ARM,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,
-R47,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-R48,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R49,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R50,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R51,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-R52,100k,,Resistor_SMD:R_0603_1608Metric,False,,
-C101,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C102,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-C103,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,
-R53,10k,,Resistor_SMD:R_0603_1608Metric,False,,
-TP23,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-TP24,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-TP25,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-TP26,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-TP27,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
-TP28,GND,,TestPoint:TestPoint_Pad_D1.5mm,False,,"Top-side probe access, no via in test land."
+Reference,Value,MPN,Footprint,DNP,Datasheet,Note,Population
+U1,SP7021-IF / 512 MB,SP7021-IF,SP7021:SP7021_LQFP176_EP,False,https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579,One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.,FIT
+J1,USB-C POWER / 5V 3A,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",FIT
+F1,3A / 6V resettable,1812L300MR,Fuse:Fuse_1812_4532Metric,False,,,FIT
+C1,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
+C2,100n / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP1,5V,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+U2,AP63203WU-7,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,,FIT
+C3,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L1,4.7u / Isat>=3.5A,74437346047,SP7021:WE_LHMI_7030,False,,,FIT
+C4,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
+C5,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
+C6,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C7,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP2,3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+U3,AP63201WU-7,AP63201WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,,FIT
+C8,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L2,2.2u / Isat>=3.5A,74437346022,SP7021:WE_LHMI_7030,False,,,FIT
+C9,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
+C10,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
+C11,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C12,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R1,34.8k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R2,62k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+TP3,1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L3,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C13,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C14,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L4,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C15,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C16,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L5,4.7u / Isat>=3A,74437346047,SP7021:WE_LHMI_7030,False,,,FIT
+R3,0R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C17,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C18,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C19,1u / 10V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C20,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L6,4.7u / Isat>=3A,74437346047,SP7021:WE_LHMI_7030,False,,,FIT
+C21,22u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C22,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C23,1u / 10V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C24,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C25,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C26,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+L7,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C27,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C28,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C29,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C30,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C31,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C32,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP4,IO_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L8,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C33,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C34,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C35,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C36,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP5,CORE_0V9,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L9,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C37,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C38,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C39,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C40,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C41,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C42,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP6,PERIPH_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L10,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C43,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C44,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C45,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP7,A_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L11,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C46,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C47,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP8,STH_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L12,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C48,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C49,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP9,EST_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L13,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C50,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C51,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP10,HDMI_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L14,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C52,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C53,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP11,MIPI_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L15,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C54,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C55,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP12,PLL_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L16,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C56,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C57,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C58,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP13,DDR_PHY_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L17,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C59,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C60,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C61,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP14,DDR_K_1V5,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L18,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C62,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C63,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C64,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C65,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP15,DDR_PHY_1V5,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L19,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C66,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C67,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP16,DDR_PLL_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L20,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C68,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C69,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP17,PLL_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L21,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C70,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C71,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP18,USB_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+L22,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
+C72,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C73,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+TP19,AO_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+Y1,27MHz / CL20pF,ABM8-27.000MHZ-20-D4Y-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,https://abracon.com/Resonators/ABM8.pdf,Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.,FIT
+C74,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C75,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R4,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+Y2,32.768kHz / CL12.5pF,ABS07-32.768KHZ-T,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,False,https://abracon.com/Resonators/ABS07.pdf,Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.,FIT
+C76,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C77,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C78,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+R5,0R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R6,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+TP20,PWR_EN,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+U4,TLV803EA30DBZR,TLV803EA30DBZR,Package_TO_SOT_SMD:SOT-23,False,https://www.ti.com/lit/ds/symlink/tlv803e.pdf,"3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix.",FIT
+C79,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R7,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+SW1,RESET,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,,FIT
+TP21,RESET_N,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+R8,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R9,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C80,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C81,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R10,240R / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+TP22,DDR_VREF,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+R11,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R12,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R13,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R14,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R15,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R17,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R18,1k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+SW2,USB BOOT,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,,FIT
+R19,22R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+J2,microSD DM3D-SF,DM3D-SF,Connector_Card:microSD_HC_Hirose_DM3D-SF,False,https://media.digikey.com/PDF/Data%20Sheets/Hirose%20PDFs/DM3D-SF.pdf,Hirose EDC3-156814: switch A/B closes on insertion. KiCad assigns 9/10 to these interchangeable switch contacts.,FIT
+R20,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R21,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R22,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R23,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R24,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R25,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C82,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
+C83,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R29,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+U7,TPS2552DBVR,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,False,https://www.ti.com/lit/ds/symlink/tps2552.pdf,Active LOW enable from CC role detection; reverse-voltage protection. Separate source bulk switch on USB control sheet.,FIT
+C88,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C89,150u / 16V,EEEFT1C151AP,Capacitor_SMD:CP_Elec_6.3x5.8,False,https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf,Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.,FIT
+C90,2.2u / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,UFP effective capacitance must be 1..10uF including DC bias at 5V; 2.2uF nominal is provisional pending qualified MPN. TUSB320 Rev F Table8-2.,FIT
+R30,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+J7,SERVICE J7,,SP7021:ServicePads_1x06_P2mm,False,,"Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.",BARE PCB PADS
+U9,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT
+U10,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT
+U11,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT
+J4,USB-C OTG / RECOVERY,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",FIT
+U8,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.,FIT
+U12,TUSB320IRWBR,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,False,https://www.ti.com/lit/ds/symlink/tusb320.pdf,,FIT
+R31,900k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R32,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C91,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R33,43.2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R34,1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+Q1,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article.",FIT
+Q2,DMP2035U-7,DMP2035U-7,Package_TO_SOT_SMD:SOT-23,False,https://www.diodes.com/datasheet/download/DMP2035U.pdf,"Back-to-back PMOS, common sources. Verify gate transient and host-port bulk at first article.",FIT
+U13,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,,FIT
+Q3,2N7002,2N7002,Package_TO_SOT_SMD:SOT-23,False,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,,FIT
+R35,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R36,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R37,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C92,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R38,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R39,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+J8,HDMI-A OUTPUT,10029449-001RLF,Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal,False,,Type A 19 contacts plus four SH pads. Footprint manufacturer drawing must be checked against purchased connector.,FIT
+U14,TPD12S016PWR,TPD12S016PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,False,https://www.ti.com/lit/ds/symlink/tpd12s016.pdf,,FIT
+C93,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C94,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C95,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+J9,BPI-F2S 2x20 GPIO,,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,False,,Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.,FIT
+R40,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R41,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+J3,USB-C DEBUG + UART,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",FIT
+R42,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R43,5.1k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+U15,PRTR5V0U2X,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-143,False,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf,1.5pF maximum signal capacitance; pins independently checked against Nexperia pin table.,FIT
+U16,TLV75533PDBVR,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,,FIT
+C96,1u / 10V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C97,4.7u / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+U17,CH347F,CH347F,Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm,False,https://www.wch-ic.com/downloads/CH347DS1_PDF.html,,FIT
+R44,33R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R45,33R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R46,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C98,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+Y3,8MHz / CL12pF,1C208000BC0R,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,,Owner CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.,FIT
+C99,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C100,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+C101,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+U5,SN74CB3Q3245PWR,SN74CB3Q3245PWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,False,https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf,,FIT
+Q4,BSS138P,"BSS138P,215",Package_TO_SOT_SMD:SOT-23,False,https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf,,FIT
+R47,47k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R48,1M,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C84,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+R26,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R27,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R28,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+U6,SN74LVC1G07DBVR,SN74LVC1G07DBVR,Package_TO_SOT_SMD:SOT-23-5,False,https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf,,FIT
+R49,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+C86,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
+J5,ARM926 JTAG SERVICE,,SP7021:ServicePads_2x04_P1.27mm,False,,"Bare target pads for external probe, NOT wired to CH347. TDI/TRST share boot straps: probe must remain high-Z through every reset and power-off; connect/enable after sampling. VTref sense only. Fixed TCK, no RTCK.",BARE PCB PADS
+R50,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+R51,100k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+TP23,GND,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
+TP24,GND,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS

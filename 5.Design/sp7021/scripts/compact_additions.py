@@ -63,36 +63,73 @@ box(sg,'J9',365.76,152.4,left=list(range(1,41,2)),right=list(range(2,41,2)),widt
 for i,net in enumerate(['P1_4','P1_5']):passive(sg,res('4.7k','IO_3V3',net),226.06+i*53.34,312.42,True)
 sg.text('BH1750 I2C0: pin3 SDA=G_MX12; pin5 SCL=G_MX13. Fitted 4.7k pulls to IO_3V3.\nMCP2515 SPI0 example: 22 CS,24 MISO,26 MOSI,28 CLK,32 IRQ.\nPWM0..3 example: 35,38,37,40. Header UART8/10 is distinct from boot console98/99.\nGPIO is 3.3V only. Do not inject external 5V/3V3 onto power pins. Header external-load budget is unqualified.\nFirmware must select the matching mux profile; conflicting peripheral examples cannot run together.',20,350,1.52)
 
-sd=d.sheet('debug_usb','USB debug bridge and console','CH347T mode3 gives UART1 + JTAG. Bridge power comes only from J3; no bridge-to-board power tie.')
+sd=d.sheet('debug_usb','CH347F USB debug and UART0','Normal use: A7 SWD + UART0. ARM926/8051 JTAG on separate target service pads; no onboard switching.')
 usb_c('J3','USB-C DEBUG + UART','DEBUG_VBUS','DEBUG_DM','DEBUG_DP')
 box(sd,'J3',76.2,106.68,left=['A4','A9','B4','B9','A5','B5','A6','B6','A7','B7'],right=['A1','A12','B1','B12','SH','A8','B8'],width=40.64)
 cc_rd(sd,'J3',40.64,203.2);usb_esd(sd,'U15','DEBUG_DM','DEBUG_DP','DEBUG_VBUS',203.2,78.74)
 component(sd,'U16','TLV75533PDBVR',[(1,'IN','power_in','DEBUG_VBUS'),(2,'GND','power_in','GND'),(3,'EN','input','DEBUG_VBUS'),(4,'NC','no_connect',None),(5,'OUT','power_out','UART_ADAPTER_3V3')],'Package_TO_SOT_SMD:SOT-23-5',203.2,157.48,[1,3,2],[5,4],'https://www.ti.com/lit/ds/symlink/tlv755p.pdf')
-bank(sd,[cap('1u / 10V X7R','DEBUG_VBUS')],154.94,218.44,'DEBUG_VBUS');bank(sd,[cap('1u / 10V X7R','UART_ADAPTER_3V3')],259.08,218.44,'UART_ADAPTER_3V3')
-dp={1:('RST_N','input','BR_RESET_N'),2:('CTS1','input','GND'),3:('TXD1','output','ADAPTER_TX'),4:('RXD1','input','ADAPTER_RX'),5:('TMS','output','BR_TMS'),6:('TCK','output','BR_TCK'),7:('TDO','input','BR_TDO'),8:('TDI','output','BR_TDI'),9:('TRST','output','BR_TRST'),10:('DTR1_MODE0','bidirectional','BR_MODE0'),11:('GPIO','bidirectional',None),12:('GPIO','bidirectional',None),13:('RTS1_MODE1','bidirectional','BR_MODE1'),14:('VCC','power_in','UART_ADAPTER_3V3'),15:('ACT','output',None),16:('UD_N','bidirectional','DEBUG_DM'),17:('UD_P','bidirectional','DEBUG_DP'),18:('GND','power_in','GND'),19:('XI','input','BR_XI'),20:('XO','output','BR_XO')}
-component(sd,'U17','CH347T',[(n,*v) for n,v in dp.items()],'Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm',424.18,119.38,[14,18,1,16,17,19,20,10,13],[2,3,4,5,6,7,8,9,11,12,15],'https://www.wch-ic.com/downloads/CH347DS1_PDF.html',width=50.8)
-for i,net in enumerate(['BR_MODE0','BR_MODE1']):passive(sd,res('4.7k',net,'GND'),365.76+i*50.8,241.3,True)
-passive(sd,res('10k','UART_ADAPTER_3V3','BR_RESET_N'),525.78,223.52,True)
-bank(sd,[cap('100n / 16V','UART_ADAPTER_3V3')],317.5,287.02,'UART_ADAPTER_3V3')
-# Crystal comes from the owner's CH347 reference BOM: KDS CL12pF, 18pF loads provisional with 3pF stray.
-add('Y3','8MHz / CL12pF',[(1,'XTAL','passive'),(2,'CASE','passive'),(3,'XTAL','passive'),(4,'CASE','passive')],{1:'BR_XI',2:'GND',3:'BR_XO',4:'GND'},'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm','1C208000BC0R',note='CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.')
-register();d.styles['Y3'][1]=dict(pins={'1':(-7.62,0,0),'3':(7.62,0,180),'2':(-2.54,7.62,90),'4':(2.54,7.62,90)},width=10.16,height=7.62,caption='',shape=rect(-2.54,-3.81,2.54,3.81)+poly([(-4.445,-3.81),(-4.445,3.81)])+poly([(4.445,-3.81),(4.445,3.81)]));sd.place('Y3',152.4,292.1)
-ca=cap('18p / C0G','BR_XI');cb=cap('18p / C0G','BR_XO');passive(sd,ca,124.46,317.5,True);passive(sd,cb,180.34,317.5,True)
-for r,pn in [(ca,1),(cb,3)]:a=sd.pin(r,1);sd.wire(sd.net(r,1),sd.pin('Y3',pn),(a[0],292.1),a)
-sd.ground_pins('Y3',[2,4],302.26)
-sd.text('Mode3: both DTR1/MODE0 and RTS1/MODE1 pulled LOW at bridge reset.\nUART1 goes through U5/U6 to the dedicated SP7021 boot console.\nCH347T does not provide the CH347F SWD feature: use separate J7 for A7 SWD.\nBridge USB enumerates independently of target power. No extra series resistors on UD+/UD-.',20,365,1.52)
+bank(sd,[cap('1u / 10V X7R','DEBUG_VBUS')],154.94,187.96,'DEBUG_VBUS');bank(sd,[cap('4.7u / 16V X7R','UART_ADAPTER_3V3')],259.08,187.96,'UART_ADAPTER_3V3')
+# WCH CH347DS1 v1.4: exposed GND called pad0 in the drawing, library pad29 here.
+# GPIO3 (pin9) is software SRST; ACT (pin8) is TRST in the owner's OpenOCD mapping.
+dp={1:('XI','input','BR_XI'),2:('XO','output','BR_XO'),3:('RST_N','input','BR_RESET_N'),4:('TXD1','output',None),5:('RXD1','input',None),6:('VIO','power_in','UART_ADAPTER_3V3'),7:('DTR1_CS1','bidirectional',None),8:('ACT_TRST','output',None),9:('GPIO3_SRST','bidirectional','BR_SRST'),10:('DTR0_STRAP','bidirectional',None),11:('CTS1_SCL','bidirectional',None),12:('RTS1_SDA','bidirectional',None),13:('CS0','output',None),14:('SCK','output',None),15:('MISO','input',None),16:('MOSI','output',None),17:('CTS0','input','GND'),18:('RTS0_STRAP','bidirectional',None),19:('TXD0','output','ADAPTER_TX'),20:('GND','power_in','GND'),21:('VCC','power_in','UART_ADAPTER_3V3'),22:('RXD0_FT','input','ADAPTER_RX'),23:('TCK_SWCLK','output','BR_TCK'),24:('TDO','input',None),25:('TDI','output',None),26:('TMS_SWDIO','bidirectional','BR_TMS'),27:('UD_N','bidirectional','DEBUG_DM'),28:('UD_P','bidirectional','DEBUG_DP'),29:('EP_GND','power_in','GND')}
+component(sd,'U17','CH347F',[(n,*v) for n,v in dp.items()],'Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm',424.18,137.16,[21,6,20,29,3,27,28,1,2,17,10,18],[19,22,23,26,25,24,8,9,4,5,7,11,12,13,14,15,16],'https://www.wch-ic.com/downloads/CH347DS1_PDF.html',width=60.96)
+# Removable series links isolate the bridge for an external A7 SWD probe.
+for i,(net,dest) in enumerate([('BR_TCK','BR_SWCLK'),('BR_TMS','BR_SWDIO')]):
+ r=res('33R',net,dest);register();d.passive(r);sd.place(r,525.78,106.68+i*5.08,fields=(523.24,100.33 if i==0 else 116.84))
+passive(sd,res('10k','UART_ADAPTER_3V3','BR_RESET_N'),355.6,99.06,True)
+bank(sd,[cap('100n / 16V','UART_ADAPTER_3V3')],401.32,60.96,'UART_ADAPTER_3V3')
+add('Y3','8MHz / CL12pF',[(1,'XTAL','passive'),(2,'CASE','passive'),(3,'XTAL','passive'),(4,'CASE','passive')],{1:'BR_XI',2:'GND',3:'BR_XO',4:'GND'},'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm','1C208000BC0R',note='Owner CH347 reference crystal. 18pF loads with estimated 3pF stray; verify startup/drive.')
+register();d.styles['Y3'][1]=dict(pins={'1':(-7.62,0,0),'3':(7.62,0,180),'2':(-2.54,7.62,90),'4':(2.54,7.62,90)},width=10.16,height=7.62,caption='',shape=rect(-2.54,-3.81,2.54,3.81)+poly([(-4.445,-3.81),(-4.445,3.81)])+poly([(4.445,-3.81),(4.445,3.81)]));sd.place('Y3',330.2,175.26)
+ca=cap('18p / C0G','BR_XI');cb=cap('18p / C0G','BR_XO');passive(sd,ca,302.26,200.66,True);passive(sd,cb,358.14,200.66,True)
+for r,pn in [(ca,1),(cb,3)]:a=sd.pin(r,1);sd.wire(sd.net(r,1),sd.pin('Y3',pn),(a[0],175.26),a)
+sd.ground_pins('Y3',[2,4],185.42)
+bank(sd,[cap('100n / 16V','UART_ADAPTER_3V3')],452.12,60.96,'UART_ADAPTER_3V3')
+# Local regulator, oscillator, reset and bypass connections are actual wires.
+sd.wire('DEBUG_VBUS',sd.pin('U16',1),(144.78,sd.pin('U16',1)[1]),(144.78,177.8),(154.94,177.8))
+sd.wire('DEBUG_VBUS',sd.pin('U16',3),(162.56,sd.pin('U16',3)[1]),(162.56,sd.pin('U16',1)[1]))
+sd.wire('UART_ADAPTER_3V3',sd.pin('U16',5),(259.08,sd.pin('U16',5)[1]),(259.08,177.8))
+sd.wire('BR_XI',sd.pin('U17',1),(294.64,sd.pin('U17',1)[1]),(294.64,175.26),sd.pin('Y3',1))
+sd.wire('BR_XO',sd.pin('U17',2),(373.38,sd.pin('U17',2)[1]),(373.38,175.26),sd.pin('Y3',3))
+sd.wire('BR_RESET_N',sd.pin('R46',2),(355.6,sd.pin('U17',3)[1]),sd.pin('U17',3))
+sd.wire('UART_ADAPTER_3V3',(452.12,50.8),(381,50.8),(381,sd.pin('U17',6)[1]),sd.pin('U17',6))
+sd.wire('UART_ADAPTER_3V3',sd.pin('U17',21),(381,sd.pin('U17',21)[1]))
+for pin,ref in [(23,'R44'),(26,'R45')]:connect(sd,'U17',pin,ref,1)
+sd.text('UART0 chosen: RXD0 pin22 is the FT input; UART1 RXD1 is not FT. No RTS/CTS flow control.\nNo CH347T mode straps. Leave DTR0/RTS0 startup straps open. VCC and VIO both local 3.3V.\nC98 at VCC21; C101 at VIO6; EP29 = WCH exposed GND0. No vias in EP or any solder pad.\nQFN28 requires paste/hot air; passives remain 0603 or larger. USB has no added series resistors.\nA7 SWD uses R44/R45 links. Remove BOTH before connecting an external SWD probe at J7.',20,352,1.27)
 
-sj=d.sheet('debug_target','Debug isolation and boot-strap protection','Default: JTAG outputs disabled. Reset clears DEBUG ARM. Press ARM only after reset has released and the boot straps have been sampled.')
-sj.section('ARM926 / 8051 TAP; NOT THE A7 SWD PORT',20,43)
-soc(sj,[104,105,106,107],500.38,119.38,width=53.34,right=[104,105,106,107])
-# Four unidirectional target outputs with Ioff. All enables follow target-powered latch /Q.
-bp={1:('OE1_N','input','JTAG_DISABLE'),2:('A1','input','BR_TCK'),3:('Y1','tri_state','A926_TCK'),4:('OE2_N','input','JTAG_DISABLE'),5:('A2','input','BR_TMS'),6:('Y2','tri_state','A926_TMS'),7:('GND','power_in','GND'),8:('Y3','tri_state','BOOT_MX2'),9:('A3','input','BR_TDI'),10:('OE3_N','input','JTAG_DISABLE'),11:('Y4','tri_state','BOOT_MX6'),12:('A4','input','BR_TRST'),13:('OE4_N','input','JTAG_DISABLE'),14:('VCC','power_in','3V3')}
-component(sj,'U18','74LVC125APW,118',[(n,*v) for n,v in bp.items()],'Package_SO:TSSOP-14_4.4x5mm_P0.65mm',261.62,114.3,[2,5,9,12,1,4,10,13],[3,6,8,11,14,7],'https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf',width=53.34)
-component(sj,'U19','SN74LVC1G125DBVR',[(1,'OE_N','input','GND'),(2,'A','input','A926_TDO'),(3,'GND','power_in','GND'),(4,'Y','tri_state','BR_TDO'),(5,'VCC','power_in','UART_ADAPTER_3V3')],'Package_TO_SOT_SMD:SOT-23-5',93.98,116.84,[2,5,3],[4,1],'https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf')
-component(sj,'U20','SN74LVC1G74DCTR',[(1,'CLK','input','DEBUG_ARM'),(2,'D','input','3V3'),(3,'Q_N','output','JTAG_DISABLE'),(4,'GND','power_in','GND'),(5,'Q','output',None),(6,'CLR_N','input','RESET_N'),(7,'PRE_N','input','3V3'),(8,'VCC','power_in','3V3')],'SP7021:SSOP8_TI_DCT0008A',251.46,281.94,[1,2,6,7],[3,4,5,8],'https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf')
-arm=two('SW','DEBUG ARM','3V3','DEBUG_ARM','Button_Switch_SMD:SW_SPST_EVQP7A','EVQP7A01P');passive(sj,arm,109.22,264.16)
-passive(sj,res('10k','DEBUG_ARM','GND'),149.86,292.1,True)
-for i,net in enumerate(['BR_TCK','BR_TMS','BR_TDI','BR_TRST','A926_TDO']):passive(sj,res('100k',net,'GND'),50.8+i*66.04,208.28,True)
-for net,x in [('3V3',355.6),('3V3',416.56),('UART_ADAPTER_3V3',477.52)]:bank(sj,[cap('100n / 16V',net)],x,302.26,net)
-passive(sj,res('10k','3V3','JTAG_DISABLE'),477.52,251.46,True)
-sj.text('U18 Ioff prevents debugger outputs from powering an off target. U19 protects an off bridge.\nRESET_N clears U20, so TDI/TRST cannot override MX2/MX6 during a target reset.\nPress ARM after boot sampling. Each target reset requires rearming. Do not hold ARM during reset.\nUse fixed, initially slow JTAG clock; RTCK is intentionally NC. TRST is distinct from system reset.\nNo claim of a working OpenOCD target configuration or successful debug session until tested.\nTarget TAP selection and A7 SWD access must be verified against applicable Sunplus debug documentation.',20,352,1.27)
+sj=d.sheet('debug_target','A7 SWD and UART isolation','Independent target/bridge supplies. J5 is the ARM926/8051 target TAP for an external probe; no CH347 switching.')
+sj.section('BIDIRECTIONAL SWD + UART SWITCH',20,43)
+bp={1:('NC','no_connect',None),2:('A1','passive','ADAPTER_TX'),3:('A2','passive','ADAPTER_RX'),4:('A3','passive','BR_SWCLK'),5:('A4','passive','BR_SWDIO'),6:('A5','passive',None),7:('A6','passive',None),8:('A7','passive',None),9:('A8','passive',None),10:('GND','power_in','GND'),11:('B8','passive',None),12:('B7','passive',None),13:('B6','passive',None),14:('B5','passive',None),15:('B4','passive','SWDIO'),16:('B3','passive','SWCLK'),17:('B2','passive','UART_TX'),18:('B1','passive','UART_RX'),19:('OE_N','input','DEBUG_DISABLE'),20:('VCC','power_in','UART_ADAPTER_3V3')}
+component(sj,'U5','SN74CB3Q3245PWR',[(n,*v) for n,v in bp.items()],'Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm',134.62,129.54,[2,3,4,5,6,7,8,9,19,20],[18,17,16,15,14,13,12,11,10,1],'https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf',width=55.88)
+add('Q4','BSS138P',[(1,'G','input'),(2,'S','passive'),(3,'D','passive')],{1:'RESET_N',2:'GND',3:'DEBUG_DISABLE'},'Package_TO_SOT_SMD:SOT-23','BSS138P,215','https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf');register();d.mos('Q4');sj.place('Q4',287.02,106.68)
+passive(sj,res('47k','UART_ADAPTER_3V3','DEBUG_DISABLE'),259.08,71.12,True)
+passive(sj,res('1M','RESET_N','GND'),238.76,139.7,True)
+def fixed_passive(s,ref,value,a,b,x,y):
+ add(ref,value,[(1,'1','passive'),(2,'2','passive')],{1:a,2:b},CFP if ref.startswith('C') else RFP);passive(s,ref,x,y,True)
+fixed_passive(sj,'C84','100n / 16V','UART_ADAPTER_3V3','GND',50.8,177.8)
+fixed_passive(sj,'R26','10k','UART_ADAPTER_3V3','GND',35.56,231.14)
+fixed_passive(sj,'R27','100k','UART_ADAPTER_3V3','ADAPTER_TX',111.76,231.14)
+fixed_passive(sj,'R28','100k','IO_3V3','UART_RX',187.96,231.14)
+sj.text('U5 Ioff isolates an unpowered bridge. Q4 enables only after supervised RESET_N rises.\nUART/SWD disconnect during reset; onboard SWD connect-under-reset is unavailable.\nSWDIO is bidirectional. OE pulls high with 47k; reset gate has a 1M discharge path.\nFirst article: measure leakage and edges in all plug/unplug orders and during rail ramps.',20,270,1.27)
+sj.section('OPEN-DRAIN SYSTEM RESET',360,43)
+component(sj,'U6','SN74LVC1G07DBVR',[(1,'NC','no_connect',None),(2,'A','input','BR_SRST'),(3,'GND','power_in','GND'),(4,'Y','open_collector','RESET_N'),(5,'VCC','power_in','UART_ADAPTER_3V3')],'Package_TO_SOT_SMD:SOT-23-5',436.88,99.06,[2,5,3],[4,1],'https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf')
+passive(sj,res('10k','UART_ADAPTER_3V3','BR_SRST'),386.08,68.58,True)
+fixed_passive(sj,'C86','100n / 16V','UART_ADAPTER_3V3','GND',381,129.54)
+sj.section('ARM926 / 8051: EXTERNAL PROBE SERVICE PADS',350,203)
+jp={1:'IO_3V3',2:'GND',3:'A926_TCK',4:'A926_TMS',5:'BOOT_MX2',6:'A926_TDO',7:'BOOT_MX6',8:'RESET_N'}
+jn={1:'VTREF_ONLY',2:'GND',3:'TCK',4:'TMS',5:'TDI / MX2',6:'TDO',7:'TRST / MX6',8:'SYS_RESET_N'}
+add('J5','ARM926 JTAG SERVICE',[(n,jn[n],'passive') for n in jp],jp,'SP7021:ServicePads_2x04_P1.27mm',note='Bare target pads for external probe, NOT wired to CH347. TDI/TRST share boot straps: probe must remain high-Z through every reset and power-off; connect/enable after sampling. VTref sense only. Fixed TCK, no RTCK.')
+box(sj,'J5',495.3,256.54,left=[3,4,6,5,7,8,1,2],right=[],width=55.88)
+soc(sj,[104,106,107],363.22,248.92,width=38.1,right={106:-10.16,107:-5.08,104:0})
+for sp,jp in [(106,3),(107,4),(104,6)]:connect(sj,'U1',sp,'J5',jp)
+# SWD passive defaults when the bridge is absent; normal SWD turnaround remains bidirectional.
+passive(sj,res('100k','SWCLK','GND'),73.66,335.28,True)
+passive(sj,res('100k','IO_3V3','SWDIO'),177.8,335.28,True)
+sj.text('GPIO3 pin9 drives open-drain RESET through U6; Ioff releases it with bridge off.\nCH347 pin8/TDI/TDO are unused. J5 is target JTAG, independent of CH347 SWD.\nJ5 TDI/TRST share MX2/MX6: external probe must be high-Z during every reset.\nNo automatic strap isolation; enable J5 probe only after boot sampling. No tested attach claim.',318,332,1.27)
+
+# Keep the enable transistor and reset input pull-up readable as connected circuits.
+sj.wire('UART_ADAPTER_3V3',sj.pin('U5',20),(50.8,sj.pin('U5',20)[1]),sj.pin('C84',1))
+sj.wire('DEBUG_DISABLE',sj.pin('U5',19),(91.44,sj.pin('U5',19)[1]),(91.44,193.04),(320.04,193.04),(320.04,86.36),(289.56,86.36),sj.pin('Q4',3))
+sj.wire('DEBUG_DISABLE',sj.pin('R47',2),(259.08,86.36),(289.56,86.36))
+sj.wire('RESET_N',sj.pin('Q4',1),(238.76,106.68),sj.pin('R48',1))
+sj.wire('BR_SRST',sj.pin('R49',2),(386.08,sj.pin('U6',2)[1]),sj.pin('U6',2))
+sj.wire('UART_ADAPTER_3V3',sj.pin('U6',5),(396.24,sj.pin('U6',5)[1]),(396.24,114.3),(381,114.3),sj.pin('C86',1))

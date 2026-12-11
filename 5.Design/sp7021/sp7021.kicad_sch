@@ -6,7 +6,7 @@
   (title_block
     (title "Power entry and conversion")
     (date "2026-12-11")
-    (rev "A1")
+    (rev "A2")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:J1"
@@ -2698,8 +2698,8 @@
                 (size 1.016 1.016))))))
       (symbol "U1_22_0"
         (rectangle
-          (start -19.05 10.16)
-          (end 19.05 -10.16)
+          (start -22.86 10.16)
+          (end 22.86 -10.16)
           (stroke
             (width 0.254)
             (type default))
@@ -2707,7 +2707,7 @@
             (type none))))
       (symbol "U1_22_1"
         (pin output line
-          (at 24.13 2.54 180)
+          (at 27.94 2.54 180)
           (length 5.08)
           (name "UA0_TX"
             (effects
@@ -2718,7 +2718,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 24.13 -2.54 180)
+          (at 27.94 -2.54 180)
           (length 5.08)
           (name "UA0_RX"
             (effects
@@ -3320,38 +3320,16 @@
                 (size 1.016 1.016))))))
       (symbol "U1_27_0"
         (rectangle
-          (start -26.67 15.24)
-          (end 26.67 -15.24)
+          (start -19.05 12.7)
+          (end 19.05 -12.7)
           (stroke
             (width 0.254)
             (type default))
           (fill
             (type none))))
       (symbol "U1_27_1"
-        (pin output line
-          (at 31.75 7.62 180)
-          (length 5.08)
-          (name "JTAG_TDO_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "104"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin output line
-          (at 31.75 2.54 180)
-          (length 5.08)
-          (name "JTAG_RTCK_A926"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "105"
-            (effects
-              (font
-                (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -2.54 180)
+          (at 24.13 10.16 180)
           (length 5.08)
           (name "JTAG_TCK_A926"
             (effects
@@ -3362,13 +3340,24 @@
               (font
                 (size 1.016 1.016)))))
         (pin input line
-          (at 31.75 -7.62 180)
+          (at 24.13 5.08 180)
           (length 5.08)
           (name "JTAG_TMS_A926"
             (effects
               (font
                 (size 1.27 1.27))))
           (number "107"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin output line
+          (at 24.13 -0 180)
+          (length 5.08)
+          (name "JTAG_TDO_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "104"
             (effects
               (font
                 (size 1.016 1.016))))))
@@ -3865,8 +3854,19 @@
             (effects
               (font
                 (size 1.016 1.016)))))
-        (pin bidirectional line
+        (pin output line
           (at 36.83 -7.62 180)
+          (length 5.08)
+          (name "JTAG_RTCK_A926"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "105"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "MIPI_D3N"
             (effects
@@ -3877,7 +3877,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "MIPI_D3P"
             (effects
@@ -3888,7 +3888,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "MIPI_D1N"
             (effects
@@ -3899,7 +3899,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "MIPI_D1P"
             (effects
@@ -3908,9 +3908,19 @@
           (number "146"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_30_0"
+        (rectangle
+          (start -31.75 25.4)
+          (end 31.75 -25.4)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_30_1"
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at -36.83 17.78 0)
           (length 5.08)
           (name "MIPI_SN"
             (effects
@@ -3919,19 +3929,9 @@
           (number "147"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_30_0"
-        (rectangle
-          (start -31.75 22.86)
-          (end 31.75 -22.86)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_30_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 15.24 0)
+          (at -36.83 12.7 0)
           (length 5.08)
           (name "MIPI_SP"
             (effects
@@ -3942,7 +3942,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 10.16 0)
+          (at -36.83 7.62 0)
           (length 5.08)
           (name "MIPI_D0N"
             (effects
@@ -3953,7 +3953,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 5.08 0)
+          (at -36.83 2.54 0)
           (length 5.08)
           (name "MIPI_D0P"
             (effects
@@ -3964,7 +3964,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -0 0)
+          (at -36.83 -2.54 0)
           (length 5.08)
           (name "MIPI_D2N"
             (effects
@@ -3975,7 +3975,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -5.08 0)
+          (at -36.83 -7.62 0)
           (length 5.08)
           (name "MIPI_D2P"
             (effects
@@ -3986,7 +3986,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -10.16 0)
+          (at -36.83 -12.7 0)
           (length 5.08)
           (name "GPIO_P0_01"
             (effects
@@ -3997,7 +3997,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -15.24 0)
+          (at -36.83 -17.78 0)
           (length 5.08)
           (name "GPIO_P0_02"
             (effects
@@ -5735,13 +5735,13 @@
         (bold yes))
       (justify left top))
     (uuid 52a4191a-7d04-5236-a49c-387d1e3b08d3))
-  (text "A1 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication"
+  (text "A2 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication"
     (at 15.24 22.86 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left top))
-    (uuid d3662758-8a3a-5049-93e8-ceed64a09b53))
+    (uuid 027eda5f-9b43-5821-ad82-b44f71560089))
   (text "1. INPUT: REGULATED 5 V / 3 A SUPPLY"
     (at 20 42 0)
     (effects
@@ -6012,7 +6012,7 @@
     (lib_id "SP7021:TP1")
     (at 185.42 69.85 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 0903313e-1c64-50e0-853c-a81cc8b95197)
@@ -6034,7 +6034,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 185.42 69.85 0)
       (effects
         (font
@@ -6505,7 +6505,7 @@
     (lib_id "SP7021:TP2")
     (at 464.82 86.36 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid 5df59fc3-d20f-59b0-9cc1-eb833bd3fc3a)
@@ -6527,7 +6527,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 464.82 86.36 0)
       (effects
         (font
@@ -7097,7 +7097,7 @@
     (lib_id "SP7021:TP3")
     (at 233.68 208.28 0)
     (unit 1)
-    (in_bom yes)
+    (in_bom no)
     (on_board yes)
     (dnp no)
     (uuid eb5645ca-29fa-5c22-965c-13a22a4632ee)
@@ -7119,7 +7119,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+    (property "Footprint" "SP7021:TestPoint_D1.5_Bare"
       (at 233.68 208.28 0)
       (effects
         (font
@@ -11130,7 +11130,7 @@
     (fill
       (color 0 0 0 0))
     (uuid 87678c48-01a4-5c9f-8983-5a6d55d93f36)
-    (property "Sheetname" "USB debug bridge and console"
+    (property "Sheetname" "CH347F USB debug and UART0"
       (at 22.86 370.84 0)
       (effects
         (font
@@ -11155,7 +11155,7 @@
     (fill
       (color 0 0 0 0))
     (uuid 8afe0905-aa12-5660-806f-320504c1e507)
-    (property "Sheetname" "Debug isolation and boot-strap protection"
+    (property "Sheetname" "A7 SWD and UART isolation"
       (at 139.7 370.84 0)
       (effects
         (font

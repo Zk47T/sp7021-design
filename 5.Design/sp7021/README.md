@@ -1,4 +1,4 @@
-# SP7021 compact A1 engineering candidate
+# SP7021 compact A2 engineering candidate
 
 The corrected native project is **90 x 50 mm, four layers, two-sided assembly**.
 It implements the owner's HDMI / microSD / three USB-C / BPI-F2S header arrangement.
@@ -20,7 +20,7 @@ are project-local. Model envelopes are identified in `review/model-manifest.json
 - [Schematic PDF, 10 A2 sheets](review/sp7021-schematic.pdf)
 - [Top](review/placement-top.png), [bottom](review/placement-bottom.png), [perspective](review/placement-isometric.png)
 - [Native top pad/courtyard drawing](review/placement-top-pads.pdf), [bottom drawing](review/placement-bottom-pads.pdf)
-- [Assembly / header / test-point map](review/assembly-map.pdf), [placement coordinates](review/placement.csv), [BOM](review/bom.csv)
+- [Assembly / header / test-point map](review/assembly-map.pdf), [placement coordinates](review/placement.csv), [fitted BOM](review/fitted-bom.csv), [full reference inventory](review/bom.csv)
 - [ERC](review/erc.rpt), [schematic assertions](review/verification.json), [compact pin/package/distance checks](review/compact-verification.json)
 - [Native placement DRC and parity](review/placement-drc.json), [artifact hashes](review/artifact-sha256.json)
 
@@ -29,25 +29,33 @@ are project-local. Model envelopes are identified in `review/model-manifest.json
 | Connection | Function |
 |---|---|
 | J1, left USB-C | Dedicated regulated 5 V power; no USB data |
-| J3, middle USB-C | Independently powered CH347T JTAG + UART1 bridge |
+| J3, middle USB-C | Independently powered CH347F A7 SWD + UART0 bridge |
 | J4, right USB-C | SoC USB0 dual role, TUSB320 CC detection and switched host VBUS |
 | J2, left short edge | Removable microSD, default boot medium |
 | J8, right short edge | HDMI Type A, with level translation and protection |
 | J9, upper long edge | Single 2x20 header, actual BPI-F2S V3 J45 pin assignment |
-| J7 | External A7 SWD, target voltage reference, reset and ground |
-| SW1 / SW2 | Target reset / explicitly arm JTAG after reset |
-| J5 / J6 | Boot service shunts; leave both open for SD; J6 alone selects USB host boot |
+| J7 | Bare A7 SWD service pads; remove R44/R45 before attaching an external probe |
+| SW1 / SW2 | Edge-accessible RESET / USB BOOT buttons |
+| J5 | Bare ARM926/8051 target JTAG pads for an external probe; no onboard switching |
 
-Do not fit both boot shunts: the resulting eMMC mode is not implemented. USB host
-boot from recovery media is distinct from a proven PC device-flashing procedure.
-USB role firmware and recovery tools still require validation on this board.
+SD is the fitted default. Hold BOOT while pressing/releasing RESET to select
+USB mass-storage boot/ISP; release BOOT after strap sampling. This is not a proven
+PC-side USB device flashing protocol. No eMMC selector or DEBUG ARM button remains.
 
-The **CH347T is not CH347F**: mode 3 provides JTAG and UART1, not the CH347F SWD
-feature. Onboard JTAG targets the ARM926/8051 TAP. The Cortex-A7 uses separate J7
-SWD. No tested OpenOCD target configuration or successful debug attach is claimed.
-U18/U19 isolate independently powered target/bridge domains. Reset clears U20,
-keeping the JTAG outputs off the shared boot straps until SW2 is pressed after
-reset release. Do not hold ARM through reset.
+U17 is now **CH347F QFN28**, visible on the front beside J3. UART0 connects to the
+SoC boot console; TCK/TMS act as A7 SWCLK/SWDIO. U5 is a bidirectional bus switch,
+so SWD turnaround does not need a direction signal. U6 provides open-drain system
+reset from CH347 GPIO3. The supervised RESET_N gates U5: UART/SWD connect after
+reset releases. Onboard connect-under-reset is unavailable; J7 permits an external
+probe after removing R44/R45. Bridge and target supplies remain separate; the isolation
+and reset paths have power-off specifications, but rail-ramp behavior still needs
+qualification. No successful hardware debug attach is claimed.
+
+J5 is **the SP7021 ARM926/8051 TAP**, not CH347 JTAG output. External-probe TDI and
+TRST share boot straps MX2/MX6: keep the probe high-impedance through every reset
+and while target power is off; enable only after strap sampling. No automatic
+strap isolation is fitted. VTref on J5/J7 is sense only. Remove R44/R45 when using
+an external A7 SWD probe on J7 to prevent two drivers sharing SWCLK/SWDIO.
 
 The [BPI map](review/compact-redesign/bpi-f2s-header.csv) preserves all 40 physical
 positions and 28 GPIO package pins. I2C0 has fitted 4.7k pull-ups. Header UART pins
@@ -57,10 +65,24 @@ archived examples run unchanged. GPIO is 3.3 V, not Raspberry Pi HAT compatibili
 
 ## Hand assembly
 
-Actual footprint audit: **141 x 0603, 27 x 0805 and 5 x 1206**, plus four larger
-power inductors and one electrolytic. There are **no 0402 passives**. The 248 board
-footprints comprise 244 schematic parts and four mounting holes: 108 front and
-140 back. The counted front total includes the four holes and test points.
+The [component audit](review/component-audit.json) separates **204 fitted parts**
+from **24 bare rail/ground test pads, two bare service-pad groups and four holes**.
+This is 12 fewer soldered parts than A1 (216). Required supply decoupling was retained.
+There are 230 schematic references and 234 PCB footprints in total.
+
+| Function | Fitted parts |
+|---|---:|
+| SoC, converters, power filters and decoupling | 102 |
+| Clocks, reset, boot and DDR references | 27 |
+| microSD boot | 13 |
+| CH347F SWD/UART, power and isolation | 29 |
+| USB OTG role control, VBUS switching and protection | 22 |
+| HDMI | 5 |
+| BPI header and I2C pulls | 3 |
+| Dedicated power USB-C and CC pulls | 3 |
+
+Actual R/C/L packages: **134 x 0603, 27 x 0805, 5 x 1206**, four larger power
+inductors and one electrolytic. **No 0402**. Both sides carry 0603 components.
 
 0603 means imperial 1.6 x 0.8 mm. Larger capacitors preserve practical capacitance
 and voltage margin; they are not smaller 0402 substitutions. Copper spacing is
@@ -69,12 +91,11 @@ are 0.60/0.30 mm. No via-in-pad, including the SoC EP. References are on the
 component side, at least 0.8 mm high, and have zero native silk DRC findings.
 
 This is not an iron-only board. U1 has 0.4 mm pitch and an underside EP; U12 is a
-1.6 mm X2QFN CC controller. Both require a suitable paste/hot-air or reflow process.
-They are explicit assembly exceptions. U20 was enlarged to a 0.65 mm-pitch DCT
-package. Bottom components are kept out from beneath the SoC exposed-pad area;
+1.6 mm X2QFN CC controller; U17 is the requested CH347F QFN28. These require a
+suitable paste/hot-air or reflow process and are explicit assembly exceptions. Bottom components are kept out from beneath both the SoC and CH347F exposed-pad areas;
 through-hole connector joints retain access on the opposite side. Full pin and
-rail names are in the assembly map; final board silk still needs those service
-legends reviewed alongside routing. No machine-placement fiducial approval is claimed.
+rail names are in the assembly map; rail names are now printed beside an orderly front test-pad bank. Full service-pad
+pin names are in the assembly map. No machine-placement fiducial approval is claimed.
 
 ## Power and boot basis
 
@@ -97,10 +118,12 @@ that a source advertises 3 A. J1 currently requires a qualified regulated 5 V / 
 supply; USB-C power-entry compliance has not been established. U7 TPS2552 uses
 43.2k for a modeled approximately 0.54–0.68 A current-limit range, preserving
 margin for a 500 mA USB2 host load. Opposed PMOS devices disconnect the 150 uF host
-bulk in sink mode; 1k bleeds receptacle VBUS. Role transitions, unpowered attach,
+bulk in sink mode; 1k bleeds receptacle VBUS. C90 is now 2.2 uF nominal, correcting
+the former 0.1 uF below TI's UFP minimum. Its selected MPN must deliver 1–10 uF
+effective capacitance at 5 V; qualification is still open. Role transitions, unpowered attach,
 reverse transients and residual capacitance still need qualification.
 
-Y1 is 27 MHz, Y2 32.768 kHz and Y3 8 MHz for CH347T. Their load values are explicit
+Y1 is 27 MHz, Y2 32.768 kHz and Y3 8 MHz for CH347F. Their load values are explicit
 starting choices tied to the selected crystals, not measured startup/drive proof.
 The reset supervisor watches AO_3V3; it does not monitor every rail.
 
@@ -125,9 +148,11 @@ and routing gates close, use a current-limited supply and record measured result
    a successful USB enumeration alone is not a recovery test.
 7. Confirm HDMI 5 V/HPD/DDC behavior and a supported display mode. Check actual
    differential routing/return planes and signal integrity before compliance claims.
-8. Verify JTAG is disabled during every target reset. Then arm after sampling and
-   test the documented ARM926/8051 TAP configuration at a slow clock. Test A7 SWD
-   separately with an appropriate probe; record tool/config versions and ID results.
+8. Confirm CH347F UART0 and A7 SWD coexistence, bidirectional turnaround and
+   GPIO3 open-drain reset at a slow SWD clock. Record OpenOCD build/config and
+   actual debug IDs. Separately test external JTAG via J5 only after sampling,
+   with probe outputs high-impedance during target reset/off. Verify that attaching
+   the external probe does not change boot mode. Never use two A7 SWD drivers.
 9. Run the mapped BPI I2C, SPI and PWM examples individually with the correct mux
    profile. Perform 20 cold starts, 20 resets and a one-hour RAM/CPU/SD load run.
 
@@ -144,8 +169,9 @@ export the netlist/ERC/PDF before `verify.py`. `compact_place.py --output DIR`
 creates a separate unrouted candidate and refuses the active project directory.
 `compact_labels.py --board-dir DIR` labels that candidate;
 `compact_verify.py --board-dir DIR` compares its actual PCB pins and geometry.
+`component_audit.py` separates fitted parts from bare pads and writes the fitted BOM.
 `assembly_map.py` regenerates the current assembly document.
 
-Legacy A0 placement scripts are disabled to prevent accidental replacement of A1.
-Old reports in `review/history-a0/` are historical evidence only. No other board
+Legacy A0 placement scripts are disabled to prevent accidental replacement of the compact board.
+Old reports in `review/history-a0/` and `review/history-a1/` are historical evidence only. No other board
 project, vendor repository or home-directory Git boundary was modified.

@@ -1,109 +1,129 @@
-# Compact A1 engineering review — routing approval HOLD
+# Compact A2 engineering review — routing HOLD
 
-This review describes the active 90 x 50 mm two-sided board, not historical A0.
-The owner's IF / 512 MB identification is the design target. Full package marking
-and revision remain unobserved. The corrected native schematic and placement are
-implemented and inspectable, but are not declared electrically or route ready.
+A2 implements CH347F A7 SWD + UART0, separate ARM926/8051 target JTAG service
+pads, and two side-push buttons at the board edge. It supersedes A1's CH347T,
+ARM latch and boot-selector headers. The board stays 90 x 50 mm, four layers,
+HDMI east / microSD west / BPI 2x20 north / three USB-C south, assembled on both sides.
+The owner's IF / 512 MB identification remains a target, not an inspected silicon revision.
 
-## Checks actually completed
+## Completed checks
 
-- Ten A2 schematic pages exported and visually inspected, including the final
-  local PMOS source/gate wiring. Native ERC: 0 errors, 0 warnings. Existing ignored
-  categories are single-use global labels, four-way junctions, SPICE models and
-  footprint filters. No new suppression was added to make the redesign pass.
-- Native component-pin/net/value/footprint/MPN equivalence passes. All 177 SoC
-  package pads are covered. Footprint pad coverage passes for 244 schematic parts.
-- 37 independent legacy critical-SoC assertions plus 281 compact-interface/header
-  assertions pass. The latter include USB-C duplicates, CC/ID/current-limit pins,
-  PMOS source/drain/gate polarity, HDMI protector and connector order, CH347T mode3,
-  JTAG isolation and all BPI header positions/package GPIOs.
-- Native PCB DRC: 0 placement/silkscreen violations and 0 schematic-parity issues.
-  The DRC report stops at 499 unconnected items; the native connectivity API reports
-  **647 unrouted connections**. There are 0 tracks, 0 vias and no copper pours.
-  A no-via-in-pad check is therefore vacuous, not a routed acceptance result.
-- Actual R/C/L package census: 141 x 0603, 27 x 0805, 5 x 1206, four power inductors
-  and one electrolytic. No 0402. All component references are visible on their own
-  side at 0.8 mm height / 0.13 mm stroke; no failed label placements remain.
-- Both populated sides and the native pad/courtyard drawings were reviewed. The
-  pin/test-point mapping is supplied separately in assembly-map.pdf. Final service
-  pin/rail legends on the board remain a routing-stage task; refs alone are not
-  claimed as complete field-service silk.
+- Native ERC: zero errors/warnings. Same ignored categories as A1; no new suppression.
+- Every native component pin, net, NC, value, footprint and MPN compared to the
+  generator record. All 177 SoC pads and CH347F pins 1–28 plus EP29 covered.
+- 37 independently transcribed critical SoC assertions plus 323 interface/header
+  assertions. CH347F mapping is checked separately from the former CH347T mapping.
+- Placement DRC: zero violations; schematic parity: zero issues. All component
+  reference labels placed; all rail-bank and functional legends placed.
+- 615 native unrouted connections, zero tracks/vias/pours. DRC's unconnected list
+  caps at 499; that is not the true remaining count. No routed acceptance is claimed.
+- Ten A2 PDF pages retained. Changed boot/interface/debug/unused pages and both
+  board sides inspected after export; local boot, crystal, reset and bypass loops
+  are drawn as real wires. Unchanged pages retain their prior inspected geometry.
+- Native pad/courtyard PDFs and four-page assembly/service/rail map refreshed.
 
-## Placement evidence
+## Actual assembly count
 
-U1 rotation puts GPIO north, SD west, HDMI east and USB/clocks south. The physical
-2x20 header assignment is fixed to BPI-F2S, not reassigned for routing convenience.
-Three USB-C receptacles share the south edge. HDMI and microSD open outward from
-the short edges. Opposite-side pads around through-hole joints retain access.
-U1's underside EP region is clear of bottom components. Default vias are 0.60/0.30;
-no via may enter the EP or another pad, including same-net copper.
+204 fitted components, down from 216 at A1 commit `595bc12`. Separately: 24 bare rail/
+ground test lands, two bare service-pad groups and four board-only mounting holes.
+There are 230 schematic references / 234 PCB footprints; bare pads are explicitly
+excluded from native assembly BOM/position output and marked in the CSV.
+`component-audit.json` provides a disjoint reference-by-reference category census.
 
-Measured straight pad-to-pad distances, not routed lengths:
-
-| Connection | mm |
+| Function | Fitted parts |
 |---|---:|
-| U2.3 to C7.1 | 1.787 |
-| U2.4 to C7.2 | 1.787 |
-| U3.3 to C12.1 | 1.787 |
-| U3.4 to C12.2 | 1.787 |
-| U1.60 to L5.1 | 2.775 |
-| U1.168 to L6.1 | 2.775 |
-| U1.59 to C14.1 | 2.025 |
-| U1.167 to C16.1 | 2.822 |
-| U16.1 to C96.1 | 1.975 |
-| U16.5 to C97.1 | 2.373 |
+| SoC, converters, power filtering and decoupling | 102 |
+| Clocks, reset, boot and DDR references | 27 |
+| microSD boot interface | 13 |
+| HDMI output | 5 |
+| BPI GPIO header and I2C pulls | 3 |
+| Dedicated power USB-C and CC pulls | 3 |
+| USB OTG roles, VBUS switching and protection | 22 |
+| CH347F SWD/UART, power and isolation | 29 |
 
-31 pin-owned SoC bypass capacitors are assigned explicitly; the longest current
-straight distance is 4.015 mm. These positions still require short individual
-power/ground branches and off-pad vias after routing. The dense DDR supply bank
-must not be judged by a generic nearest-capacitor heuristic. The external buck
-VIN/GND bypasses were moved to the actual adjacent pins; switch/feedback routing
-must preserve that geometry. Y2 is on the back to keep the top USB corridor clear.
+The retained 16 filtered SoC domains have 16 bulk capacitors and 31 per-pin 100 nF
+bypasses. The vendor V3/BPI power sheet also uses the two internal-converter input
+filters and converter input/output networks. Dropping these to resemble a sparse
+illustration would need new electrical evidence; they are not decorative parts.
+USB DRP additionally needs switched host bulk: TI TUSB320 Table 8-2 specifies at
+least 120 uF for DFP and 1–10 uF for UFP. C90 is corrected from 0.1 uF to 2.2 uF nominal;
+its effective 5 V capacitance still needs a selected, qualified MPN.
 
-Board-specific assembly/clearance exceptions:
+R/C/L census: 134 x 0603, 27 x 0805, 5 x 1206, four larger inductors and one electrolytic.
+No 0402. The rest are semiconductor packages, connectors, crystals and switches.
+Both sides carry 0603 parts. Only U1 EP-LQFP, U12 X2QFN and requested U17 CH347F
+QFN are explicit paste/hot-air assembly exceptions.
 
-- U1's fixed 0.4 mm pitch / 0.23 mm pads leave 0.17 mm pad-to-pad gaps. The custom
-  rule permits only U1 pad-to-pad pairs at 0.17 mm; general clearance remains 0.2 mm.
-  This does not authorize a broad fine-pitch routing exception.
-- U1 exposed-pad soldering and U12 1.6 mm X2QFN require hot-air/reflow. U20 uses
-  the larger 0.65 mm-pitch DCT package. No small-passive exception is used.
-- The USB-C footprint is a documented project variant of the KiCad HRO footprint:
-  original pad/drill/courtyard geometry, with only overhanging front silk trimmed
-  at local y=2.9 mm. Supplier STEP provenance is retained in its filename.
-- U1, inductors, fuse, U12 and U20 have generic or dimensioned preview envelopes.
-  Models support visual review but do not replace manufacturer land-pattern checks.
+## Debug behavior and limits
 
-## Functional review
+CH347F VCC pin 21 and VIO pin 6 use independently USB-powered local 3.3 V. UART0 TX19/RX22
+serves SoC RX99/TX98; RXD0 is the FT input in WCH's table. DTR0/RTS0 power-on straps
+are NC. USB pins 27/28 have no added series resistors. TCK23/TMS26 feed A7 SWCLK102/
+SWDIO103 through removable 33 R links and the bidirectional U5 switch. C98/C101
+belong to VCC/VIO respectively. The standard QFN footprint's EP29 maps to WCH
+exposed GND0; package page 12 verifies 4 x 4 mm, 0.4 mm pitch, 2.7 mm nominal EP.
 
-The SoC supply and SD-boot topology follows the local Sunplus V3 and BPI-F2S V3
-primary schematics. These are actual vendor board references; the available BPI
-DXFs do not expose complete copper, so their power/return routing was not claimed
-as verified. The owner's CH347 work was consulted for assembly/routing technique
-and WCH sources, without modifying that separate project or treating its unbuilt
-revision as tested hardware.
+U5 SN74CB3Q3245 has Ioff and defaults disabled via R47 = 47 kOhm. Q4 BSS138P has a 1.5 V maximum threshold at 250 uA and is driven by
+supervised RESET_N, not a raw rising rail; R48 = 1 MOhm discharges its gate. Thus the
+onboard UART/SWD path enables only after reset release and disconnects during
+reset. **Onboard SWD connect-under-reset is unavailable.** An external A7 probe
+can use J7 with R44/R45 removed. U6 SN74LVC1G07 provides open-drain reset from
+CH347 GPIO3/pin9, with pull-up R49. There is no reset push-pull contention.
+Ioff at zero supply is not a guarantee for every partial-voltage ramp: bridge/target
+ramp order, leakage, reset and SWD turnaround must still be qualified.
 
-J1 main power, J3 debug VBUS and J4 OTG VBUS are separate native nets. U7 TPS2552 is
-active-low, driven by TUSB320 ID. Its ILIM resistor changed from 49.9k to 43.2k:
-the former can limit below 500 mA, while the manufacturer's equations including
-1% resistor tolerance give **544 / 605 / 673 mA minimum / nominal / maximum** for
-43.2k. U13 and Q3 turn on the opposed-source PMOS bulk switch only in source mode.
-The receptacle-side 1k bleed draws 5 mA at 5 V. Off-state paths and switching
-transients still need qualification; TPS2552 reverse-voltage response is delayed,
-not an ideal instantaneous blocking diode.
+J5 is the ARM926/8051 TARGET TAP for an external probe; it is not a CH347 output
+header. TDI/TRST are the shared MX2/MX6 straps. External probe outputs must remain
+high-Z throughout every reset and power-off; enable only after boot sampling.
+No onboard mux, ARM latch, automatic strap isolation or adaptive RTCK is fitted.
+The service pad map identifies VTref as sense-only. Start with short leads and a
+slow clock; J5 has one ground pad, so no long/high-speed ribbon claim is made.
+A CH347 driver existing upstream is not proof of a working A7 target configuration.
 
-TPD12S016PWR supplies HDMI DDC translation, pulls, HPD conditioning, TMDS ESD and
-current-limited HDMI 5 V. Its PW package pin order was checked independently; CEC_A
-is unused. This part is currently NRND and needs procurement confirmation or a
-reviewed replacement. The stock Amphenol footprint names the exact selected MPN;
-its linked manufacturer drawing returned HTTP 403 in this pass, so its detailed
-mechanical match is not claimed independently closed.
+## Placement and mechanical evidence
 
-CH347T mode3 provides JTAG plus UART1; it does not provide CH347F's SWD capability.
-U18 is specifically Nexperia 74LVC125APW,118 with specified Ioff, not a casual
-substitution by a similar number lacking that specification. U19 isolates TDO in
-the other power direction. Reset clears U20 so TDI/TRST cannot drive the boot
-straps until DEBUG ARM is pressed afterward. This circuit still needs an actual
-TAP configuration, pinmux review and power/reset sequencing test. A7 SWD is J7.
+U17 is visible beside J3; its support and isolation parts are grouped underneath.
+External buck cells remain together on the back. SoC bypasses stay owned by their
+supply pins, and filtered bulk/bead pairs stay near the relevant pin banks. The
+front rail lands are a reserved two-row bank rather than scattered large pads.
+I2C pulls are together on the back; no component is placed in the rail-label bank.
+
+SW1 RESET and SW2 BOOT are at y = 48.2 mm. Their actuator fronts reach y = 50.3 mm,
+0.3 mm beyond the 50 mm outline; solder lands retain 0.555 mm copper-to-edge clearance.
+The stock footprints are unchanged. The actuator/courtyard overhang is intentional,
+not permission for copper to violate the board edge. Do not put panel tabs or an
+enclosure wall across either actuator. Board and plug envelope drawings still
+require physical first-article fit checks.
+
+Measured straight pad distances (not routed loop lengths):
+
+| From | To | mm |
+|---|---|---:|
+| U2.3 | C7.1 | 1.787 |
+| U2.4 | C7.2 | 1.787 |
+| U3.3 | C12.1 | 1.787 |
+| U3.4 | C12.2 | 1.787 |
+| U1.60 | L5.1 | 2.775 |
+| U1.168 | L6.1 | 2.775 |
+| U1.59 | C14.1 | 2.025 |
+| U1.167 | C16.1 | 2.822 |
+| U16.1 | C96.1 | 2.373 |
+| U16.5 | C97.1 | 2.444 |
+| U17.21 | C98.1 | 2.52 |
+| U17.6 | C101.1 | 3.06 |
+| U17.1 | Y3.1 | 3.04 |
+| U17.2 | Y3.3 | 3.7 |
+| U5.20 | C84.1 | 2.287 |
+| U6.5 | C86.1 | 2.4 |
+
+The longest of 31 assigned SoC bypass distances is 4.189 mm. This remains a routing constraint, not proof of adequate decoupling.
+
+General copper spacing 0.2 mm; U1 fixed-pad-only 0.17 mm exception unchanged. Default
+vias 0.60/0.30 mm. No via-in-pad anywhere, including both EPs; separate bottom
+assembly-access and all-layer no-via keepouts cover U1/U17. Off-pad return paths
+and thermal spreading remain unrouted work. Functional labels are 0.8 mm or larger,
+on the relevant side. Rail names replace TP numbers on silk; the assembly map
+records both. Generic preview envelopes are declared in model-manifest.json.
 
 ## Remaining approval gates
 
@@ -120,42 +140,26 @@ approve an unfinished board. No routing or quotation ZIP is represented as ready
 A first-article test cannot happen before fabrication; CAD approval must instead
 use a defensible design basis and explicitly retain prototype verification items.
 
-## Independent review disposition
+## Automated secondary review
 
-`independent-review.json` is the fresh kicad-happy full analysis of this board:
-147 unrouted-net findings are real and expected; they remain routing work.
-Two fiducial findings apply to automated assembly, while this candidate targets
-hand assembly. Panel/local fiducials must be reconsidered if PCBA is ordered.
-The U1 keepout finding is a heuristic false positive: EP177_NO_VIAS prohibits vias,
-not the U1 footprint; the separate bottom keepout prohibits bottom footprints.
-Two mixed-passive-orientation notes reflect functional placement. No global
-rotation normalization is justified. The thermal-via finding is real design work:
-the owner forbids via-in-pad, so an alternative must be designed and qualified.
-The generic test-point percentage includes high-speed/data nets that should not
-receive stubs; accessible power/reset points are checked by the assembly map.
+Fresh kicad-happy analysis has 162 findings: 143 unrouted-net findings, 10 generic
+edge proximity, two fiducial, two keepout heuristics, two orientation notes, two
+thermal-via findings and one test-coverage note. Native DRC still has zero violations.
+The keepout heuristic wrongly treats each no-via area as prohibiting the owning
+footprint; bottom assembly keepouts are separate. Fiducials must be revisited for
+machine assembly. Orientation is chosen by electrical function. Thermal findings
+remain real work under the no-via-in-pad requirement. High-speed signal nets should
+not receive test stubs merely to increase a generic coverage percentage.
 
-Generic board-edge findings, retained for review rather than suppressed:
-- C87 is 0.82mm from board edge
-- H2 is 0.55mm from board edge (edge-mount footprint — by-design at board edge)
-- H4 is 0.55mm from board edge (edge-mount footprint — by-design at board edge)
-- J1 is -0.65mm from board edge
-- J2 is 0.18mm from board edge (edge-mount footprint — by-design at board edge)
-- J3 is -0.65mm from board edge
-- J4 is -0.65mm from board edge
-- J7 is 0.03mm from board edge
-- J8 is -1.0mm from board edge
-- J9 is 0.88mm from board edge
+The edge findings cover H2/H4, J1/J2/J3/J4/J8/J9 and SW1/SW2. Connector openings and
+switch actuators deliberately reach the edges; native copper clearance passes.
+Depaneling/handling still requires suitable tabs and mechanical protection.
 
-Native edge/copper/courtyard rules pass. Connectors deliberately meet the edge;
-near-edge passives remain a depaneling/handling review item. Use routed-outline
-panel tabs away from components, not an unchecked score line through this border.
-
-The EMC analyzer reports five findings. Missing planes/return data/stitching are
-expected because the board is unrouted. Its two unnamed ground-domain result is
-not proof of physical ground separation, and its cavity score is generic geometry,
-not simulated or measured emissions. The numeric EMC score is not acceptance
-or compliance evidence. Re-run both analyzers on the routed and poured board and
-compare finding IDs, not just totals.
+EMC analysis has six findings: missing planes/return evidence/stitching, a heuristic
+two-unnamed-domain result, J5 ground-return caution and generic cavity estimates.
+The secondary tools ran deterministically with their LLM review disabled.
+Their hardcoded platform field is tool metadata, not evidence of a separate agent review.
+The numeric score is not EMC acceptance. No claim of simulated/measured compliance.
 
 ## Primary sources
 
@@ -166,8 +170,11 @@ compare finding IDs, not just totals.
 - [TI TUSB320](https://www.ti.com/lit/ds/symlink/tusb320.pdf), [TPS2552 family Rev G](https://www.ti.com/lit/ds/symlink/tps2552.pdf), [TPD12S016](https://www.ti.com/lit/ds/symlink/tpd12s016.pdf).
 - [Nexperia PRTR5V0U2X](https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf): pins 1 GND, 2/3 I/O, 4 VCC; 1.5 pF maximum signal capacitance.
 - [WCH CH347 datasheet](https://www.wch-ic.com/downloads/CH347DS1_PDF.html), local official v1.4 Chinese PDF in the owner's CH347 reference documents.
-- [Nexperia 74LVC125A](https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf), [TI SN74LVC1G74 / DCT](https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf), [TLV755](https://www.ti.com/lit/ds/symlink/tlv755p.pdf), [DMP2035U](https://www.diodes.com/datasheet/download/DMP2035U.pdf).
+- [TI SN74CB3Q3245 Rev D](https://www.ti.com/lit/ds/symlink/sn74cb3q3245.pdf): bidirectional switch, active-low OE, Ioff and power-up OE requirements.
+- [Nexperia BSS138P](https://assets.nexperia.com/documents/data-sheet/BSS138P.pdf): pin1 gate,2 source,3 drain and low gate threshold.
+- [TI SN74LVC1G07](https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf): open-drain reset and Ioff.
+- [Current OpenOCD CH347 driver](https://github.com/openocd-org/openocd/blob/master/src/jtag/drivers/ch347.c): CH347F SWD, interface4, configurable reset GPIO. Rechecked 2026-12-11; this does not supply a tested SP7021 target configuration.
 
-Current images, PDF, netlist and reports are bound to the native source by
-`artifact-sha256.json`. Old A0 findings remain under `history-a0/` with their
-original board hash and must not be cited as current acceptance.
+Current artifact hashes are in artifact-sha256.json. Historical A0/A1 reports are
+kept separately and must not be cited as current acceptance. No fabrication or
+quotation ZIP has been issued for this unrouted candidate.

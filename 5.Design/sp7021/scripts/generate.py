@@ -7,7 +7,7 @@ from draw import Drawing,uid,q,prop,pretty,rect,poly,effects,snap
 P=Path(__file__).resolve().parents[1]; PARTS=[];count=Counter()
 RFP='Resistor_SMD:R_0603_1608Metric';CFP='Capacitor_SMD:C_0603_1608Metric'
 def add(ref,val,pins,nets,fp,mpn='',source='',note='',dnp=False):
- c=dict(ref=ref,value=val,pins=[(str(n),name,t) for n,name,t in pins],nets={str(n):v for n,v in nets.items()},footprint=fp,mpn=mpn,source=source,note=note,dnp=dnp);PARTS.append(c);return ref
+ c=dict(ref=ref,value=val,pins=[(str(n),name,t) for n,name,t in pins],nets={str(n):v for n,v in nets.items()},footprint=fp,mpn=mpn,source=source,note=note,dnp=dnp,bare_pad=fp.startswith(('SP7021:ServicePads','SP7021:TestPoint')));PARTS.append(c);return ref
 def two(kind,val,a,b,fp=None,mpn='',note='',dnp=False):
  count[kind]+=1;r=kind+str(count[kind]);return add(r,val,[(1,'1','passive'),(2,'2','passive')],{1:a,2:b},fp or (CFP if kind=='C' else RFP),mpn,note=note,dnp=dnp)
 def cap(v,n,g='GND',size='0603'):return two('C',v,n,g,'Capacitor_SMD:C_'+size+('_1608Metric' if size=='0603' else '_2012Metric' if size=='0805' else '_3216Metric'))
@@ -57,7 +57,7 @@ def bank(s,refs,x,y,net,spacing=16.51):
  for r in refs:d.passive(r,True)
  s.capbank(refs,snap(x),snap(y),net,spacing=spacing)
 def test(s,net,x,y):
- count['TP']+=1;r='TP'+str(count['TP']);add(r,net,[(1,'~','passive')],{1:net},'TestPoint:TestPoint_Pad_D1.5mm',note='Top-side probe access, no via in test land.');register();d.box(r,left=[1],width=2.54,height=2.54);s.place(r,snap(x),snap(y),fields=(snap(x+4),snap(y-2.54)));return r
+ count['TP']+=1;r='TP'+str(count['TP']);add(r,net,[(1,'~','passive')],{1:net},'SP7021:TestPoint_D1.5_Bare',note='Top-side probe access, no via in test land.');register();d.box(r,left=[1],width=2.54,height=2.54);s.place(r,snap(x),snap(y),fields=(snap(x+4),snap(y-2.54)));return r
 # Units allocated once; every package pin must occur exactly once.
 used=set();unit=0
 def soc(s,ns,x,y,width=40.64,right=None):
@@ -65,7 +65,7 @@ def soc(s,ns,x,y,width=40.64,right=None):
  assert not used.intersection(ns),used.intersection(ns)
  unit+=1;used.update(ns);left=ns if right is None else [n for n in ns if n not in right]
  box(s,'U1',x,y,left=left,right=right or [],width=width,unit=unit);return unit
-s=d.sheet('sp7021','Power entry and conversion','A1 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
+s=d.sheet('sp7021','Power entry and conversion','A2 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
 s.section('1. INPUT: REGULATED 5 V / 3 A SUPPLY',20,42)
 usb_c('J1','USB-C POWER / 5V 3A','5V_IN');box(s,'J1',60.96,78.74,left=['A5','B5','A6','B6','A7','B7','A8','B8'],right=['A4','A9','B4','B9','A1','A12','B1','B12','SH'],width=30.48,step=2.54)
 fuse=two('F','3A / 6V resettable','5V_IN','5V','Fuse:Fuse_1812_4532Metric','1812L300MR');passive(s,fuse,150,55.88)
@@ -169,12 +169,15 @@ s3.section('FITTED BOOT STRAPS: MX6..2 = 0 0 1 1 1 (SD)',20,278)
 soc(s3,[112,113,114,115,116,117,118],91.44,337.82,right=[112,113,115,116,117,118],width=43.18)
 for i,(n,net) in enumerate([(115,'WAKE_IN'),(112,'BOOT_MX2'),(116,'BOOT_MX3'),(117,'BOOT_MX4')]):
  r=res('10k','AO_3V3',net);passive(s3,r,160.02+i*38.1,312.42,True)
-for i,net in enumerate(['BOOT_MX5','BOOT_MX6']):
- # Default pulldowns, with optional shunt to AO via 1k for HIGH. Never hard-short debug output.
- r=res('10k',net,'GND');passive(s3,r,350.52+i*83.82,322.58,True)
- rr=res('1k','AO_3V3',net+'_SEL');passive(s3,rr,350.52+i*83.82,292.1)
- header('J'+str(5+i),[net+'_SEL',net]);box(s3,'J'+str(5+i),388.62+i*83.82,307.34,left=[1,2],width=20.32)
-s3.text('No shunts fitted: SD boot. J6 fitted only: USB boot/ISP (10111).\nJ5+J6 fitted: eMMC mode, unsupported because no eMMC is fitted.\nApply changes with power off. WAKE_IN/MX1 and MX2..4 pulled high.\nMX0 unused. JTAG shares MX2/MX6; its buffer stays disabled until DEBUG ARM is pressed after reset.',270,365,1.27)
+# No unsupported eMMC selector. Preserve established downstream reference numbers.
+passive(s3,res('10k','BOOT_MX5','GND'),350.52,322.58,True)
+count['R']=16
+passive(s3,res('10k','BOOT_MX6','GND'),434.34,322.58,True)
+passive(s3,res('1k','AO_3V3','BOOT_MX6_SEL'),434.34,292.1)
+sw=two('SW','USB BOOT','BOOT_MX6_SEL','BOOT_MX6','Button_Switch_SMD:SW_SPST_EVQP7A','EVQP7A01P');passive(s3,sw,495.3,307.34,True)
+s3.wire('BOOT_MX6_SEL',s3.pin('R18',2),(495.3,s3.pin('R18',2)[1]),s3.pin('SW2',1))
+s3.wire('BOOT_MX6',s3.pin('SW2',2),(434.34,s3.pin('SW2',2)[1]),s3.pin('R17',1))
+s3.text('SD boot by default: MX6..2 = 00111. Hold USB BOOT while pressing/releasing RESET\nfor USB ISP (10111); release BOOT after strap sampling. No eMMC selection fitted.\nBOOT raises MX6 through 1k against its 10k pulldown. No onboard CH347 output connects to boot straps; J5 external JTAG requires care.\nUART ISP is unsupported; qualify USB ISP with the selected BSP and physical first article.',270,365,1.27)
 # Page 4: storage, UART, USB host and SWD.
 s4=d.sheet('interfaces','SD boot, console isolation and A7 SWD','J3 USB debug has its own 3.3 V rail. USB0 Type-C role control is on its own sheet. SD remains the default boot source.')
 s4.section('MICROSD: REMOVABLE BOOT AND RECOVERY',20,43)
@@ -186,14 +189,11 @@ box(s4,'J2',215.9,109.22,left=[1,2,3,5,7,8],right=[4,6,9,10,'SH'],width=38.1)
 for i,net in enumerate(['SD_D0','SD_D1','SD_D2','SD_D3','SD_CMD','SD_SEN']):passive(s4,res('47k','3V3',net),35.56+i*38.1,187.96,True)
 bank(s4,[cap('10u / 6.3V','3V3',size='0805'),cap('100n / 16V','3V3')],259.08,187.96,'3V3')
 s4.text('4-bit SD, 3.3 V signalling only. CLK resistor at SoC.\nPin 87 is the card-sense signal; card switch is not in the power path.\nNo SD 1.8 V mode. ESD arrays at socket; check timing with their capacitance.',20,205,1.27)
-s4.section('POWER-OFF-SAFE UART0',330,43)
-soc(s4,[98,99],365.76,81.28,width=38.1,right=[98,99])
-for ref,net,bridge,tx,y in [('U5','UART_TX','ADAPTER_RX',True,129.54),('U6','UART_RX','ADAPTER_TX',False,200.66)]:
- add(ref,'SN74LVC1T45DBVR',[(1,'VCCA','power_in'),(2,'GND','power_in'),(3,'A','bidirectional'),(4,'B','bidirectional'),(5,'DIR','input'),(6,'VCCB','power_in')],{1:'3V3',2:'GND',3:net,4:bridge,5:'3V3' if tx else 'GND',6:'UART_ADAPTER_3V3'},'Package_TO_SOT_SMD:SOT-23-6','SN74LVC1T45DBVR','https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf',note='VCC isolation when either supply is GND. Separate adapter supply; do not tie to target rail.')
- box(s4,ref,396.24,y,left=[1,3,5],right=[6,4,2],width=35.56)
- bank(s4,[cap('100n / 16V','3V3')],345.44,y+25.4,'3V3');bank(s4,[cap('100n / 16V','UART_ADAPTER_3V3')],452.12,y+25.4,'UART_ADAPTER_3V3')
-for r,x,y in [(res('10k','UART_ADAPTER_3V3','GND'),520.7,172.72),(res('100k','UART_ADAPTER_3V3','ADAPTER_TX'),520.7,213.36),(res('100k','3V3','UART_RX'),350.52,254)]:passive(s4,r,x,y,True)
-s4.text('J3 powers CH347T and the bridge-side UART rail.\nTarget and bridge supplies remain separate.\nStart with 921600 baud; save a complete cold-boot log.',450,243,1.27)
+s4.section('DEDICATED BOOT CONSOLE',330,43)
+soc(s4,[98,99],396.24,91.44,width=45.72,right=[98,99])
+s4.text('UART_TX (98) -> CH347F UART0 RXD0.\nCH347F TXD0 -> UART_RX (99).\nFour-channel bidirectional isolation is on the debug-target sheet.\nJ3 powers the bridge separately; no target/bridge supply tie.\nStart at 921600 baud and retain complete cold-boot logs.',330,132,1.52)
+# C84/C86 and R26..28 are used on the debug isolation sheet. Other former translator caps omitted.
+count['C']=87;count['R']=28
 s4.section('USB0 DUAL ROLE / SEE USB CONTROL SHEET',20,280)
 soc(s4,[125,126,127,128,130,131,132,133,174],76.2,335.28,width=45.72,right=[125,126,127,128,174])
 passive(s4,res('100k','3V3','USB1_ID'),22.86,382.27,True)
@@ -202,13 +202,14 @@ box(s4,'U7',223.52,327.66,left=[1,3,2],right=[6,4,5],width=35.56)
 bank(s4,[cap('100n / 16V','5V')],157.48,375.92,'5V')
 bulk=cap('150u / 16V','USB_HOST_BULK',size='1206');PARTS[-1].update(footprint='Capacitor_SMD:CP_Elec_6.3x5.8',mpn='EEEFT1C151AP',source='https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf',note='Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.')
 bank(s4,[bulk,cap('100n / 16V','USB_VBUS')],299.72,375.92,'USB_HOST_BULK') if False else None
-passive(s4,bulk,299.72,365.76,True);passive(s4,cap('100n / 16V','USB_VBUS'),340.36,365.76,True)
+passive(s4,bulk,299.72,365.76,True);passive(s4,cap('2.2u / 16V X7R','USB_VBUS'),340.36,365.76,True)
+PARTS[-1]['note']='UFP effective capacitance must be 1..10uF including DC bias at 5V; 2.2uF nominal is provisional pending qualified MPN. TUSB320 Rev F Table8-2.'
 passive(s4,res('10k','3V3','USB_OC_N'),279.4,287.02,True)
 # USB protection and Type-C receptacle are on the control sheet.
 s4.section('SWD: NO NOR CONFLICT',448,285)
 soc(s4,[102,103],480.06,320.04,width=35.56,right=[102,103])
-header('J7',['3V3','SWCLK','GND','SWDIO','RESET_N','GND'],['VTREF_ONLY','SWCLK','GND','SWDIO','RESET_N','GND']);box(s4,'J7',543.56,345.44,left=[1,2,3,4,5,6],width=35.56)
-s4.text('VTREF is sense only. Probe must tri-state with target off.\nA7 SWD is separate from onboard ARM926/8051 JTAG.',310,385,1.27)
+header('J7',['IO_3V3','SWCLK','GND','SWDIO','RESET_N','GND'],['VTREF_ONLY','SWCLK','GND','SWDIO','RESET_N','GND']);PARTS[-1].update(footprint='SP7021:ServicePads_1x06_P2mm',bare_pad=True,note='Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.');box(s4,'J7',543.56,345.44,left=[1,2,3,4,5,6],width=35.56)
+s4.text('VTREF is sense only. External probe: remove R44/R45 first.\nJ7 is bare A7 SWD service pads; ARM926/8051 JTAG is separate J5 pads.',310,385,1.27)
 
 for idx,pair in enumerate([('SD_D0','SD_D1'),('SD_D2','SD_D3'),('SD_CLK_CARD','SD_CMD')]):
  ref='U'+str(9+idx)
@@ -226,7 +227,7 @@ for k in range(0,len(remaining),24):
 s5.section('PLACEMENT BRIEF FOR THE NEXT STEP',20,255)
 s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail test points must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; single BPI 2x20 header, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
 s5.text('Release holds: exact chip marking/revision and conflicting published voltage limits; EP heat removal without vias;\npassive derating / effective capacitance; crystal startup; native board DRC/parity and first article.',20,365,1.4)
-for i in range(6):test(s5,'GND',250.19+i*45.72,228.6)
+for i in range(2):test(s5,'GND',250.19+i*45.72,228.6)
 # PWR_FLAG assertions only on actual source or passive-filtered power branches.
 register();power_nets=sorted({c['nets'][n] for c in PARTS for n,name,t in c['pins'] if t=='power_in' and c['nets'][n] and c['nets'][n]!='DCDC12_DISABLED'})
 for i,net in enumerate(power_nets):
@@ -248,7 +249,7 @@ text+='(sheet_instances (path "/" (page "1"))))';f.write_text(pretty(text))
 # Save source truth and BOM for independent native-netlist comparison.
 (P/'review/design.json').write_text(json.dumps(PARTS,indent=2)+'\n')
 with (P/'review/bom.csv').open('w') as f:
- w=csv.writer(f,lineterminator="\n");w.writerow(['Reference','Value','MPN','Footprint','DNP','Datasheet','Note'])
+ w=csv.writer(f,lineterminator="\n");w.writerow(['Reference','Value','MPN','Footprint','DNP','Datasheet','Note','Population'])
  for c in PARTS:
-  if not c['ref'].startswith('#'):w.writerow([c[k] for k in ['ref','value','mpn','footprint','dnp','source','note']])
+  if not c['ref'].startswith('#'):w.writerow([c[k] for k in ['ref','value','mpn','footprint','dnp','source','note']]+['BARE PCB PADS' if c['bare_pad'] else 'FIT'])
 print('Generated',len(d.sheets),'sheets;',len([c for c in PARTS if not c['ref'].startswith('#')]),'physical parts;',unit,'SoC units.')

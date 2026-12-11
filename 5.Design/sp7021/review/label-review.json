@@ -3,5 +3,5 @@
   "legend_failures": [],
   "text_height_mm": 0.8,
   "stroke_mm": 0.13,
-  "status": "References placed; full pin/testpoint legends and visual ownership review still required"
+  "status": "Component references and rail names placed; verify visual ownership and service-pad pin map"
 }
