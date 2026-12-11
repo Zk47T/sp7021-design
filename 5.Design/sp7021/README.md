@@ -1,4 +1,4 @@
-# SP7021 compact A3 engineering candidate
+# SP7021 compact A4 engineering candidate
 
 The corrected native project is **90 x 50 mm, four layers, two-sided assembly**.
 It implements the owner's HDMI / microSD / three USB-C / BPI-F2S header arrangement.
@@ -28,14 +28,14 @@ are project-local. Model envelopes are identified in `review/model-manifest.json
 
 | Connection | Function |
 |---|---|
-| J1, left USB-C | Dedicated regulated 5 V power; no USB data |
-| J3, middle USB-C | Independently powered CH347F A7 SWD + UART0 bridge |
-| J4, right USB-C | SoC USB0 dual role, TUSB320 CC detection and switched host VBUS |
+| J1, left edge above SD | Dedicated regulated 5 V power; no USB data |
+| J3, left edge below SD | Independently powered CH347F A7 SWD + UART0 bridge |
+| J4, bottom edge | SoC USB0 dual role, TUSB320 CC detection and switched host VBUS |
 | J2, left short edge | Removable microSD, default boot medium |
 | J8, right short edge | HDMI Type A, with level translation and protection |
 | J9, upper long edge | Outer 2x20 header, unchanged BPI-F2S V3 J45 pin assignment |
 | J10, aligned below J9 | Custom 2x20: 14 extra GPIOs, all 22 former measurement signals, four grounds |
-| J7 | Bare A7 SWD service pads; remove R44/R45 before attaching an external probe |
+| J7 | Fitted 1x6 / 2.54 mm A7 SWD header; remove R44/R45 before attaching an external probe |
 | SW1 / SW2 | Edge-accessible RESET / USB BOOT buttons |
 | J5 | Bare ARM926/8051 target JTAG pads for an external probe; no onboard switching |
 
@@ -73,17 +73,31 @@ NC and do not take pins from SD, HDMI, boot straps, UART or SWD/JTAG. They requi
 appropriate software pinmux; no new peripheral firmware has been tested.
 
 Both are ordinary 2x20 / 2.54 mm through-hole headers, at x = 20 mm with pin-1
-y = 4.40 / 10.50 mm. There is a 1.02 mm nominal plastic-body gap and 2.53 mm from
+y = 4.40 / 10.50 mm. There is a 1.02 mm nominal plastic-body gap and 11.03 mm from
 the inner header body to the SoC's top lead tips. They are not a standard single
 4x20 connector. The [header review](review/header-placement-review.json) checks
 underside solder access and records the movement of affected components.
 Install underside parts and the SoC before the tall headers.
 
+A4 lowers the SoC by 8.5 mm and reserves the strip below the headers for two
+pin-map bands: **J9 upper, J10 lower**. Each physical column has its **odd-pin
+name on the left and even-pin name on the right**. Pin 1/2 and 39/40 are marked
+at both connector ends. `P1.4` means GPIO_P1_4; abbreviated supply names are
+expanded in the assembly map. J7 has six labels directly below its pins.
+Header map text is 0.8 mm with 0.15 mm strokes; it is clear of populated bodies
+and pad openings. Confirm this density against the chosen fabricator's silk process.
+
+Power and debug USB-C now flank microSD on the left; HDMI remains on the right
+and OTG below. The board remains 90 x 50 mm. A 12.4 mm USB cable-housing envelope
+has 1.1 mm clearance to an 11 mm-wide card on either side. This is a review
+assumption; wider overmolds and real card extraction require first-article checking.
+J7 remains an external A7 SWD connection, with the same pin assignments as A3.
+
 ## Hand assembly
 
-The [component audit](review/component-audit.json) separates **205 fitted parts**
-from **two bare ground lands, two bare service-pad groups and four holes**.
-This is 11 fewer soldered parts than A1 (216). Required supply decoupling was retained.
+The [component audit](review/component-audit.json) separates **206 fitted parts**
+from **two bare ground lands, one bare service-pad group and four holes**.
+This is 10 fewer soldered parts than A1 (216). Required supply decoupling was retained.
 There are 209 schematic references and 213 PCB footprints in total.
 
 | Function | Fitted parts |
@@ -91,7 +105,7 @@ There are 209 schematic references and 213 PCB footprints in total.
 | SoC, converters, power filters and decoupling | 102 |
 | Clocks, reset, boot and DDR references | 27 |
 | microSD boot | 13 |
-| CH347F SWD/UART, power and isolation | 29 |
+| CH347F SWD/UART, power and isolation | 30 |
 | USB OTG role control, VBUS switching and protection | 22 |
 | HDMI | 5 |
 | BPI header and I2C pulls | 3 |
@@ -112,7 +126,7 @@ This is not an iron-only board. U1 has 0.4 mm pitch and an underside EP; U12 is 
 suitable paste/hot-air or reflow process and are explicit assembly exceptions. Bottom components are kept out from beneath both the SoC and CH347F exposed-pad areas;
 through-hole connector joints retain access on the opposite side. Full pin and
 rail names are in the assembly map; the 22-pad bank is replaced by J10. Full J10 pin names and coordinates are in
-[supplemental-header.csv](review/supplemental-header.csv); J9/J10 identities are on silk. No machine-placement fiducial approval is claimed.
+[supplemental-header.csv](review/supplemental-header.csv); all 80 J9/J10 pins and six J7 pins have front-side silkscreen labels. No machine-placement fiducial approval is claimed.
 
 ## Power and boot basis
 
@@ -187,6 +201,7 @@ export the netlist/ERC/PDF before `verify.py`. `compact_place.py --output DIR`
 creates a separate unrouted candidate and refuses the active project directory.
 `compact_labels.py --board-dir DIR` labels that candidate;
 `compact_verify.py --board-dir DIR` compares its actual PCB pins and geometry.
+`header_review.py` compares A4 against committed A3, checks unchanged native pin nets and validates all 86 pin labels.
 `component_audit.py` separates fitted parts from bare pads and writes the fitted BOM.
 `assembly_map.py` regenerates the current assembly document.
 

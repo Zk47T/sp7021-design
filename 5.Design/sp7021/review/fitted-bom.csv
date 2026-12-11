@@ -145,6 +145,7 @@ C88,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C89,150u / 16V,EEEFT1C151AP,Capacitor_SMD:CP_Elec_6.3x5.8,False,https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1241.pdf,Disconnected from receptacle in sink mode by back-to-back PMOS. Validate attach/detach transients.,FIT
 C90,2.2u / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,UFP effective capacitance must be 1..10uF including DC bias at 5V; 2.2uF nominal is provisional pending qualified MPN. TUSB320 Rev F Table8-2.,FIT
 R30,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
+J7,A7 SWD 1x6 2.54mm,,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,False,,Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.,FIT
 U9,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT
 U10,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT
 U11,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,False,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,Socket-side ESD; 3.5pF max per signal. Check SD edge/timing margin.,FIT

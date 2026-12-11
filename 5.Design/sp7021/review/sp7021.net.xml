@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>/home/zk47/Project/4.sp7021/5.Design/sp7021/sp7021.kicad_sch</source>
-    <date>2026-12-11T08:09:24</date>
+    <date>2026-12-11T08:33:25</date>
     <tool>Eeschema 10.0.6-10.0.6~ubuntu22.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Power entry and conversion</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>sp7021.kicad_sch</source>
         <comment number="1" value=""/>
@@ -26,7 +26,7 @@
       <title_block>
         <title>SoC supply domains and decoupling</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>power_domains.kicad_sch</source>
         <comment number="1" value=""/>
@@ -44,7 +44,7 @@
       <title_block>
         <title>Clock, reset, straps and DDR references</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>boot_clock.kicad_sch</source>
         <comment number="1" value=""/>
@@ -62,7 +62,7 @@
       <title_block>
         <title>SD boot, console isolation and A7 SWD</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>interfaces.kicad_sch</source>
         <comment number="1" value=""/>
@@ -80,7 +80,7 @@
       <title_block>
         <title>USB-C roles and isolated VBUS paths</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>usb_control.kicad_sch</source>
         <comment number="1" value=""/>
@@ -98,7 +98,7 @@
       <title_block>
         <title>HDMI output and protection</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>hdmi.kicad_sch</source>
         <comment number="1" value=""/>
@@ -116,7 +116,7 @@
       <title_block>
         <title>BPI-F2S compatible 40-pin expansion</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>gpio_header.kicad_sch</source>
         <comment number="1" value=""/>
@@ -134,7 +134,7 @@
       <title_block>
         <title>CH347F USB debug and UART0</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>debug_usb.kicad_sch</source>
         <comment number="1" value=""/>
@@ -152,7 +152,7 @@
       <title_block>
         <title>A7 SWD and UART isolation</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>debug_target.kicad_sch</source>
         <comment number="1" value=""/>
@@ -170,7 +170,7 @@
       <title_block>
         <title>Unused SoC pins and placement requirements</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A3</rev>
+        <rev>A4</rev>
         <date>2026-12-11</date>
         <source>unused_pins.kicad_sch</source>
         <comment number="1" value=""/>
@@ -4057,21 +4057,20 @@
       </units>
     </comp>
     <comp ref="J7">
-      <value>SERVICE J7</value>
-      <footprint>SP7021:ServicePads_1x06_P2mm</footprint>
+      <value>A7 SWD 1x6 2.54mm</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
       <fields>
         <field name="MPN"/>
-        <field name="Review">Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.</field>
-        <field name="Footprint">SP7021:ServicePads_1x06_P2mm</field>
+        <field name="Review">Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="SP7021" part="J7" description=""/>
       <property name="MPN" value=""/>
-      <property name="Review" value="Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off."/>
+      <property name="Review" value="Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off."/>
       <property name="Sheetname" value="SD boot, console isolation and A7 SWD"/>
       <property name="Sheetfile" value="interfaces.kicad_sch"/>
-      <property name="exclude_from_bom"/>
       <sheetpath names="/SD boot, console isolation and A7 SWD/" tstamps="/022f1a78-ee1d-548e-a079-cbfe4fd6c5fb/"/>
       <tstamps>64ff979f-a83b-5ef8-81f4-36b8f1e50c24</tstamps>
       <units>
@@ -7700,7 +7699,7 @@
     <libpart lib="SP7021" part="J7">
       <fields>
         <field name="Reference">J</field>
-        <field name="Value">SERVICE J7</field>
+        <field name="Value">A7 SWD 1x6 2.54mm</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>

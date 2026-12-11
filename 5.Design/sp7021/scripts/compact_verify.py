@@ -138,6 +138,11 @@ connections = [('U2',3,'C7',1),('U2',4,'C7',2),('U3',3,'C12',1),('U3',4,'C12',2)
 distances = [{'from':f'{a}.{n}','to':f'{c}.{m}','straight_mm':distance(a,n,c,m)} for a,n,c,m in connections]
 plan_path = B/'placement-plan.json' if B != P else P/'review/placement-plan.json'
 plan = json.loads(plan_path.read_text())
+# Verify the saved board is the exact placement plan, including every component side.
+for ref, (x,y,angle,side) in plan['positions'].items():
+    f=F[ref];pos=f.GetPosition()
+    if abs(k.ToMM(pos.x)-x)>.001 or abs(k.ToMM(pos.y)-y)>.001 or abs((f.GetOrientationDegrees()-angle+180)%360-180)>.001 or ('B' if f.GetLayer()==k.B_Cu else 'F')!=side:
+        errors.append('Saved PCB pose differs from placement plan: '+ref)
 decoupling = [{'ref':r,'pin':v['pin'],'straight_mm':distance('U1',v['pin'],r,1),
                'side':'B' if F[r].GetLayer()==k.B_Cu else 'F'} for r,v in plan['decoupling_anchors'].items()]
 for ref in ['SW1','SW2']:
@@ -147,9 +152,10 @@ for ref,y in [('J9',4.4),('J10',10.5)]:
     if distance(ref,1,ref,39)!=48.26:errors.append('Header column span '+ref)
     if abs(k.ToMM(F[ref].GetPosition().x)-20)>.001 or abs(k.ToMM(F[ref].GetPosition().y)-y)>.001 or F[ref].GetOrientationDegrees()!=90:
         errors.append('Aligned header moved '+ref)
+if str(F['J7'].GetFPID().GetLibItemName())!='PinHeader_1x06_P2.54mm_Vertical':errors.append('J7 is not fitted 2.54 mm header')
 if any('TP'+str(i) in F for i in range(1,23)):errors.append('Removed test-point bank returned')
 report = {'result':'FAIL' if errors else 'PASS_STATIC_CHECKS_ONLY','errors':errors,
-          'independent_pin_assertions':assertions,'schematic_references':len(F)-4,'soldered_components':len([r for r in F if not r.startswith(('H','TP')) and r not in ['J5','J7']]),'bare_test_pads':len([r for r in F if r.startswith('TP')]),'bare_service_pad_groups':2,'board_only_holes':4,
+          'independent_pin_assertions':assertions,'schematic_references':len(F)-4,'soldered_components':len([r for r in F if not r.startswith(('H','TP')) and r not in ['J5']]),'bare_test_pads':len([r for r in F if r.startswith('TP')]),'bare_service_pad_groups':1,'board_only_holes':4,
           'footprints_by_side':dict(side_counts),'RCL_package_counts':dict(counts),
           'tracks':sum(not isinstance(t,k.PCB_VIA) for t in b.GetTracks()),
           'vias':sum(isinstance(t,k.PCB_VIA) for t in b.GetTracks()),

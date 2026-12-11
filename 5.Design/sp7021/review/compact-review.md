@@ -1,10 +1,10 @@
-# Compact A3 engineering review — routing HOLD
+# Compact A4 engineering review — routing HOLD
 
-A3 replaces the 22 round rail lands with a second aligned 2x20 header: 22 measurement
-signals, 14 extra GPIOs and four grounds. The BPI J9 pinout is unchanged. It retains
-CH347F A7 SWD + UART0, separate ARM926/8051 JTAG pads and edge RESET/BOOT buttons. It supersedes A1's CH347T,
-ARM latch and boot-selector headers. The board stays 90 x 50 mm, four layers,
-HDMI east / microSD west / BPI + custom 2x20 north / three USB-C south, assembled on both sides.
+A4 fits J7 as a standard 1x6 / 2.54 mm A7 SWD header, labels all 80 J9/J10 pins
+and all six J7 pins, lowers U1 by 8.5 mm, and relocates power/debug USB-C to
+opposite sides of the microSD socket on the left edge. OTG stays on the bottom
+edge and HDMI on the right. Both 2x20 header pin assignments are unchanged.
+The board stays 90 x 50 mm, four layers, with 0603-or-larger passives on both sides.
 The owner's IF / 512 MB identification remains a target, not an inspected silicon revision.
 
 ## Completed checks
@@ -15,17 +15,17 @@ The owner's IF / 512 MB identification remains a target, not an inspected silico
 - 37 independently transcribed critical SoC assertions plus 377 interface/header
   assertions. CH347F mapping is checked separately from the former CH347T mapping.
 - Placement DRC: zero violations; schematic parity: zero issues. All component
-  reference labels placed; all header and functional legends placed.
+  reference labels, functional legends and 86 individual pin names placed.
 - 633 native unrouted connections, zero tracks/vias/pours. DRC's unconnected list
   caps at 499; that is not the true remaining count. No routed acceptance is claimed.
-- Ten A2-size PDF pages retained. Changed power/supply/reset/header/unused pages and both
+- Ten A2-size PDF pages retained. Changed J7 interface page and both
   board sides inspected after export; local boot, crystal, reset and bypass loops
   are drawn as real wires. Unchanged pages retain their prior inspected geometry.
-- Native pad/courtyard PDFs and four-page assembly/service/rail map refreshed.
+- Native pad/courtyard PDFs and five-page assembly/service/rail map refreshed.
 
 ## Actual assembly count
 
-205 fitted components, down from 216 at A1 commit `595bc12`. Separately: two bare ground lands, two bare service-pad groups and four board-only mounting holes.
+206 fitted components, down from 216 at A1 commit `595bc12`. Separately: two bare ground lands, one bare service-pad group and four board-only mounting holes.
 There are 209 schematic references / 213 PCB footprints; bare pads are explicitly
 excluded from native assembly BOM/position output and marked in the CSV.
 `component-audit.json` provides a disjoint reference-by-reference category census.
@@ -40,7 +40,7 @@ excluded from native assembly BOM/position output and marked in the CSV.
 | Additional GPIO / rail-sense header | 1 |
 | Dedicated power USB-C and CC pulls | 3 |
 | USB OTG roles, VBUS switching and protection | 22 |
-| CH347F SWD/UART, power and isolation | 29 |
+| CH347F SWD/UART, power and isolation | 30 |
 
 The retained 16 filtered SoC domains have 16 bulk capacitors and 31 per-pin 100 nF
 bypasses. The vendor V3/BPI power sheet also uses the two internal-converter input
@@ -88,10 +88,14 @@ External buck cells remain together on the back. SoC bypasses stay owned by thei
 supply pins, and filtered bulk/bead pairs stay near the relevant pin banks. The old TP1..22 bank is removed. J10 provides all its measurement nets plus 14 free
 port-5/port-6 GPIOs and four grounds. Both header bodies align at x = 20 mm; J9
 pin 1 is at y = 4.4 mm and J10 at y = 10.5 mm. The 1.02 mm nominal body gap keeps
-the two connectors distinct; the SoC lead-tip gap is 2.53 mm. Underside component
+the two connectors distinct; the SoC lead-tip gap is 11.03 mm. Underside component
 courtyards clear the header pad edges by at least 0.45 mm in the assembly-access
 check. U2/U3 power cells were repositioned as groups; their HF input bypass
-distances remain 1.787 mm. The PCB still has 134 x 0603 passives.
+distances remain 1.787 mm. The PCB still has 134 x 0603 passives. A4 has 68 front / 145 back footprints
+(including bare pads and holes). Y1 remains close to the bottom edge: the secondary
+analyzer reports 0.65 mm. Moving it inward conflicts with the SoC courtyard, so
+this is a documented mechanical exception with native DRC still passing. Keep
+panel tabs and handling loads away; verify the actual assembly/depaneling method.
 
 SW1 RESET and SW2 BOOT are at y = 48.2 mm. Their actuator fronts reach y = 50.3 mm,
 0.3 mm beyond the 50 mm outline; solder lands retain 0.555 mm copper-to-edge clearance.
@@ -113,22 +117,28 @@ Measured straight pad distances (not routed loop lengths):
 | U1.59 | C14.1 | 2.025 |
 | U1.167 | C16.1 | 2.822 |
 | U16.1 | C96.1 | 2.373 |
-| U16.5 | C97.1 | 2.444 |
-| U17.21 | C98.1 | 2.52 |
-| U17.6 | C101.1 | 3.06 |
-| U17.1 | Y3.1 | 3.04 |
-| U17.2 | Y3.3 | 3.7 |
-| U5.20 | C84.1 | 2.287 |
-| U6.5 | C86.1 | 2.4 |
+| U16.5 | C97.1 | 2.373 |
+| U17.21 | C98.1 | 2.823 |
+| U17.6 | C101.1 | 0.662 |
+| U17.1 | Y3.1 | 4.377 |
+| U17.2 | Y3.3 | 3.91 |
+| U5.20 | C84.1 | 1.714 |
+| U6.5 | C86.1 | 2.369 |
 
-The longest of 31 assigned SoC bypass distances is 4.189 mm. This remains a routing constraint, not proof of adequate decoupling.
+The longest of 31 assigned SoC bypass distances is 4.015 mm. This remains a routing constraint, not proof of adequate decoupling.
 
 General copper spacing 0.2 mm; U1 fixed-pad-only 0.17 mm exception unchanged. Default
 vias 0.60/0.30 mm. No via-in-pad anywhere, including both EPs; separate bottom
 assembly-access and all-layer no-via keepouts cover U1/U17. Off-pad return paths
 and thermal spreading remain unrouted work. Functional labels are 0.8 mm or larger,
-on the relevant side. J9 BPI and J10 GPIO/RAILS identities are on silk; the assembly map and
-supplemental-header.csv give the complete pin map. Generic preview envelopes are declared in model-manifest.json.
+on the relevant side. All 86 J9/J10/J7 pin names are on front silk and checked with actual native glyph
+bounds against pads, populated bodies and other silk. J9 upper / J10 lower map
+bands align with the physical columns; each pair is odd / even. Compact supply
+aliases and numbering are expanded in the assembly map. The map text uses
+0.8 mm height / 0.15 mm strokes; this documented board-specific density exception
+still requires confirmation with the selected fabricator. Component reference text
+remains at least 0.8 mm / 0.13 mm. Labels never rely on being visible through a
+populated header body. supplemental-header.csv retains complete J10 net names. Generic preview envelopes are declared in model-manifest.json.
 
 ## Remaining approval gates
 
@@ -147,7 +157,7 @@ use a defensible design basis and explicitly retain prototype verification items
 
 ## Automated secondary review
 
-Fresh kicad-happy analysis has 176 findings: 157 unrouted-net findings, 10 generic
+Fresh kicad-happy analysis has 177 findings: 157 unrouted-net findings, 11 generic
 edge proximity, two fiducial, two keepout heuristics, two orientation notes, two
 thermal-via findings and one test-coverage note. Native DRC still has zero violations.
 The keepout heuristic wrongly treats each no-via area as prohibiting the owning
@@ -156,7 +166,7 @@ machine assembly. Orientation is chosen by electrical function. Thermal findings
 remain real work under the no-via-in-pad requirement. High-speed signal nets should
 not receive test stubs merely to increase a generic coverage percentage.
 
-The edge findings cover H2/H4, J1/J2/J3/J4/J8/J9 and SW1/SW2. Connector openings and
+The edge findings cover H2/H4, J1/J2/J3/J4/J8/J9, SW1/SW2 and Y1. Connector openings and
 switch actuators deliberately reach the edges; native copper clearance passes.
 Depaneling/handling still requires suitable tabs and mechanical protection.
 
@@ -167,7 +177,10 @@ Their hardcoded platform field is tool metadata, not evidence of a separate agen
 The new J10 caution counts filtered rails as signals: the actual connector has 14
 GPIOs, 22 slow rail/control measurement pins and four grounds. Use short individual
 leads and appropriate return connections; no high-speed ribbon capability is
-claimed. The 14 new PCB findings are the 14 added, still-unrouted GPIO nets.
+claimed. Those 14 unrouted GPIO findings originated in A3. A4 adds no unrouted net;
+fiducial/orientation finding identities change with the component distribution,
+and Y1 gains an edge-proximity caution. Exact IDs and classification are recorded
+in a4-independent-review-delta.json.
 The numeric score is not EMC acceptance. No claim of simulated/measured compliance.
 
 ## Primary sources
@@ -188,7 +201,7 @@ Current artifact hashes are in artifact-sha256.json. Historical A0/A1 reports ar
 kept separately and must not be cited as current acceptance. No fabrication or
 quotation ZIP has been issued for this unrouted candidate.
 
-## A3 electrical-change scope
+## Historical A3 electrical-change scope
 
 `a3-header-change.json` compares native exported netlists against A2 commit
 `2dfb16b`. Exactly TP1..22 are removed, J10 is added, and 14 previously NC SoC
@@ -200,3 +213,21 @@ Primary pinmux evidence: archived `4.Docs/page/005_5-pin-multiplex-function/page
 `009_4-pin-description/page.md`, and the package-pin audit. GPIO indices 40..53
 are distinct from hardware mux-register selection codes 33..46; header wiring
 alone does not configure UART/SPI/I2C/PWM functions or supply missing firmware.
+
+
+## A4 change scope and repeatability
+
+`header-placement-review.json` compares A4 with A3 commit `dc24e56`: every native
+physical pin/net and NC is unchanged. Only J7's value, footprint and assembly flag
+change electrically associated metadata; it is now a fitted header. The report
+also checks 0.45 mm bottom assembly access at all J9/J10/J7 pads, 86 silk-to-pin
+mappings, the unchanged header separation, and saved component movement.
+`compact_verify.py` additionally checks every native position, rotation and side
+against placement-plan.json so a stale board cannot pass on a newer plan.
+
+The left-edge plug check assumes 12.4 mm cable housings and an 11 mm microSD card;
+clearance is 1.1 mm on each side. This does not qualify every USB overmold, card
+adapter, finger-access requirement or mounting screw. Check the actual intended
+cables and extraction access on the first article. Fit underside parts and the SoC
+before the tall headers. J7 pin 1 is leftmost in the top view; remove R44/R45 before
+attaching an external SWD probe. J7 VTREF remains sense-only.

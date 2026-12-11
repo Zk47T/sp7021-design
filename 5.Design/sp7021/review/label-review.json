@@ -1,7 +1,1559 @@
 {
   "reference_failures": [],
   "legend_failures": [],
+  "pin_label_failures": [],
+  "pin_labels": [
+    {
+      "ref": "J9",
+      "pin": 1,
+      "native_net": "IO_3V3",
+      "silk": "3V3",
+      "text_center_mm": [
+        19.402704,
+        14.583236
+      ],
+      "glyph_bounds_mm": [
+        18.884143,
+        13.549999,
+        19.845855,
+        15.653712
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 2,
+      "native_net": "5V",
+      "silk": "5V",
+      "text_center_mm": [
+        20.67282,
+        14.278475
+      ],
+      "glyph_bounds_mm": [
+        20.154028,
+        13.549999,
+        21.115971,
+        14.93099
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 3,
+      "native_net": "P1_4",
+      "silk": "P1.4",
+      "text_center_mm": [
+        21.96218,
+        14.868095
+      ],
+      "glyph_bounds_mm": [
+        21.405524,
+        13.549999,
+        22.404475,
+        16.109999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 4,
+      "native_net": "5V",
+      "silk": "5V",
+      "text_center_mm": [
+        23.21282,
+        14.278475
+      ],
+      "glyph_bounds_mm": [
+        22.694028,
+        13.549999,
+        23.655971,
+        14.93099
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 5,
+      "native_net": "P1_5",
+      "silk": "P1.5",
+      "text_center_mm": [
+        24.482963,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        23.963884,
+        13.549999,
+        24.926114,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 6,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        25.752704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        25.233756,
+        13.549999,
+        26.196242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 7,
+      "native_net": "P1_7",
+      "silk": "P1.7",
+      "text_center_mm": [
+        27.023303,
+        14.868271
+      ],
+      "glyph_bounds_mm": [
+        26.504224,
+        13.549999,
+        27.465774,
+        16.110175
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 8,
+      "native_net": "P1_6",
+      "silk": "P1.6",
+      "text_center_mm": [
+        28.292963,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        27.773884,
+        13.549999,
+        28.736114,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 9,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        29.562704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        29.043756,
+        13.549999,
+        30.006242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 10,
+      "native_net": "P2_0",
+      "silk": "P2.0",
+      "text_center_mm": [
+        30.832704,
+        14.831324
+      ],
+      "glyph_bounds_mm": [
+        30.314143,
+        13.549999,
+        31.275855,
+        16.073228
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 11,
+      "native_net": "P2_2",
+      "silk": "P2.2",
+      "text_center_mm": [
+        32.103132,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        31.584571,
+        13.549999,
+        32.545427,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 12,
+      "native_net": "P2_1",
+      "silk": "P2.1",
+      "text_center_mm": [
+        33.373391,
+        14.829999
+      ],
+      "glyph_bounds_mm": [
+        32.854312,
+        13.549999,
+        33.815686,
+        16.071903
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 13,
+      "native_net": "P2_3",
+      "silk": "P2.3",
+      "text_center_mm": [
+        34.642704,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        34.124143,
+        13.549999,
+        35.085855,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 14,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        35.912704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        35.393756,
+        13.549999,
+        36.356242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 15,
+      "native_net": "P2_5",
+      "silk": "P2.5",
+      "text_center_mm": [
+        37.18282,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        36.664028,
+        13.549999,
+        37.625971,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 16,
+      "native_net": "P2_4",
+      "silk": "P2.4",
+      "text_center_mm": [
+        38.47218,
+        14.868095
+      ],
+      "glyph_bounds_mm": [
+        37.915524,
+        13.549999,
+        38.914475,
+        16.109999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 17,
+      "native_net": "IO_3V3",
+      "silk": "3V3",
+      "text_center_mm": [
+        39.722704,
+        14.583236
+      ],
+      "glyph_bounds_mm": [
+        39.204143,
+        13.549999,
+        40.165855,
+        15.653712
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 18,
+      "native_net": "P2_6",
+      "silk": "P2.6",
+      "text_center_mm": [
+        40.992704,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        40.474143,
+        13.549999,
+        41.435855,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 19,
+      "native_net": "P2_7",
+      "silk": "P2.7",
+      "text_center_mm": [
+        42.263044,
+        14.868271
+      ],
+      "glyph_bounds_mm": [
+        41.744483,
+        13.549999,
+        42.705515,
+        16.110175
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 20,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        43.532704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        43.013756,
+        13.549999,
+        43.976242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 21,
+      "native_net": "P3_1",
+      "silk": "P3.1",
+      "text_center_mm": [
+        44.802963,
+        14.829999
+      ],
+      "glyph_bounds_mm": [
+        44.283884,
+        13.549999,
+        45.246114,
+        16.071903
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 22,
+      "native_net": "P3_0",
+      "silk": "P3.0",
+      "text_center_mm": [
+        46.072704,
+        14.831324
+      ],
+      "glyph_bounds_mm": [
+        45.554143,
+        13.549999,
+        46.515855,
+        16.073228
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 23,
+      "native_net": "P3_3",
+      "silk": "P3.3",
+      "text_center_mm": [
+        47.342704,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        46.824143,
+        13.549999,
+        47.785855,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 24,
+      "native_net": "P3_2",
+      "silk": "P3.2",
+      "text_center_mm": [
+        48.612704,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        48.094143,
+        13.549999,
+        49.055855,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 25,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        49.882704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        49.363756,
+        13.549999,
+        50.326242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 26,
+      "native_net": "P3_4",
+      "silk": "P3.4",
+      "text_center_mm": [
+        51.171752,
+        14.868095
+      ],
+      "glyph_bounds_mm": [
+        50.615096,
+        13.549999,
+        51.614903,
+        16.109999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 27,
+      "native_net": "P3_6",
+      "silk": "P3.6",
+      "text_center_mm": [
+        52.422704,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        51.904143,
+        13.549999,
+        52.865855,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 28,
+      "native_net": "P3_5",
+      "silk": "P3.5",
+      "text_center_mm": [
+        53.69282,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        53.174028,
+        13.549999,
+        54.135971,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 29,
+      "native_net": "P3_7",
+      "silk": "P3.7",
+      "text_center_mm": [
+        54.962704,
+        14.868271
+      ],
+      "glyph_bounds_mm": [
+        54.444143,
+        13.549999,
+        55.405855,
+        16.110175
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 30,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        56.232704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        55.713756,
+        13.549999,
+        56.676242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 31,
+      "native_net": "P4_1",
+      "silk": "P4.1",
+      "text_center_mm": [
+        57.52218,
+        14.829999
+      ],
+      "glyph_bounds_mm": [
+        56.965524,
+        13.549999,
+        57.964475,
+        16.071903
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 32,
+      "native_net": "P4_0",
+      "silk": "P4.0",
+      "text_center_mm": [
+        58.791752,
+        14.831324
+      ],
+      "glyph_bounds_mm": [
+        58.235096,
+        13.549999,
+        59.234903,
+        16.073228
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 33,
+      "native_net": "P4_2",
+      "silk": "P4.2",
+      "text_center_mm": [
+        60.06218,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        59.505524,
+        13.549999,
+        60.504475,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 34,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        61.312704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        60.793756,
+        13.549999,
+        61.756242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 35,
+      "native_net": "P4_4",
+      "silk": "P4.4",
+      "text_center_mm": [
+        62.60218,
+        14.868095
+      ],
+      "glyph_bounds_mm": [
+        62.045524,
+        13.549999,
+        63.044475,
+        16.109999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 36,
+      "native_net": "P4_3",
+      "silk": "P4.3",
+      "text_center_mm": [
+        63.871752,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        63.315096,
+        13.549999,
+        64.314903,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 37,
+      "native_net": "P4_6",
+      "silk": "P4.6",
+      "text_center_mm": [
+        65.141752,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        64.585096,
+        13.549999,
+        65.584903,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 38,
+      "native_net": "P4_5",
+      "silk": "P4.5",
+      "text_center_mm": [
+        66.411752,
+        14.830855
+      ],
+      "glyph_bounds_mm": [
+        65.855096,
+        13.549999,
+        66.854903,
+        16.072759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 39,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        67.662704,
+        14.697992
+      ],
+      "glyph_bounds_mm": [
+        67.143756,
+        13.549999,
+        68.106242,
+        15.845983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J9",
+      "pin": 40,
+      "native_net": "P4_7",
+      "silk": "P4.7",
+      "text_center_mm": [
+        68.952092,
+        14.868271
+      ],
+      "glyph_bounds_mm": [
+        68.395436,
+        13.549999,
+        69.394563,
+        16.110175
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 1,
+      "native_net": "IO_3V3",
+      "silk": "IO3V3",
+      "text_center_mm": [
+        19.402704,
+        18.74276
+      ],
+      "glyph_bounds_mm": [
+        18.884143,
+        17.099999,
+        19.845855,
+        20.346568
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 2,
+      "native_net": "5V",
+      "silk": "5V",
+      "text_center_mm": [
+        20.67282,
+        17.828475
+      ],
+      "glyph_bounds_mm": [
+        20.154028,
+        17.099999,
+        21.115971,
+        18.48099
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 3,
+      "native_net": "P5_0",
+      "silk": "P5.0",
+      "text_center_mm": [
+        21.942819,
+        18.381324
+      ],
+      "glyph_bounds_mm": [
+        21.424027,
+        17.099999,
+        22.38597,
+        19.623228
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 4,
+      "native_net": "P5_1",
+      "silk": "P5.1",
+      "text_center_mm": [
+        23.212963,
+        18.379999
+      ],
+      "glyph_bounds_mm": [
+        22.693884,
+        17.099999,
+        23.656114,
+        19.621903
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 5,
+      "native_net": "P5_2",
+      "silk": "P5.2",
+      "text_center_mm": [
+        24.482819,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        23.964027,
+        17.099999,
+        24.92597,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 6,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        25.752704,
+        18.247992
+      ],
+      "glyph_bounds_mm": [
+        25.233756,
+        17.099999,
+        26.196242,
+        19.395983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 7,
+      "native_net": "P5_3",
+      "silk": "P5.3",
+      "text_center_mm": [
+        27.02282,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        26.504028,
+        17.099999,
+        27.465971,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 8,
+      "native_net": "P5_4",
+      "silk": "P5.4",
+      "text_center_mm": [
+        28.311752,
+        18.418095
+      ],
+      "glyph_bounds_mm": [
+        27.755096,
+        17.099999,
+        28.754903,
+        19.659999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 9,
+      "native_net": "P5_5",
+      "silk": "P5.5",
+      "text_center_mm": [
+        29.56282,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        29.044028,
+        17.099999,
+        30.005971,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 10,
+      "native_net": "P5_6",
+      "silk": "P5.6",
+      "text_center_mm": [
+        30.83282,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        30.314028,
+        17.099999,
+        31.275971,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 11,
+      "native_net": "P5_7",
+      "silk": "P5.7",
+      "text_center_mm": [
+        32.10282,
+        18.418271
+      ],
+      "glyph_bounds_mm": [
+        31.584028,
+        17.099999,
+        32.545971,
+        19.660175
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 12,
+      "native_net": "P6_0",
+      "silk": "P6.0",
+      "text_center_mm": [
+        33.372704,
+        18.381324
+      ],
+      "glyph_bounds_mm": [
+        32.854143,
+        17.099999,
+        33.815855,
+        19.623228
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 13,
+      "native_net": "P6_1",
+      "silk": "P6.1",
+      "text_center_mm": [
+        34.642963,
+        18.379999
+      ],
+      "glyph_bounds_mm": [
+        34.123884,
+        17.099999,
+        35.086114,
+        19.621903
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 14,
+      "native_net": "P6_2",
+      "silk": "P6.2",
+      "text_center_mm": [
+        35.912704,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        35.394143,
+        17.099999,
+        36.355855,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 15,
+      "native_net": "P6_3",
+      "silk": "P6.3",
+      "text_center_mm": [
+        37.182704,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        36.664143,
+        17.099999,
+        37.625855,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 16,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        38.452704,
+        18.247992
+      ],
+      "glyph_bounds_mm": [
+        37.933756,
+        17.099999,
+        38.896242,
+        19.395983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 17,
+      "native_net": "P6_4",
+      "silk": "P6.4",
+      "text_center_mm": [
+        39.741752,
+        18.418095
+      ],
+      "glyph_bounds_mm": [
+        39.185096,
+        17.099999,
+        40.184903,
+        19.659999
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 18,
+      "native_net": "P6_5",
+      "silk": "P6.5",
+      "text_center_mm": [
+        40.99282,
+        18.380855
+      ],
+      "glyph_bounds_mm": [
+        40.474028,
+        17.099999,
+        41.435971,
+        19.622759
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 19,
+      "native_net": "3V3",
+      "silk": "3V3",
+      "text_center_mm": [
+        42.262704,
+        18.133236
+      ],
+      "glyph_bounds_mm": [
+        41.744143,
+        17.099999,
+        42.705855,
+        19.203712
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 20,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        43.532704,
+        18.247992
+      ],
+      "glyph_bounds_mm": [
+        43.013756,
+        17.099999,
+        43.976242,
+        19.395983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 21,
+      "native_net": "1V25",
+      "silk": "1V25",
+      "text_center_mm": [
+        44.802963,
+        18.514189
+      ],
+      "glyph_bounds_mm": [
+        44.283884,
+        17.099999,
+        45.246114,
+        19.928378
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 22,
+      "native_net": "CORE_0V9",
+      "silk": "C0V9",
+      "text_center_mm": [
+        46.072704,
+        18.533705
+      ],
+      "glyph_bounds_mm": [
+        45.554143,
+        17.099999,
+        46.515855,
+        19.967411
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 23,
+      "native_net": "PERIPH_1V25",
+      "silk": "PER1V25",
+      "text_center_mm": [
+        47.342703,
+        19.676094
+      ],
+      "glyph_bounds_mm": [
+        46.823624,
+        17.099999,
+        47.786373,
+        22.213236
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 24,
+      "native_net": "A_1V25",
+      "silk": "A1V25",
+      "text_center_mm": [
+        48.612963,
+        18.857046
+      ],
+      "glyph_bounds_mm": [
+        48.093884,
+        17.099999,
+        49.056114,
+        20.690282
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 25,
+      "native_net": "STH_1V25",
+      "silk": "S1V25",
+      "text_center_mm": [
+        49.882963,
+        18.895141
+      ],
+      "glyph_bounds_mm": [
+        49.363884,
+        17.099999,
+        50.326114,
+        20.690283
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 26,
+      "native_net": "EST_1V25",
+      "silk": "E1V25",
+      "text_center_mm": [
+        51.152963,
+        18.876094
+      ],
+      "glyph_bounds_mm": [
+        50.633884,
+        17.099999,
+        51.596114,
+        20.613236
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 27,
+      "native_net": "HDMI_1V25",
+      "silk": "H1V25",
+      "text_center_mm": [
+        52.422963,
+        18.933236
+      ],
+      "glyph_bounds_mm": [
+        51.903884,
+        17.099999,
+        52.866114,
+        20.727521
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 28,
+      "native_net": "MIPI_1V25",
+      "silk": "M1V25",
+      "text_center_mm": [
+        53.692963,
+        18.971332
+      ],
+      "glyph_bounds_mm": [
+        53.173884,
+        17.099999,
+        54.136114,
+        20.80429
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 29,
+      "native_net": "PLL_1V25",
+      "silk": "P1V25",
+      "text_center_mm": [
+        54.962963,
+        18.914189
+      ],
+      "glyph_bounds_mm": [
+        54.443884,
+        17.099999,
+        55.406114,
+        20.689426
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 30,
+      "native_net": "DDR_PHY_1V25",
+      "silk": "DP1V25",
+      "text_center_mm": [
+        56.232963,
+        19.314189
+      ],
+      "glyph_bounds_mm": [
+        55.713884,
+        17.099999,
+        56.676114,
+        21.489426
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 31,
+      "native_net": "DDR_K_1V5",
+      "silk": "DK1V5",
+      "text_center_mm": [
+        57.502738,
+        18.933236
+      ],
+      "glyph_bounds_mm": [
+        56.983659,
+        17.099999,
+        57.946339,
+        20.727521
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 32,
+      "native_net": "DDR_PHY_1V5",
+      "silk": "DP1V5",
+      "text_center_mm": [
+        58.772963,
+        18.933236
+      ],
+      "glyph_bounds_mm": [
+        58.253884,
+        17.099999,
+        59.216114,
+        20.727521
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 33,
+      "native_net": "DDR_PLL_3V3",
+      "silk": "DP3V3",
+      "text_center_mm": [
+        60.042704,
+        18.933236
+      ],
+      "glyph_bounds_mm": [
+        59.524143,
+        17.099999,
+        60.485855,
+        20.727521
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 34,
+      "native_net": "PLL_3V3",
+      "silk": "P3V3",
+      "text_center_mm": [
+        61.312704,
+        18.533236
+      ],
+      "glyph_bounds_mm": [
+        60.794143,
+        17.099999,
+        61.755855,
+        19.927521
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 35,
+      "native_net": "USB_3V3",
+      "silk": "U3V3",
+      "text_center_mm": [
+        62.582704,
+        18.552284
+      ],
+      "glyph_bounds_mm": [
+        62.064143,
+        17.099999,
+        63.025855,
+        19.966472
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 36,
+      "native_net": "AO_3V3",
+      "silk": "AO3V3",
+      "text_center_mm": [
+        63.852704,
+        18.895141
+      ],
+      "glyph_bounds_mm": [
+        63.334143,
+        17.099999,
+        64.295855,
+        20.766472
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 37,
+      "native_net": "PWR_EN",
+      "silk": "PWREN",
+      "text_center_mm": [
+        65.122693,
+        19.028863
+      ],
+      "glyph_bounds_mm": [
+        64.603635,
+        17.099999,
+        65.566363,
+        20.956481
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 38,
+      "native_net": "RESET_N",
+      "silk": "RESET",
+      "text_center_mm": [
+        66.392444,
+        18.913334
+      ],
+      "glyph_bounds_mm": [
+        65.873883,
+        17.099999,
+        66.836114,
+        20.612381
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 39,
+      "native_net": "DDR_VREF",
+      "silk": "VREF",
+      "text_center_mm": [
+        67.662444,
+        18.513333
+      ],
+      "glyph_bounds_mm": [
+        67.143883,
+        17.099999,
+        68.106114,
+        19.965617
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J10",
+      "pin": 40,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        68.932704,
+        18.247992
+      ],
+      "glyph_bounds_mm": [
+        68.413756,
+        17.099999,
+        69.376242,
+        19.395983
+      ],
+      "text_height_mm": 0.8,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 1,
+      "native_net": "IO_3V3",
+      "silk": "VTREF",
+      "text_center_mm": [
+        73.041183,
+        14.922857
+      ],
+      "glyph_bounds_mm": [
+        72.468884,
+        12.999999,
+        73.531116,
+        16.889427
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 2,
+      "native_net": "SWCLK",
+      "silk": "SWCLK",
+      "text_center_mm": [
+        75.581442,
+        15.11702
+      ],
+      "glyph_bounds_mm": [
+        75.008646,
+        12.999999,
+        76.071352,
+        17.233589
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 3,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        78.121442,
+        14.281325
+      ],
+      "glyph_bounds_mm": [
+        77.548756,
+        12.999999,
+        78.611241,
+        15.562649
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 4,
+      "native_net": "SWDIO",
+      "silk": "SWDIO",
+      "text_center_mm": [
+        80.661442,
+        14.988467
+      ],
+      "glyph_bounds_mm": [
+        80.088646,
+        12.999999,
+        81.151352,
+        16.976465
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 5,
+      "native_net": "RESET_N",
+      "silk": "RESET",
+      "text_center_mm": [
+        83.201182,
+        15.030001
+      ],
+      "glyph_bounds_mm": [
+        82.628883,
+        13.0,
+        83.691115,
+        16.931429
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    },
+    {
+      "ref": "J7",
+      "pin": 6,
+      "native_net": "GND",
+      "silk": "GND",
+      "text_center_mm": [
+        85.741442,
+        14.281325
+      ],
+      "glyph_bounds_mm": [
+        85.168756,
+        12.999999,
+        86.231241,
+        15.562649
+      ],
+      "text_height_mm": 0.9,
+      "stroke_mm": 0.15
+    }
+  ],
+  "header_map_convention": "For each physical column, odd pin label left / even pin label right. J9 upper legend band; J10 lower legend band. Pin 1/2 and 39/40 are marked at each connector.",
   "text_height_mm": 0.8,
   "stroke_mm": 0.13,
-  "status": "Component references and header identities placed; verify visual ownership and service-pad pin map"
+  "status": "Native glyph bounds checked against pads, populated bodies, silk and other labels; populated render review also required"
 }

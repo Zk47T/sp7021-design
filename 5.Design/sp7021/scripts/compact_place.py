@@ -50,42 +50,43 @@ def put(r,x,y,a=0,side='F'):
  return f
 
 def padxy(r,n):return xy(next(p for p in F[r].Pads() if p.GetNumber()==str(n)).GetPosition())
-# Long board. GPIO north, SD west, HDMI east, USB/clock south.
-put('U1',46,25.5,270)
+# Long board: headers north, power/SD/debug west, HDMI east, OTG/clock south.
+put('U1',46,34,270)
 put('J9',20,4.4,90)
 put('J10',20,10.5,90)
 put('J2',6.9,25,90)
 put('J8',86,28.5,90)
-for r,x in [('J1',15),('J3',40),('J4',66)]:put(r,x,46.5)
-put('J7',77.5,10,90)
-put('J5',23,40,0,'B')
+put('J1',3.5,12.2,270);put('J3',3.5,37.8,270);put('J4',66,46.5)
+put('J7',73,10,90)
+put('J5',21,45.5,0,'B')
 # Side actuators reach the bottom outline; keep these positions fixed.
 put('SW1',74.5,48.2,0);put('SW2',80.5,48.2,0)
 # J10 replaces the former rail bank; edge ground lands remain.
-put('TP23',7.5,39.5);put('TP24',86,39.8)
+put('TP23',11,43);put('TP24',86,39.8)
 # Board-only M2.5 mounting holes; allow access independent of plugs.
 for i,(x,y) in enumerate([(3.5,3.5),(86.5,3.5),(3.5,46.5),(86.5,46.5)],1):
  f=k.FootprintLoad(str(P/'footprints/MountingHole.pretty'),'MountingHole_2.7mm_M2.5');r='H'+str(i);f.SetReference(r);f.SetValue('M2.5 NPTH');f.SetFPID(k.LIB_ID('MountingHole','MountingHole_2.7mm_M2.5'));f.SetAttributes(f.GetAttributes() | k.FP_BOARD_ONLY);f.SetExcludedFromBOM(True);f.SetExcludedFromPosFiles(True);b.Add(f);F[r]=f;put(r,x,y)
 # Functional placement: converter switch pads first, input loops and feedback next.
-for r,x,y,a,side in [('L5',29.8,22.9,180,'F'),('L6',62.2,20.1,0,'F'),('C14',32.5,22.5,180,'B'),('C13',32.5,19.2,180,'B'),('L3',25,31.6,90,'F'),('R3',27,18,0,'F'),('C17',24.2,21,90,'F'),('C18',24.2,25,90,'F'),('C19',20.8,21,90,'F'),('C20',20.8,24.5,90,'F'),('C16',59.8,18.9,0,'B'),('C15',64.5,16.5,0,'B'),('L4',72,13.5,90,'F'),('C21',68,18.3,90,'F'),('C22',68,22.5,90,'F'),('C23',71.3,18.3,90,'F'),('C24',71.3,22,90,'F'),('C25',60,15,90,'B'),('C26',56.2,15,90,'B'),('R5',72,6.8,90,'F')]:put(r,x,y,a,side)
+for r,x,y,a,side in [('L5',29.8,22.9,180,'F'),('L6',62.2,20.1,0,'F'),('C14',32.5,22.5,180,'B'),('C13',32.5,19.2,180,'B'),('L3',25,31.6,90,'F'),('R3',27,18,0,'F'),('C17',24.2,21,90,'F'),('C18',24.2,25,90,'F'),('C19',20.8,21,90,'F'),('C20',20.8,24.5,90,'F'),('C16',59.8,18.9,0,'B'),('C15',64.5,16.5,0,'B'),('L4',73,20,90,'F'),('C21',68,18.3,90,'B'),('C22',68,22.5,90,'B'),('C23',71.3,18.3,90,'B'),('C24',71.3,22,90,'B'),('C25',60,15,90,'B'),('C26',56.2,15,90,'B'),('R5',75,6.5,90,'B')]:put(r,x,y+(8.5 if r not in ['L4','R5'] else 0),a,side)
 for u,l,cin,chf,cb,co1,co2,x,y in [('U2','L1','C6','C7','C3','C4','C5',16,17),('U3','L2','C11','C12','C8','C9','C10',16,29)]:
  for r,xx,yy,a in [(u,x,y,0),(l,x+7,y,0),(cin,x,y-5.4,0),(chf,x,y-2.7,0),(cb,x,y+3.3,180),(co1,x+13.1,y-2.4,90),(co2,x+13.1,y+2.4,90)]:put(r,xx,yy,a,'B')
 put('R1',12,30.1,0,'B');put('R2',12,32.3,180,'B')
 put('R40',33.3,14.4,0,'B');put('R41',36.6,14.4,0,'B')
-for r,x,y,a in [('F1',15,36,90),('C1',19.3,35.5,90),('C2',19.3,40.3,90),('Y1',45.8,39.5,0),('C74',42,39.5,180),('C75',49.6,39.5,0),('R4',48.5,43.3,0),('R6',59.4,34.4,0),('R10',60,25.2,0),]:put(r,x,y,a)
+for r,x,y,a in [('F1',12,11.5,0),('C1',13,15.5,0),('C2',17,7,90),('Y1',45.8,47.6,0),('C74',42,47.6,180),('C75',49.6,47.6,0),('R4',53,47,0),('R6',59.4,42.9,0),('R10',60,33.7,0),]:put(r,x,y,a)
 # USB data protectors immediately behind each receptacle's row.
-put('U8',66,39,0);put('U15',36.5,41,0)
+put('U8',66,39,0);put('U15',11.5,38.5,270)
 # Clock/reset/debug functional groups, moved below where they do not obstruct top soldering.
-for r,x,y,a,side in [('U4',73,39.4,0,'B'),('C79',73,35.5,0,'B'),('R7',76.5,39,90,'B'),('U5',37,38,90,'B'),('U6',30,43,0,'B'),('U7',73.5,37.5,0,'F'),('U12',59,42,0,'F'),('U13',64,40,0,'B'),('U14',73.2,28.5,90,'F'),('U16',25,46,0,'B'),('U17',28.8,40,270,'F'),('Y3',28.8,35.2,0,'F'),('Q4',42,42,0,'B'),('Q1',77.5,34.5,0,'B'),('Q2',79,27,180,'B'),('Q3',77.5,30,0,'B'),('C89',75.5,15.2,0,'B')]:put(r,x,y,a,side)
-for r,x,y,a in [('R19',31.5,32.1,0),('U9',17,27,90),('U10',17,22,90),('U11',17,17,90)]:put(r,x,y,a)
+for r,x,y,a,side in [('U4',73,39.4,0,'B'),('C79',73,35.5,0,'B'),('R7',76.5,39,90,'B'),('U5',29,39,90,'B'),('U6',35,46,0,'B'),('U7',73.5,37.5,0,'F'),('U12',59,42,0,'F'),('U13',64,40,0,'B'),('U14',73.2,28.5,90,'F'),('U16',12.5,46,0,'B'),('U17',19,39,270,'F'),('Y3',19,34.2,0,'F'),('Q4',37,42,0,'B'),('Q1',77.5,34.5,0,'B'),('Q2',79,27,180,'B'),('Q3',77.5,30,0,'B'),('C89',75.5,15.2,0,'B')]:put(r,x,y,a,side)
+for r,x,y,a in [('R19',31.5,32.1,0),('U9',17,29,90),('U10',21.5,25.5,90),('U11',27,25.5,90)]:put(r,x,y,a)
 put('C82',11.8,20,90,'B');put('C83',11.8,23,90,'B')
-for r,x,y,a in [('Y2',51.2,33.5,0),('C76',48.3,34,90),('C77',54.2,34,90),('C78',58,34,90),('R8',56.4,18.9,0),('R9',64,19,0),('C80',53.5,16.5,0),('C81',53.5,21.7,180)]:put(r,x,y,a,'B')
+for r,x,y,a in [('Y2',49.2,33.5,0),('C76',46.3,34,90),('C77',52.2,34,90),('C78',53.5,37.9,90),('R8',56.4,18.9,0),('R9',64,19,0),('C80',53.5,16.5,0),('C81',53.5,21.7,180)]:put(r,x,y+8.5,a,'B')
 # Place IC bypasses before secondary rail filters, with real supply-pin ownership.
-for r,x,y,a,side in [('C84',42,33,90,'B'),('C86',33.5,44,90,'B'),('C88',73.5,34,0,'F'),('C90',69.6,38.5,90,'F'),('C91',56.8,44,90,'F'),('C92',64,36.7,0,'B'),('C93',67.3,25.8,90,'F'),('C94',77.8,33.3,0,'F'),('C95',77.6,28,90,'F'),('C96',21.5,46.4,90,'B'),('C97',28.5,46.4,90,'B'),('C98',33,42.5,0,'F'),('C99',25.3,35.2,180,'F'),('C100',32.3,35.2,0,'F'),('C101',25,38.5,180,'F'),('R46',33,39,90,'F'),('R44',26,44.2,90,'F'),('R45',22.6,42,0,'F'),('R47',42.5,38.5,90,'B'),('R48',46,42,90,'B'),('R49',30,39.5,90,'B'),('R26',20,43,90,'B'),('R27',35.2,33.2,0,'B'),('R28',39,32.5,0,'B'),('R50',37.5,30,0,'B'),('R51',42,29.8,0,'B')]:put(r,x,y,a,side)
+for r,x,y,a,side in [('C84',33.2,35,90,'B'),('C86',38.5,46,90,'B'),('C88',73.5,34,0,'F'),('C90',69.6,38.5,90,'F'),('C91',56.8,44,90,'F'),('C92',64,36.7,0,'B'),('C93',67.3,25.8,90,'F'),('C94',77.8,33.3,0,'F'),('C95',77.6,28,90,'F'),('C96',9,46.4,90,'B'),('C97',16,46.4,90,'B'),('C98',23.2,41.5,0,'F'),('C99',15.5,34.2,180,'F'),('C100',22.5,34.2,0,'F'),('C101',18.2,35.6,90,'B'),('R46',23.2,38,90,'F'),('R44',16.2,43.2,90,'F'),('R45',12.8,41,0,'F'),('R47',28.5,34,90,'B'),('R48',39,44,90,'B'),('R49',32,46,90,'B'),('R26',21,45,90,'B')]:put(r,x,y,a,side)
 # No parts beneath exposed pad; preserve top fanout space and local oscillator corridors.
-ep=box(40.9,20.4,51.1,30.6)
-bridge_ep=box(27.25,38.45,30.35,41.55)
-reserved={'F':[box(33.6,13.1,58.4,37.9)],'B':[ep,bridge_ep]}
+ep=box(40.9,28.9,51.1,39.1)
+bridge_ep=box(17.45,37.45,20.55,40.55)
+legend_strip=box(16.8,13.35,70,22.4)
+reserved={'F':[box(33.6,21.6,58.4,46.4),legend_strip],'B':[ep,bridge_ep]}
 # Placement candidates are accepted only against actual courtyards and both-side THT access.
 def free(r,g,side,margin=.15):
  x0,y0,x1,y1=g.bounds
@@ -111,7 +112,7 @@ legalization=[]
 for r,(x,y,a,side) in manual.items():
  if r in fixed:continue
  # Top functional power/crystal components are explicitly allowed just outside the SoC courtyard.
- saved=reserved[side];reserved[side]=[ep,bridge_ep] if side=='B' else []
+ saved=reserved[side];reserved[side]=[ep,bridge_ep] if side=='B' else [legend_strip]
  options=[(math.hypot(dx,dy),x+dx,y+dy,a,side) for dx in [i*.4 for i in range(-12,13)] for dy in [i*.4 for i in range(-12,13)]]
  choose(r,options)
  if placed[r]!=(x,y,a,side):legalization.append({'ref':r,'requested':[x,y,a,side],'actual':placed[r]})
@@ -122,14 +123,14 @@ anchor_report={}
 # Shared legal sites prevent greedy assignment from stranding the dense DDR pins.
 sites=[];probe='C28'
 for x in [30+3.3*i for i in range(12)]:
- for y in [10.8+2.5*j for j in range(12)]:
-  if not (51.5<x<65.5 and 18<y<31.5) and free(probe,bounds(setpose(probe,x,y,0,'B')),'B'):sites.append((x,y,'B'))
+ for y in [19.3+2.5*j for j in range(12)]:
+  if not (51.5<x<65.5 and 26.5<y<40) and free(probe,bounds(setpose(probe,x,y,0,'B')),'B'):sites.append((x,y,'B'))
 for x in [53.5,56.8,60.1,63.4]:
- for y in [21.4,23.9,26.4,28.9]:
+ for y in [29.9,32.4,34.9,37.4]:
   if free(probe,bounds(setpose(probe,x,y,0,'B')),'B'):sites.append((x,y,'B'))
-saved=reserved['F'];reserved['F']=[]
+saved=reserved['F'];reserved['F']=[legend_strip]
 for x in [59.3,62.6,65.9]:
- for y in [27.5,30,32.5]:
+ for y in [36,38.5,41]:
   if free(probe,bounds(setpose(probe,x,y,0,'F')),'F'):sites.append((x,y,'F'))
 reserved['F']=saved
 items=list(anchors.items());cost=[];choices={}
@@ -214,8 +215,9 @@ for r,f in F.items():
  g=regions[r];x0,y0,x1,y1=g.bounds;t=f.Reference();t.SetVisible(True);t.SetPosition(V((x0+x1)/2,y0-.65));t.SetTextAngle(k.EDA_ANGLE(0,k.DEGREES_T));t.SetTextSize(V(.8,.8));t.SetTextThickness(k.FromMM(.13));t.SetLayer(k.F_SilkS if sides[r]=='F' else k.B_SilkS);t.SetMirrored(sides[r]=='B');f.Value().SetVisible(False)
 def text(s,x,y,size=1,layer=k.F_SilkS):
  t=k.PCB_TEXT(b);t.SetText(s);t.SetPosition(V(x,y));t.SetTextSize(V(size,size));t.SetTextThickness(k.FromMM(.15));t.SetLayer(layer);t.SetMirrored(layer==k.B_SilkS);b.Add(t)
-for s,x,y in [('POWER 5V',15,49),('DEBUG+UART',40,49),('USB OTG',66,49),('BPI-F2S GPIO',44,1),('HDMI',85,17),('SD BOOT',6,16),('RESET',74.5,45),('USB BOOT',80.5,45)]:text(s,x,y,.8)
-text('SP7021 A3 - UNROUTED',46,25.5,1.2,k.B_SilkS)
+for s,x,y in [('POWER 5V',12,7.5),('DEBUG+UART',13,43),('USB OTG',66,49),('BPI-F2S GPIO',44,1),('HDMI',85,17),('SD BOOT',6,16),('RESET',74.5,45),('USB BOOT',80.5,45)]:text(s,x,y,.8)
+text('SP7021 A4 - UNROUTED',46,34,1.2,k.B_SilkS)
+# Pin legends must remain visible after population.
 # Only EP keepout is hard; all functional routing corridors remain under engineering review.
 def keepout(name,g,layers,via=False,footprints=False):
  z=k.ZONE(b);z.SetIsRuleArea(True);z.SetZoneName(name);ls=k.LSET()
@@ -223,7 +225,8 @@ def keepout(name,g,layers,via=False,footprints=False):
  z.SetLayerSet(ls);z.SetDoNotAllowVias(via);z.SetDoNotAllowTracks(False);z.SetDoNotAllowPads(False);z.SetDoNotAllowZoneFills(False);z.SetDoNotAllowFootprints(footprints);poly=z.Outline();poly.NewOutline()
  for x,y in list(g.exterior.coords)[:-1]:poly.Append(k.FromMM(x),k.FromMM(y))
  b.Add(z)
-keepout('EP177_NO_VIAS',box(41.15,20.65,50.85,30.35),[k.F_Cu,k.In1_Cu,k.In2_Cu,k.B_Cu],True)
+keepout('HEADER_LEGEND_NO_FRONT_PARTS',legend_strip,[k.F_Cu],False,True)
+keepout('EP177_NO_VIAS',box(41.15,29.15,50.85,38.85),[k.F_Cu,k.In1_Cu,k.In2_Cu,k.B_Cu],True)
 keepout('EP177_BOTTOM_ASSEMBLY_ACCESS',ep,[k.B_Cu],False,True)
 keepout('CH347F_EP_NO_VIAS',bridge_ep,[k.F_Cu,k.In1_Cu,k.In2_Cu,k.B_Cu],True)
 keepout('CH347F_EP_BOTTOM_ASSEMBLY_ACCESS',bridge_ep,[k.B_Cu],False,True)

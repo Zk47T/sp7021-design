@@ -6,7 +6,7 @@
   (title_block
     (title "SD boot, console isolation and A7 SWD")
     (date "2026-12-11")
-    (rev "A3")
+    (rev "A4")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:U1"
@@ -3344,7 +3344,7 @@
         (effects
           (font
             (size 1.27 1.27))))
-      (property "Value" "SERVICE J7"
+      (property "Value" "A7 SWD 1x6 2.54mm"
         (at 0 0 0)
         (effects
           (font
@@ -4983,7 +4983,7 @@
     (lib_id "SP7021:J7")
     (at 543.56 345.44 0)
     (unit 1)
-    (in_bom no)
+    (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid 64ff979f-a83b-5ef8-81f4-36b8f1e50c24)
@@ -4993,7 +4993,7 @@
         (font
           (size 1.27 1.27))
         (justify left)))
-    (property "Value" "SERVICE J7"
+    (property "Value" "A7 SWD 1x6 2.54mm"
       (at 525.78 321.31 0)
       (effects
         (font
@@ -5005,7 +5005,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Footprint" "SP7021:ServicePads_1x06_P2mm"
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
       (at 543.56 345.44 0)
       (effects
         (font
@@ -5017,7 +5017,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Review" "Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off."
+    (property "Review" "Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off."
       (at 543.56 345.44 0)
       (effects
         (font
@@ -5040,13 +5040,13 @@
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/022f1a78-ee1d-548e-a079-cbfe4fd6c5fb"
           (reference "J7")
           (unit 1)))))
-  (text "VTREF is sense only. External probe: remove R44/R45 first.\nJ7 is bare A7 SWD service pads; ARM926/8051 JTAG is separate J5 pads."
+  (text "VTREF is sense only. External probe: remove R44/R45 first.\nJ7 is a fitted 1x6 A7 SWD header; ARM926/8051 JTAG is separate J5 pads."
     (at 310 385 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left top))
-    (uuid 5ceb17d6-8f79-5d40-b5fb-2ddbbf351c80))
+    (uuid 5e87ed61-7ec3-531b-ab96-731f7981461a))
   (symbol
     (lib_id "SP7021:U9")
     (at 60.96 243.84 0)

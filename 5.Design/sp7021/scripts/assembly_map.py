@@ -36,12 +36,12 @@ def line(text,y,x=32,font=11):
  c.setFont('Helvetica',font);c.drawString(x,y,text)
 
 for side in ['top','bottom']:
- title('SP7021-IF A3 | '+side+' assembly view','90 x 50 mm | 205 fitted parts; 2 ground lands + 2 service-pad groups; 4 holes | 0603 imperial or larger; no 0402')
+ title('SP7021-IF A4 | '+side+' assembly view','90 x 50 mm | 206 fitted parts; 2 ground lands + 1 service-pad group; 4 holes | 0603 imperial or larger; no 0402')
  c.drawImage(str(R/('placement-'+side+'.png')),32,75,width=1120,height=660,preserveAspectRatio=True,anchor='c')
- line('Top: SD left, HDMI right, GPIO above, power / debug / OTG below. Bottom image is mirrored as viewed from below.',52)
+ line('Top: power / SD / debug on left; HDMI right; GPIO above; OTG and buttons below. Bottom image is mirrored as viewed from below.',52)
  footer();c.showPage()
 
-title('BPI-F2S physical header and service connectors','Top view: J9 pin 1 is the leftmost pad nearest the SoC; pin 2 is directly above it. USB connectors face downward.')
+title('BPI-F2S physical header and service connectors','Top view: J9 pin 1 is the leftmost pad nearest the SoC; pin 2 is directly above it. Power and debug USB-C face left; OTG faces downward.')
 rows=[['Odd pin','Native net','Even pin','Native net']]
 for n in range(1,41,2):rows.append([n,nets['J9',str(n)],n+1,nets['J9',str(n+1)]])
 table(32,H-92,[70,150,70,150],rows)
@@ -50,7 +50,7 @@ table(510,H-92,[85,180],rows)
 rows=[['J5 pin','ARM926 / 8051 JTAG']]+[[n,nets['J5',str(n)]] for n in range(1,9)]
 table(510,H-275,[85,220],rows,rowheight=20)
 y=H-485
-for text in ['J7 pin 1 is leftmost in the TOP view. Bare pads, no fitted header.',
+for text in ['J7 pin 1 is leftmost in the TOP view. Fitted 1x6, 2.54 mm through-hole header.',
              'J3 CH347F: A7 SWD + UART0 dedicated boot console.',
              'Remove R44/R45 before connecting an external A7 SWD probe.',
              'J5 on BOTTOM: square pad is pin1; odd/even columns as pad map.',
@@ -85,10 +85,35 @@ for text in ['J10: 14 added GPIOs + 22 measurement signals + 4 grounds.',
              'Use individual leads; a standard 40-pin cable will not span both.',
              'Assemble underside parts and SoC before fitting tall headers.',
              'J9/J10 centres differ by 6.10 mm; body gap is 1.02 mm nominal.',
+             'On-board map: J9 upper band; J10 lower band. Each pair is ODD / EVEN.',
+             'GPIO P1.4 means P1_4; compact rail aliases are listed on page 5.',
              'No via-in-pad, including either exposed pad. Board is UNROUTED.']:
  line(text,y,550,font=10);y-=24
 line('Header pin tables are extracted from the native schematic netlist and checked against native PCB pad nets.',180)
 line('Exact front-side pin coordinates: supplemental-header.csv. Component sides and coordinates: placement.csv.',158)
 line('High-speed USB and HDMI have no added measurement stubs. No successful hardware operation is claimed.',136)
+footer();c.showPage()
+title('On-board pin legend key','All 80 J9/J10 pins and all six J7 pins are labelled in front silkscreen, clear of populated header bodies.')
+labels=json.loads((R/'label-review.json').read_text())['pin_labels']
+rows=[['Connector pin','Silkscreen','Native net']]
+seen=set()
+for row in labels:
+ if row['silk']!=row['native_net'] and row['silk'] not in seen:
+  if row['native_net'].startswith(('P1_','P2_','P3_','P4_','P5_','P6_')):continue
+  seen.add(row['silk']);rows.append([row['ref']+'.'+str(row['pin']),row['silk'],row['native_net']])
+table(32,H-92,[120,140,210],rows,font=10,rowheight=23)
+y=H-112
+for text in ['The printed J9 map is the upper band; J10 is the lower band.',
+ 'Twenty columns align with the twenty header pin columns.',
+ 'Within a column the left legend is ODD and the right is EVEN.',
+ 'Example: J9 first column reads 3V3 / 5V = pins 1 / 2.',
+ 'Pins 1, 2, 39 and 40 are marked beside both large headers.',
+ 'P1.4 means GPIO_P1_4; use the BPI mapping for peripheral functions.',
+ 'J7 labels correspond directly to the six physical SWD pins.',
+ 'J7 VTREF is IO_3V3 sensing only. Remove R44/R45 before probing.',
+ 'J10 internal rails remain high-impedance measurement connections.',
+ 'The 0.8 mm header map uses 0.15 mm strokes; confirm fab silk process.',
+ 'Nominal rail names do not resolve the silicon-voltage qualification gate.']:
+ line(text,y,545,font=10);y-=25
 footer();c.save()
 print(R/'assembly-map.pdf')

@@ -6,7 +6,7 @@
   (title_block
     (title "SoC supply domains and decoupling")
     (date "2026-12-11")
-    (rev "A3")
+    (rev "A4")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:L7"
@@ -7894,7 +7894,7 @@
       (font
         (size 1.27 1.27))
       (justify left top))
-    (uuid 39694dc1-4b05-5189-8b87-58f9e57ae63d))
+    (uuid 2a1b663b-7326-5e53-8a7f-39d07ddb18de))
   (text "IO_3V3"
     (at 20.32 48.26 0)
     (effects

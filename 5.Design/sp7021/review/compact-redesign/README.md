@@ -12,7 +12,7 @@ the corrected schematic and a 90 x 50 mm two-sided placement. See the
   hand-soldering access require. The current placement candidate measures 90 x 50 mm.
 - HDMI at one short edge and microSD at the opposite short edge.
 - One 2 x 20, 2.54 mm GPIO header along one long edge, as explicitly selected by
-  the owner. Three USB-C receptacles along the opposite long edge.
+  the owner. A4 places power/debug USB-C beside microSD on the left; OTG remains on the bottom edge.
 - USB-C functions: dedicated board power, SoC OTG, and onboard USB debug plus
   UART console. The debug port requires a real USB bridge, not raw JTAG signals
   on a USB connector. Keep A7 SWD distinct from ARM926/8051 JTAG and resolve

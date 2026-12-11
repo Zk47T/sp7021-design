@@ -6,7 +6,7 @@
   (title_block
     (title "A7 SWD and UART isolation")
     (date "2026-12-11")
-    (rev "A3")
+    (rev "A4")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:U5"

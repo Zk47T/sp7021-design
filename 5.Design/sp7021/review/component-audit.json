@@ -1,8 +1,8 @@
 {
-  "revision": "A3",
-  "soldered_components": 205,
+  "revision": "A4",
+  "soldered_components": 206,
   "bare_rail_ground_test_pads": 2,
-  "bare_service_pad_groups": 2,
+  "bare_service_pad_groups": 1,
   "board_only_holes": 4,
   "schematic_references": 209,
   "categories": {
@@ -223,7 +223,7 @@
       ]
     },
     "CH347F SWD/UART, power and isolation": {
-      "count": 29,
+      "count": 30,
       "references": [
         "C100",
         "C101",
@@ -234,6 +234,7 @@
         "C98",
         "C99",
         "J3",
+        "J7",
         "Q4",
         "R26",
         "R27",
@@ -274,13 +275,12 @@
     "R52",
     "R53",
     "J5 header (now bare target pads)",
-    "J6 header",
-    "J7 header (now bare SWD pads)"
+    "J6 header"
   ],
   "added_soldered_components": [
     "Q4",
     "J10"
   ],
-  "net_reduction": 11,
+  "net_reduction": 10,
   "note": "References reused for changed functions are not additions/removals; U5/U6 are new device types. All parts fitted; no DNP population reduction."
 }

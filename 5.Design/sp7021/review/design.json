@@ -5081,7 +5081,7 @@
   },
   {
     "ref": "J7",
-    "value": "SERVICE J7",
+    "value": "A7 SWD 1x6 2.54mm",
     "pins": [
       [
         "1",
@@ -5122,12 +5122,12 @@
       "5": "RESET_N",
       "6": "GND"
     },
-    "footprint": "SP7021:ServicePads_1x06_P2mm",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
     "mpn": "",
     "source": "",
-    "note": "Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.",
+    "note": "Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.",
     "dnp": false,
-    "bare_pad": true
+    "bare_pad": false
   },
   {
     "ref": "U9",

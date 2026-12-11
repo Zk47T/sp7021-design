@@ -71,7 +71,7 @@ def soc(s,ns,x,y,width=40.64,right=None):
  assert not used.intersection(ns),used.intersection(ns)
  unit+=1;used.update(ns);left=ns if right is None else [n for n in ns if n not in right]
  box(s,'U1',x,y,left=left,right=right or [],width=width,unit=unit);return unit
-s=d.sheet('sp7021','Power entry and conversion','A3 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
+s=d.sheet('sp7021','Power entry and conversion','A4 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
 s.section('1. INPUT: REGULATED 5 V / 3 A SUPPLY',20,42)
 usb_c('J1','USB-C POWER / 5V 3A','5V_IN');box(s,'J1',60.96,78.74,left=['A5','B5','A6','B6','A7','B7','A8','B8'],right=['A4','A9','B4','B9','A1','A12','B1','B12','SH'],width=30.48,step=2.54)
 fuse=two('F','3A / 6V resettable','5V_IN','5V','Fuse:Fuse_1812_4532Metric','1812L300MR');passive(s,fuse,150,55.88)
@@ -214,8 +214,8 @@ passive(s4,res('10k','3V3','USB_OC_N'),279.4,287.02,True)
 # USB protection and Type-C receptacle are on the control sheet.
 s4.section('SWD: NO NOR CONFLICT',448,285)
 soc(s4,[102,103],480.06,320.04,width=35.56,right=[102,103])
-header('J7',['IO_3V3','SWCLK','GND','SWDIO','RESET_N','GND'],['VTREF_ONLY','SWCLK','GND','SWDIO','RESET_N','GND']);PARTS[-1].update(footprint='SP7021:ServicePads_1x06_P2mm',bare_pad=True,note='Bare pads, no connector. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.');box(s4,'J7',543.56,345.44,left=[1,2,3,4,5,6],width=35.56)
-s4.text('VTREF is sense only. External probe: remove R44/R45 first.\nJ7 is bare A7 SWD service pads; ARM926/8051 JTAG is separate J5 pads.',310,385,1.27)
+header('J7',['IO_3V3','SWCLK','GND','SWDIO','RESET_N','GND'],['VTREF_ONLY','SWCLK','GND','SWDIO','RESET_N','GND']);PARTS[-1].update(value='A7 SWD 1x6 2.54mm',bare_pad=False,note='Fitted 1x6 2.54 mm through-hole header. Remove R44/R45 before using external SWD probe. IO_3V3 sense only; probe must tri-state when target is off.');box(s4,'J7',543.56,345.44,left=[1,2,3,4,5,6],width=35.56)
+s4.text('VTREF is sense only. External probe: remove R44/R45 first.\nJ7 is a fitted 1x6 A7 SWD header; ARM926/8051 JTAG is separate J5 pads.',310,385,1.27)
 
 for idx,pair in enumerate([('SD_D0','SD_D1'),('SD_D2','SD_D3'),('SD_CLK_CARD','SD_CMD')]):
  ref='U'+str(9+idx)
@@ -231,7 +231,7 @@ for k in range(0,len(remaining),24):
  ns=remaining[k:k+24];x=71.12+(k//24)*139.7
  soc(s5,ns,x,139.7,width=63.5,right=ns[12:])
 s5.section('PLACEMENT BRIEF FOR THE NEXT STEP',20,255)
-s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail-sense header must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; aligned BPI + GPIO/rail 2x20 headers, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
+s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail-sense header must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; aligned BPI + GPIO/rail 2x20 headers, HDMI/SD opposite ends, power/debug USB-C beside SD; OTG on the bottom edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
 s5.text('Release holds: exact chip marking/revision and conflicting published voltage limits; EP heat removal without vias;\npassive derating / effective capacitance; crystal startup; native board DRC/parity and first article.',20,365,1.4)
 count['TP']=22 # Keep existing ground-land reference identities.
 for i in range(2):test(s5,'GND',250.19+i*45.72,228.6)

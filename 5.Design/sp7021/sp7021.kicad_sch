@@ -6,7 +6,7 @@
   (title_block
     (title "Power entry and conversion")
     (date "2026-12-11")
-    (rev "A3")
+    (rev "A4")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:J1"
@@ -5627,13 +5627,13 @@
         (bold yes))
       (justify left top))
     (uuid 52a4191a-7d04-5236-a49c-387d1e3b08d3))
-  (text "A3 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication"
+  (text "A4 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication"
     (at 15.24 22.86 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left top))
-    (uuid f610f856-3699-5eb7-9218-3d183942545a))
+    (uuid a02eb7cd-fed5-5b2d-9bb1-33bfe0eea952))
   (text "1. INPUT: REGULATED 5 V / 3 A SUPPLY"
     (at 20 42 0)
     (effects

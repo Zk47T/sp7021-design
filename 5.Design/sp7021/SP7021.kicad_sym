@@ -12948,7 +12948,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "SERVICE J7"
+    (property "Value" "A7 SWD 1x6 2.54mm"
       (at 0 0 0)
       (effects
         (font

@@ -115,7 +115,7 @@ class Drawing:
   (self.folder/'review/layout.json').write_text(json.dumps({'sheets':[s.report() for s in self.sheets],'placed_units':dict(self.placed)},indent=2)+'\n')
   # Root sheet contains power circuitry.
 
-def header(title,u):return f'(kicad_sch (version 20250114) (generator "eeschema") (uuid {u}) (paper "A2") (title_block (title {q(title)}) (date "2026-12-11") (rev "A3") (company "SP7021-IF minimal boot board | engineering review"))'
+def header(title,u):return f'(kicad_sch (version 20250114) (generator "eeschema") (uuid {u}) (paper "A2") (title_block (title {q(title)}) (date "2026-12-11") (rev "A4") (company "SP7021-IF minimal boot board | engineering review"))'
 def drawtext(t,x,y,size=1.27,bold=False):return f'(text {q(t)} (at {f(x)} {f(y)} 0) '+effects(size,'left top',bold=bold)+f' (uuid {uid((t,x,y))}))'
 
 class Sheet:
