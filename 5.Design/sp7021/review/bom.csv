@@ -4,7 +4,6 @@ J1,USB-C POWER / 5V 3A,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False
 F1,3A / 6V resettable,1812L300MR,Fuse:Fuse_1812_4532Metric,False,,,FIT
 C1,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
 C2,100n / 16V X7R,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP1,5V,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 U2,AP63203WU-7,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,,FIT
 C3,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 L1,4.7u / Isat>=3.5A,74437346047,SP7021:WE_LHMI_7030,False,,,FIT
@@ -12,7 +11,6 @@ C4,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
 C5,22u / 10V X7R,,Capacitor_SMD:C_1206_3216Metric,False,,,FIT
 C6,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C7,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP2,3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 U3,AP63201WU-7,AP63201WU-7,Package_TO_SOT_SMD:TSOT-23-6,False,https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf,,FIT
 C8,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 L2,2.2u / Isat>=3.5A,74437346022,SP7021:WE_LHMI_7030,False,,,FIT
@@ -22,7 +20,6 @@ C11,10u / 10V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C12,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 R1,34.8k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R2,62k / 0.1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
-TP3,1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L3,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C13,10u / 10V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C14,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
@@ -49,13 +46,11 @@ C29,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C30,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C31,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C32,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP4,IO_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L8,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C33,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C34,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C35,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C36,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP5,CORE_0V9,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L9,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C37,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C38,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
@@ -63,64 +58,50 @@ C39,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C40,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C41,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C42,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP6,PERIPH_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L10,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C43,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C44,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C45,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP7,A_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L11,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C46,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C47,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP8,STH_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L12,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C48,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C49,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP9,EST_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L13,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C50,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C51,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP10,HDMI_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L14,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C52,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C53,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP11,MIPI_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L15,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C54,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C55,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP12,PLL_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L16,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C56,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C57,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C58,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP13,DDR_PHY_1V25,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L17,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C59,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C60,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C61,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP14,DDR_K_1V5,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L18,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C62,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C63,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C64,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C65,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP15,DDR_PHY_1V5,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L19,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C66,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C67,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP16,DDR_PLL_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L20,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C68,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C69,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP17,PLL_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L21,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C70,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C71,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP18,USB_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 L22,60R@100MHz / 3A,ACMS160808A600,Inductor_SMD:L_0603_1608Metric,False,,Vendor reference bead: DCR <=40mR. Verify current and DC bias.,FIT
 C72,10u / 6.3V X7R,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 C73,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
-TP19,AO_3V3,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 Y1,27MHz / CL20pF,ABM8-27.000MHZ-20-D4Y-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,False,https://abracon.com/Resonators/ABM8.pdf,Load capacitors include estimated PCB/pin parasitics; measure startup/drive before release.,FIT
 C74,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C75,33p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
@@ -131,18 +112,15 @@ C77,18p / C0G,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C78,10u / 6.3V,,Capacitor_SMD:C_0805_2012Metric,False,,,FIT
 R5,0R,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R6,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
-TP20,PWR_EN,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 U4,TLV803EA30DBZR,TLV803EA30DBZR,Package_TO_SOT_SMD:SOT-23,False,https://www.ti.com/lit/ds/symlink/tlv803e.pdf,"3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix.",FIT
 C79,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 R7,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 SW1,RESET,EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,False,,,FIT
-TP21,RESET_N,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 R8,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R9,2k / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 C80,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C81,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 R10,240R / 1%,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
-TP22,DDR_VREF,,SP7021:TestPoint_D1.5_Bare,False,,"Top-side probe access, no via in test land.",BARE PCB PADS
 R11,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R12,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R13,10k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
@@ -195,6 +173,7 @@ C93,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C94,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 C95,100n / 16V,,Capacitor_SMD:C_0603_1608Metric,False,,,FIT
 J9,BPI-F2S 2x20 GPIO,,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,False,,Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.,FIT
+J10,GPIO + RAIL SENSE 2x20,,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,False,,"Custom expansion, NOT BPI/RPi pinout: 14 free GPIOs, 22 former measurement signals, four grounds. Internal rails/VREF are sense only; no loads, shunts or external voltage. GPIO requires BSP pinmux configuration.",FIT
 R40,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 R41,4.7k,,Resistor_SMD:R_0603_1608Metric,False,,,FIT
 J3,USB-C DEBUG + UART,TYPE-C-31-M-12,SP7021:USB_C_HRO_TYPE-C-31-M-12_Edge,False,,"USB2 only; duplicate D contacts must be joined locally, no test stubs. Shell to GND.",FIT

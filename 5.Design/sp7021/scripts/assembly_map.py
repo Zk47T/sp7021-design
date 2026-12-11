@@ -36,7 +36,7 @@ def line(text,y,x=32,font=11):
  c.setFont('Helvetica',font);c.drawString(x,y,text)
 
 for side in ['top','bottom']:
- title('SP7021-IF A2 | '+side+' assembly view','90 x 50 mm | 204 fitted parts; 24 bare test pads + 2 service-pad groups; 4 holes | 0603 imperial or larger; no 0402')
+ title('SP7021-IF A3 | '+side+' assembly view','90 x 50 mm | 205 fitted parts; 2 ground lands + 2 service-pad groups; 4 holes | 0603 imperial or larger; no 0402')
  c.drawImage(str(R/('placement-'+side+'.png')),32,75,width=1120,height=660,preserveAspectRatio=True,anchor='c')
  line('Top: SD left, HDMI right, GPIO above, power / debug / OTG below. Bottom image is mirrored as viewed from below.',52)
  footer();c.showPage()
@@ -66,19 +66,29 @@ line('Examples: I2C0 pins 3/5; SPI0 tutorial pins 22/24/26/28/32; PWM0..3 pins 3
 line('These are physical wiring mappings, not tested firmware demonstrations.',88)
 footer();c.showPage()
 
-title('Rail and service test-point map','All listed test points are on the front. Coordinates are millimetres from the upper-left board corner; +X right, +Y down.')
-for block in range(2):
- rows=[['Reference','Native net','X mm','Y mm']]
- for i in range(1+block*12,13+block*12):
-  ref='TP'+str(i);p=F[ref].GetPosition()
-  rows.append([ref,nets[ref,'1'],f'{k.ToMM(p.x):.2f}',f'{k.ToMM(p.y):.2f}'])
- table(32+block*570,H-100,[80,220,85,85],rows)
-line('Nominal values in net names are design identifiers, not accepted measurement limits.',300)
-line('Resolve the applicable SP7021 electrical table before power-on. Use the first-article plan in README.md.',278)
-line('Ground test points are TP23 and TP24. Never probe TMDS or USB differential lanes using added test stubs.',256)
-line('Assembly exceptions: U1 EP LQFP, U12 X2QFN and U17 CH347F QFN require paste/hot-air; passives remain 0603 or larger.',214)
-line('No via-in-pad, including U1 EP177 and U17 EP29. Thermal spreading and off-pad ground vias remain routing work.',192)
-line('Fit and inspect the underside components before installing tall top-side connectors; validate the EP solder process.',170)
-line('Full component reference, value, footprint, side and coordinates: placement.csv. This PDF is not a placement machine file.',126)
+title('J10: additional GPIO and rail measurements','Custom pinout. J9 above remains BPI-F2S; J10 below replaces TP1..22. Both headers have pin 1 at lower left in TOP view.')
+rows=[['Odd pin','Native net','Even pin','Native net']]
+for n in range(1,41,2):rows.append([n,nets['J10',str(n)],n+1,nets['J10',str(n+1)]])
+table(32,H-92,[70,170,70,170],rows)
+y=H-110
+for text in ['J10: 14 added GPIOs + 22 measurement signals + 4 grounds.',
+             'GPIO_P5_0..7 and GPIO_P6_0..5 were previously unconnected.',
+             'These are GPIO indices G_MX40..53; select functions in firmware.',
+             'Mux-register encoding is NOT the same number: see source guide.',
+             'Internal supplies and DDR_VREF: high-impedance measurement only.',
+             'Do not connect loads, shunts, or external voltage to sense pins.',
+             'Ground pins: 6, 16, 20, 40; edge ground lands: TP23 and TP24.',
+             'Pins 1/2 are IO_3V3 / 5V; external-load budget remains unqualified.',
+             'Nominal rail names are identifiers, not accepted voltage limits.',
+             'Resolve the applicable silicon supply table before power-on.',
+             'This connector is NOT another BPI or Raspberry Pi GPIO pinout.',
+             'Use individual leads; a standard 40-pin cable will not span both.',
+             'Assemble underside parts and SoC before fitting tall headers.',
+             'J9/J10 centres differ by 6.10 mm; body gap is 1.02 mm nominal.',
+             'No via-in-pad, including either exposed pad. Board is UNROUTED.']:
+ line(text,y,550,font=10);y-=24
+line('Header pin tables are extracted from the native schematic netlist and checked against native PCB pad nets.',180)
+line('Exact front-side pin coordinates: supplemental-header.csv. Component sides and coordinates: placement.csv.',158)
+line('High-speed USB and HDMI have no added measurement stubs. No successful hardware operation is claimed.',136)
 footer();c.save()
 print(R/'assembly-map.pdf')

@@ -1,10 +1,10 @@
 {
-  "revision": "A2",
-  "soldered_components": 204,
-  "bare_rail_ground_test_pads": 24,
+  "revision": "A3",
+  "soldered_components": 205,
+  "bare_rail_ground_test_pads": 2,
   "bare_service_pad_groups": 2,
   "board_only_holes": 4,
-  "schematic_references": 230,
+  "schematic_references": 209,
   "categories": {
     "SoC, converters, power filtering and decoupling": {
       "count": 102,
@@ -181,6 +181,12 @@
         "R41"
       ]
     },
+    "Additional GPIO and rail-sense header": {
+      "count": 1,
+      "references": [
+        "J10"
+      ]
+    },
     "Dedicated power USB-C and CC pulls": {
       "count": 3,
       "references": [
@@ -272,8 +278,9 @@
     "J7 header (now bare SWD pads)"
   ],
   "added_soldered_components": [
-    "Q4"
+    "Q4",
+    "J10"
   ],
-  "net_reduction": 12,
+  "net_reduction": 11,
   "note": "References reused for changed functions are not additions/removals; U5/U6 are new device types. All parts fitted; no DNP population reduction."
 }

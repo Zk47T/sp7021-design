@@ -3,13 +3,13 @@
 Standalone hardware-design repository for the SP7021 project. The repository root
 is this folder, not `/home/zk47` and not any of the nested vendor/tool repositories.
 
-The current A2 engineering candidate is **90 x 50 mm**, with HDMI and microSD at
-opposite short edges, a BPI-F2S-mapped 2x20 header, and three USB-C ports for
+The current A3 engineering candidate is **90 x 50 mm**, with HDMI and microSD at
+opposite short edges, two aligned 2x20 headers (BPI-F2S GPIO and custom GPIO/rail sense), and three USB-C ports for
 power, OTG and onboard CH347F A7 SWD/UART. Passives are 0603 imperial or larger on both
 sides. The target is the owner's reported **SP7021-IF / 512 MB**.
 
 The updated schematic and placement include edge RESET/BOOT buttons, separate
-ARM926/8051 JTAG service pads, and 204 fitted parts (12 fewer than A1). **Routing approval remains
+ARM926/8051 JTAG service pads, and 205 fitted parts (11 fewer than A1). **Routing approval remains
 on hold; this is not a fabrication or quotation release.** Native ERC and placement
 DRC pass, but electrical qualification and the layer stack still need closure.
 

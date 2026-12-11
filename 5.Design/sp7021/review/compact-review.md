@@ -1,9 +1,10 @@
-# Compact A2 engineering review — routing HOLD
+# Compact A3 engineering review — routing HOLD
 
-A2 implements CH347F A7 SWD + UART0, separate ARM926/8051 target JTAG service
-pads, and two side-push buttons at the board edge. It supersedes A1's CH347T,
+A3 replaces the 22 round rail lands with a second aligned 2x20 header: 22 measurement
+signals, 14 extra GPIOs and four grounds. The BPI J9 pinout is unchanged. It retains
+CH347F A7 SWD + UART0, separate ARM926/8051 JTAG pads and edge RESET/BOOT buttons. It supersedes A1's CH347T,
 ARM latch and boot-selector headers. The board stays 90 x 50 mm, four layers,
-HDMI east / microSD west / BPI 2x20 north / three USB-C south, assembled on both sides.
+HDMI east / microSD west / BPI + custom 2x20 north / three USB-C south, assembled on both sides.
 The owner's IF / 512 MB identification remains a target, not an inspected silicon revision.
 
 ## Completed checks
@@ -11,22 +12,21 @@ The owner's IF / 512 MB identification remains a target, not an inspected silico
 - Native ERC: zero errors/warnings. Same ignored categories as A1; no new suppression.
 - Every native component pin, net, NC, value, footprint and MPN compared to the
   generator record. All 177 SoC pads and CH347F pins 1–28 plus EP29 covered.
-- 37 independently transcribed critical SoC assertions plus 323 interface/header
+- 37 independently transcribed critical SoC assertions plus 377 interface/header
   assertions. CH347F mapping is checked separately from the former CH347T mapping.
 - Placement DRC: zero violations; schematic parity: zero issues. All component
-  reference labels placed; all rail-bank and functional legends placed.
-- 615 native unrouted connections, zero tracks/vias/pours. DRC's unconnected list
+  reference labels placed; all header and functional legends placed.
+- 633 native unrouted connections, zero tracks/vias/pours. DRC's unconnected list
   caps at 499; that is not the true remaining count. No routed acceptance is claimed.
-- Ten A2 PDF pages retained. Changed boot/interface/debug/unused pages and both
+- Ten A2-size PDF pages retained. Changed power/supply/reset/header/unused pages and both
   board sides inspected after export; local boot, crystal, reset and bypass loops
   are drawn as real wires. Unchanged pages retain their prior inspected geometry.
 - Native pad/courtyard PDFs and four-page assembly/service/rail map refreshed.
 
 ## Actual assembly count
 
-204 fitted components, down from 216 at A1 commit `595bc12`. Separately: 24 bare rail/
-ground test lands, two bare service-pad groups and four board-only mounting holes.
-There are 230 schematic references / 234 PCB footprints; bare pads are explicitly
+205 fitted components, down from 216 at A1 commit `595bc12`. Separately: two bare ground lands, two bare service-pad groups and four board-only mounting holes.
+There are 209 schematic references / 213 PCB footprints; bare pads are explicitly
 excluded from native assembly BOM/position output and marked in the CSV.
 `component-audit.json` provides a disjoint reference-by-reference category census.
 
@@ -37,6 +37,7 @@ excluded from native assembly BOM/position output and marked in the CSV.
 | microSD boot interface | 13 |
 | HDMI output | 5 |
 | BPI GPIO header and I2C pulls | 3 |
+| Additional GPIO / rail-sense header | 1 |
 | Dedicated power USB-C and CC pulls | 3 |
 | USB OTG roles, VBUS switching and protection | 22 |
 | CH347F SWD/UART, power and isolation | 29 |
@@ -84,9 +85,13 @@ A CH347 driver existing upstream is not proof of a working A7 target configurati
 
 U17 is visible beside J3; its support and isolation parts are grouped underneath.
 External buck cells remain together on the back. SoC bypasses stay owned by their
-supply pins, and filtered bulk/bead pairs stay near the relevant pin banks. The
-front rail lands are a reserved two-row bank rather than scattered large pads.
-I2C pulls are together on the back; no component is placed in the rail-label bank.
+supply pins, and filtered bulk/bead pairs stay near the relevant pin banks. The old TP1..22 bank is removed. J10 provides all its measurement nets plus 14 free
+port-5/port-6 GPIOs and four grounds. Both header bodies align at x = 20 mm; J9
+pin 1 is at y = 4.4 mm and J10 at y = 10.5 mm. The 1.02 mm nominal body gap keeps
+the two connectors distinct; the SoC lead-tip gap is 2.53 mm. Underside component
+courtyards clear the header pad edges by at least 0.45 mm in the assembly-access
+check. U2/U3 power cells were repositioned as groups; their HF input bypass
+distances remain 1.787 mm. The PCB still has 134 x 0603 passives.
 
 SW1 RESET and SW2 BOOT are at y = 48.2 mm. Their actuator fronts reach y = 50.3 mm,
 0.3 mm beyond the 50 mm outline; solder lands retain 0.555 mm copper-to-edge clearance.
@@ -122,8 +127,8 @@ General copper spacing 0.2 mm; U1 fixed-pad-only 0.17 mm exception unchanged. De
 vias 0.60/0.30 mm. No via-in-pad anywhere, including both EPs; separate bottom
 assembly-access and all-layer no-via keepouts cover U1/U17. Off-pad return paths
 and thermal spreading remain unrouted work. Functional labels are 0.8 mm or larger,
-on the relevant side. Rail names replace TP numbers on silk; the assembly map
-records both. Generic preview envelopes are declared in model-manifest.json.
+on the relevant side. J9 BPI and J10 GPIO/RAILS identities are on silk; the assembly map and
+supplemental-header.csv give the complete pin map. Generic preview envelopes are declared in model-manifest.json.
 
 ## Remaining approval gates
 
@@ -142,7 +147,7 @@ use a defensible design basis and explicitly retain prototype verification items
 
 ## Automated secondary review
 
-Fresh kicad-happy analysis has 162 findings: 143 unrouted-net findings, 10 generic
+Fresh kicad-happy analysis has 176 findings: 157 unrouted-net findings, 10 generic
 edge proximity, two fiducial, two keepout heuristics, two orientation notes, two
 thermal-via findings and one test-coverage note. Native DRC still has zero violations.
 The keepout heuristic wrongly treats each no-via area as prohibiting the owning
@@ -155,10 +160,14 @@ The edge findings cover H2/H4, J1/J2/J3/J4/J8/J9 and SW1/SW2. Connector openings
 switch actuators deliberately reach the edges; native copper clearance passes.
 Depaneling/handling still requires suitable tabs and mechanical protection.
 
-EMC analysis has six findings: missing planes/return evidence/stitching, a heuristic
-two-unnamed-domain result, J5 ground-return caution and generic cavity estimates.
+EMC analysis has seven findings: missing planes/return evidence/stitching, a heuristic
+two-unnamed-domain result, J5/J10 ground-return cautions and generic cavity estimates.
 The secondary tools ran deterministically with their LLM review disabled.
 Their hardcoded platform field is tool metadata, not evidence of a separate agent review.
+The new J10 caution counts filtered rails as signals: the actual connector has 14
+GPIOs, 22 slow rail/control measurement pins and four grounds. Use short individual
+leads and appropriate return connections; no high-speed ribbon capability is
+claimed. The 14 new PCB findings are the 14 added, still-unrouted GPIO nets.
 The numeric score is not EMC acceptance. No claim of simulated/measured compliance.
 
 ## Primary sources
@@ -178,3 +187,16 @@ The numeric score is not EMC acceptance. No claim of simulated/measured complian
 Current artifact hashes are in artifact-sha256.json. Historical A0/A1 reports are
 kept separately and must not be cited as current acceptance. No fabrication or
 quotation ZIP has been issued for this unrouted candidate.
+
+## A3 electrical-change scope
+
+`a3-header-change.json` compares native exported netlists against A2 commit
+`2dfb16b`. Exactly TP1..22 are removed, J10 is added, and 14 previously NC SoC
+GPIOs become P5_0..7/P6_0..5. Every other existing pin connection is unchanged.
+All 22 former measurement nets occur on J10. No internal supply is removed or
+reassigned as GPIO. Internal rails/VREF are for high-impedance measurement only.
+
+Primary pinmux evidence: archived `4.Docs/page/005_5-pin-multiplex-function/page.md`,
+`009_4-pin-description/page.md`, and the package-pin audit. GPIO indices 40..53
+are distinct from hardware mux-register selection codes 33..46; header wiring
+alone does not configure UART/SPI/I2C/PWM functions or supply missing firmware.

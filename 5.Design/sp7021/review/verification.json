@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "errors": [],
-  "physical_parts": 230,
+  "physical_parts": 209,
   "soc_package_pins": 177,
   "critical_pins_independently_asserted": 37,
   "erc_errors": 0,

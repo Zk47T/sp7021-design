@@ -6,16 +6,16 @@
       "5.Design/sp7021/review/independent-review.json"
     ],
     "source_hashes": {
-      "5.Design/sp7021/review/independent-review.json": "80593a01c0289f0908a7ffe0cabbd24e35f56a68affb5316871712c98ab4d498"
+      "5.Design/sp7021/review/independent-review.json": "4e8dbc417f1aa4261130560bc0251a14d4da7ca2a688ab9089bfd006b4c5cd41"
     },
-    "run_id": "20261211T002027Z-6f1460",
+    "run_id": "20261211T011358Z-6f5dd7",
     "config_hash": null,
     "upstream_artifacts": {
       "pcb": {
         "path": "5.Design/sp7021/review/independent-review.json",
-        "sha256": "80593a01c0289f0908a7ffe0cabbd24e35f56a68affb5316871712c98ab4d498",
+        "sha256": "4e8dbc417f1aa4261130560bc0251a14d4da7ca2a688ab9089bfd006b4c5cd41",
         "schema_version": "1.4.0",
-        "run_id": "20261211T002027Z-6f1460"
+        "run_id": "20261211T011358Z-6f5dd7"
       }
     }
   },
@@ -25,14 +25,14 @@
     "experimental_fields": []
   },
   "summary": {
-    "total_findings": 6,
+    "total_findings": 7,
     "categories_checked": 4,
-    "active": 6,
+    "active": 7,
     "suppressed": 0,
     "by_severity": {
       "error": 1,
       "warning": 2,
-      "info": 3
+      "info": 4
     },
     "emc_risk_score": 83.5
   },
@@ -118,6 +118,34 @@
         "layout"
       ],
       "finding_id": "emc:GP-005:x"
+    },
+    {
+      "category": "io_filtering",
+      "severity": "info",
+      "rule_id": "IO-002",
+      "confidence": "heuristic",
+      "title": "Insufficient ground pins on J10",
+      "description": "J10 (GPIO + RAIL SENSE 2x20) has 4 ground pin(s) for 32 signal pins. Recommended: at least 8 ground pins for adequate return current path and cable shielding.",
+      "components": [
+        "J10"
+      ],
+      "nets": [],
+      "recommendation": "Ensure J10 has sufficient ground pins. For high-speed interfaces, ground pins should be distributed among signal pins, not grouped at one end.",
+      "detector": "emc_io_filtering",
+      "summary": "Insufficient ground pins on J10",
+      "pins": [],
+      "evidence_source": "heuristic_rule",
+      "report_context": {
+        "section": "Io Filtering",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "suppressed": false,
+      "suppression_reason": "",
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "emc:IO-002:j10"
     },
     {
       "category": "io_filtering",
@@ -248,8 +276,8 @@
     ],
     "interface_risks": [
       {
-        "connector": "J4",
-        "value": "USB-C OTG / RECOVERY",
+        "connector": "J7",
+        "value": "SERVICE J7",
         "protocol": "unknown",
         "risk_score": 3,
         "reasons": [
@@ -266,15 +294,6 @@
         ]
       },
       {
-        "connector": "J3",
-        "value": "USB-C DEBUG + UART",
-        "protocol": "unknown",
-        "risk_score": 3,
-        "reasons": [
-          "General I/O"
-        ]
-      },
-      {
         "connector": "J2",
         "value": "microSD DM3D-SF",
         "protocol": "unknown",
@@ -284,8 +303,17 @@
         ]
       },
       {
-        "connector": "J7",
-        "value": "SERVICE J7",
+        "connector": "J10",
+        "value": "GPIO + RAIL SENSE 2x20",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J4",
+        "value": "USB-C OTG / RECOVERY",
         "protocol": "unknown",
         "risk_score": 3,
         "reasons": [
@@ -295,6 +323,15 @@
       {
         "connector": "J9",
         "value": "BPI-F2S 2x20 GPIO",
+        "protocol": "unknown",
+        "risk_score": 3,
+        "reasons": [
+          "General I/O"
+        ]
+      },
+      {
+        "connector": "J3",
+        "value": "USB-C DEBUG + UART",
         "protocol": "unknown",
         "risk_score": 3,
         "reasons": [
@@ -313,17 +350,31 @@
     ],
     "probe_points": [
       {
-        "x": 25.0,
-        "y": 31.6,
+        "x": 21.2,
+        "y": 15.6,
         "type": "inductor",
-        "ref": "L3",
+        "ref": "L10",
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
-        "x": 29.8,
-        "y": 22.9,
+        "x": 29.2,
+        "y": 15.6,
         "type": "inductor",
-        "ref": "L5",
+        "ref": "L8",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 51.2,
+        "y": 42.6,
+        "type": "inductor",
+        "ref": "L21",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 29.2,
+        "y": 28.8,
+        "type": "inductor",
+        "ref": "L9",
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
@@ -341,122 +392,31 @@
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
-        "x": 65.5,
-        "y": 14.0,
+        "x": 25.0,
+        "y": 31.6,
+        "type": "inductor",
+        "ref": "L3",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 72.0,
+        "y": 13.5,
         "type": "inductor",
         "ref": "L4",
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
-        "x": 51.2,
-        "y": 42.6,
-        "type": "inductor",
-        "ref": "L21",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 23.0,
-        "y": 13.0,
-        "type": "inductor",
-        "ref": "L1",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 68.0,
-        "y": 29.4,
-        "type": "inductor",
-        "ref": "L20",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 68.0,
-        "y": 19.4,
-        "type": "inductor",
-        "ref": "L18",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 23.0,
-        "y": 27.0,
-        "type": "inductor",
-        "ref": "L2",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 64.8,
-        "y": 13.4,
-        "type": "inductor",
-        "ref": "L17",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 52.8,
-        "y": 10.6,
+        "x": 64.0,
+        "y": 36.0,
         "type": "inductor",
         "ref": "L19",
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
-        "x": 47.2,
-        "y": 17.8,
+        "x": 29.8,
+        "y": 22.9,
         "type": "inductor",
-        "ref": "L9",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 42.8,
-        "y": 9.0,
-        "type": "inductor",
-        "ref": "L10",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 64.8,
-        "y": 33.2,
-        "type": "inductor",
-        "ref": "L13",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 48.8,
-        "y": 9.0,
-        "type": "inductor",
-        "ref": "L11",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 33.2,
-        "y": 26.6,
-        "type": "inductor",
-        "ref": "L7",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 58.0,
-        "y": 12.8,
-        "type": "inductor",
-        "ref": "L16",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 64.0,
-        "y": 23.8,
-        "type": "inductor",
-        "ref": "L14",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 33.2,
-        "y": 11.2,
-        "type": "inductor",
-        "ref": "L8",
-        "reason": "Switching inductor \u2014 highest dI/dt source"
-      },
-      {
-        "x": 23.2,
-        "y": 20.0,
-        "type": "inductor",
-        "ref": "L12",
+        "ref": "L5",
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
@@ -467,17 +427,94 @@
         "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
-        "x": 45.8,
-        "y": 39.1,
-        "type": "crystal",
-        "ref": "Y1",
-        "reason": "Crystal/oscillator \u2014 clock harmonics source"
+        "x": 23.2,
+        "y": 35.4,
+        "type": "inductor",
+        "ref": "L12",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 23.0,
+        "y": 17.0,
+        "type": "inductor",
+        "ref": "L1",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 47.2,
+        "y": 17.8,
+        "type": "inductor",
+        "ref": "L7",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 23.0,
+        "y": 29.0,
+        "type": "inductor",
+        "ref": "L2",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 29.4,
+        "type": "inductor",
+        "ref": "L17",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 19.4,
+        "type": "inductor",
+        "ref": "L16",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 12.8,
+        "type": "inductor",
+        "ref": "L18",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 68.0,
+        "y": 36.0,
+        "type": "inductor",
+        "ref": "L20",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 64.0,
+        "y": 23.8,
+        "type": "inductor",
+        "ref": "L14",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 64.8,
+        "y": 33.2,
+        "type": "inductor",
+        "ref": "L13",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
+      },
+      {
+        "x": 29.2,
+        "y": 35.4,
+        "type": "inductor",
+        "ref": "L11",
+        "reason": "Switching inductor \u2014 highest dI/dt source"
       },
       {
         "x": 28.8,
         "y": 35.2,
         "type": "crystal",
         "ref": "Y3",
+        "reason": "Crystal/oscillator \u2014 clock harmonics source"
+      },
+      {
+        "x": 45.8,
+        "y": 39.1,
+        "type": "crystal",
+        "ref": "Y1",
         "reason": "Crystal/oscillator \u2014 clock harmonics source"
       },
       {
@@ -532,12 +569,12 @@
       "suppressed_count": 0
     },
     "io_filtering": {
-      "count": 1,
+      "count": 2,
       "max_severity": "info",
       "severities": {
         "error": 0,
         "warning": 0,
-        "info": 1
+        "info": 2
       },
       "suppressed_count": 0
     },
@@ -566,22 +603,22 @@
     "board_width_mm": 90.0,
     "board_height_mm": 50.0,
     "layer_count": 4,
-    "footprint_count": 234,
+    "footprint_count": 213,
     "via_count": 0,
     "has_stackup": false
   },
   "elapsed_s": 0.002,
   "audience_summary": {
     "designer": {
-      "total_findings": 6,
+      "total_findings": 7,
       "by_severity": {
         "error": 1,
         "warning": 2,
-        "info": 3
+        "info": 4
       },
       "by_category": {
         "ground_plane": 3,
-        "io_filtering": 1,
+        "io_filtering": 2,
         "via_stitching": 1,
         "emission_estimate": 1
       },
@@ -713,17 +750,17 @@
     }
   },
   "trust_summary": {
-    "total_findings": 6,
-    "trust_level": "mixed",
+    "total_findings": 7,
+    "trust_level": "low",
     "by_confidence": {
       "deterministic": 3,
-      "heuristic": 3,
+      "heuristic": 4,
       "datasheet_backed": 0
     },
     "by_evidence_source": {
       "datasheet": 0,
       "topology": 3,
-      "heuristic_rule": 3,
+      "heuristic_rule": 4,
       "symbol_footprint": 0,
       "bom": 0,
       "geometry": 0,
@@ -733,6 +770,6 @@
   },
   "capability_mode_ref": {
     "source": "analysis/capability_mode.json",
-    "run_id": "20261211T002027Z-6f1460"
+    "run_id": "20261211T011358Z-6f5dd7"
   }
 }

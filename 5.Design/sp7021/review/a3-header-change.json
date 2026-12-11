@@ -1,0 +1,373 @@
+{
+  "baseline_commit": "2dfb16b26fe9098039fd597042957b597eae9b3e",
+  "removed": [
+    [
+      "TP1",
+      "1"
+    ],
+    [
+      "TP10",
+      "1"
+    ],
+    [
+      "TP11",
+      "1"
+    ],
+    [
+      "TP12",
+      "1"
+    ],
+    [
+      "TP13",
+      "1"
+    ],
+    [
+      "TP14",
+      "1"
+    ],
+    [
+      "TP15",
+      "1"
+    ],
+    [
+      "TP16",
+      "1"
+    ],
+    [
+      "TP17",
+      "1"
+    ],
+    [
+      "TP18",
+      "1"
+    ],
+    [
+      "TP19",
+      "1"
+    ],
+    [
+      "TP2",
+      "1"
+    ],
+    [
+      "TP20",
+      "1"
+    ],
+    [
+      "TP21",
+      "1"
+    ],
+    [
+      "TP22",
+      "1"
+    ],
+    [
+      "TP3",
+      "1"
+    ],
+    [
+      "TP4",
+      "1"
+    ],
+    [
+      "TP5",
+      "1"
+    ],
+    [
+      "TP6",
+      "1"
+    ],
+    [
+      "TP7",
+      "1"
+    ],
+    [
+      "TP8",
+      "1"
+    ],
+    [
+      "TP9",
+      "1"
+    ]
+  ],
+  "added": [
+    [
+      "J10",
+      "1"
+    ],
+    [
+      "J10",
+      "10"
+    ],
+    [
+      "J10",
+      "11"
+    ],
+    [
+      "J10",
+      "12"
+    ],
+    [
+      "J10",
+      "13"
+    ],
+    [
+      "J10",
+      "14"
+    ],
+    [
+      "J10",
+      "15"
+    ],
+    [
+      "J10",
+      "16"
+    ],
+    [
+      "J10",
+      "17"
+    ],
+    [
+      "J10",
+      "18"
+    ],
+    [
+      "J10",
+      "19"
+    ],
+    [
+      "J10",
+      "2"
+    ],
+    [
+      "J10",
+      "20"
+    ],
+    [
+      "J10",
+      "21"
+    ],
+    [
+      "J10",
+      "22"
+    ],
+    [
+      "J10",
+      "23"
+    ],
+    [
+      "J10",
+      "24"
+    ],
+    [
+      "J10",
+      "25"
+    ],
+    [
+      "J10",
+      "26"
+    ],
+    [
+      "J10",
+      "27"
+    ],
+    [
+      "J10",
+      "28"
+    ],
+    [
+      "J10",
+      "29"
+    ],
+    [
+      "J10",
+      "3"
+    ],
+    [
+      "J10",
+      "30"
+    ],
+    [
+      "J10",
+      "31"
+    ],
+    [
+      "J10",
+      "32"
+    ],
+    [
+      "J10",
+      "33"
+    ],
+    [
+      "J10",
+      "34"
+    ],
+    [
+      "J10",
+      "35"
+    ],
+    [
+      "J10",
+      "36"
+    ],
+    [
+      "J10",
+      "37"
+    ],
+    [
+      "J10",
+      "38"
+    ],
+    [
+      "J10",
+      "39"
+    ],
+    [
+      "J10",
+      "4"
+    ],
+    [
+      "J10",
+      "40"
+    ],
+    [
+      "J10",
+      "5"
+    ],
+    [
+      "J10",
+      "6"
+    ],
+    [
+      "J10",
+      "7"
+    ],
+    [
+      "J10",
+      "8"
+    ],
+    [
+      "J10",
+      "9"
+    ]
+  ],
+  "changed_existing_pins": [
+    {
+      "ref": "U1",
+      "pin": "47",
+      "before": "NC",
+      "after": "P5_0"
+    },
+    {
+      "ref": "U1",
+      "pin": "48",
+      "before": "NC",
+      "after": "P5_1"
+    },
+    {
+      "ref": "U1",
+      "pin": "49",
+      "before": "NC",
+      "after": "P5_2"
+    },
+    {
+      "ref": "U1",
+      "pin": "50",
+      "before": "NC",
+      "after": "P5_3"
+    },
+    {
+      "ref": "U1",
+      "pin": "51",
+      "before": "NC",
+      "after": "P5_4"
+    },
+    {
+      "ref": "U1",
+      "pin": "52",
+      "before": "NC",
+      "after": "P5_5"
+    },
+    {
+      "ref": "U1",
+      "pin": "53",
+      "before": "NC",
+      "after": "P5_6"
+    },
+    {
+      "ref": "U1",
+      "pin": "54",
+      "before": "NC",
+      "after": "P5_7"
+    },
+    {
+      "ref": "U1",
+      "pin": "62",
+      "before": "NC",
+      "after": "P6_0"
+    },
+    {
+      "ref": "U1",
+      "pin": "63",
+      "before": "NC",
+      "after": "P6_1"
+    },
+    {
+      "ref": "U1",
+      "pin": "64",
+      "before": "NC",
+      "after": "P6_2"
+    },
+    {
+      "ref": "U1",
+      "pin": "65",
+      "before": "NC",
+      "after": "P6_3"
+    },
+    {
+      "ref": "U1",
+      "pin": "66",
+      "before": "NC",
+      "after": "P6_4"
+    },
+    {
+      "ref": "U1",
+      "pin": "67",
+      "before": "NC",
+      "after": "P6_5"
+    }
+  ],
+  "all_other_existing_connections": "UNCHANGED",
+  "former_measurement_nets_preserved": [
+    "1V25",
+    "3V3",
+    "5V",
+    "AO_3V3",
+    "A_1V25",
+    "CORE_0V9",
+    "DDR_K_1V5",
+    "DDR_PHY_1V25",
+    "DDR_PHY_1V5",
+    "DDR_PLL_3V3",
+    "DDR_VREF",
+    "EST_1V25",
+    "HDMI_1V25",
+    "IO_3V3",
+    "MIPI_1V25",
+    "PERIPH_1V25",
+    "PLL_1V25",
+    "PLL_3V3",
+    "PWR_EN",
+    "RESET_N",
+    "STH_1V25",
+    "USB_3V3"
+  ],
+  "BPI_J9": "UNCHANGED",
+  "source_schematic_netlist_sha256": "e3bbd760e5a3e01ab2ca362d079c44ffed90c421b11ecdf4ab4f1fbb72e21c17",
+  "primary_pinmux_evidence": {
+    "4.Docs/page/005_5-pin-multiplex-function/page.md": "865239c4497034f346b81e9c5ec2acd3030f7c0493ef83ae6b02d112f3ab74bd",
+    "4.Docs/page/009_4-pin-description/page.md": "55301ccede6ce2cdee2374f4602e741c49234946e9818b472f86a540fb59353d",
+    "5.Design/recovery-2026-12-10/pin-audit.csv": "a89c1cd61ecda0f5a1b6fdecd1f0c3a85b702c04619ed4a3b8c9dc04479ff41c"
+  }
+}

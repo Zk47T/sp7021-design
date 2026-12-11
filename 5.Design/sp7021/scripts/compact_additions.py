@@ -60,6 +60,17 @@ soc(sg,gp,99.06,152.4,width=45.72,right=gp[14:])
 nets={h['header_pin']:('IO_3V3' if h['signal']=='3V3' else h['signal']) for h in header_map}
 add('J9','BPI-F2S 2x20 GPIO',[(n,nets[n],'passive') for n in range(1,41)],nets,'Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical',note='Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.')
 box(sg,'J9',365.76,152.4,left=list(range(1,41,2)),right=list(range(2,41,2)),width=60.96,step=7.62)
+soc(sg,list(extra_gpio),218.44,152.4,width=40.64,right=list(extra_gpio)[7:])
+service_nets=['IO_3V3','5V','P5_0','P5_1','P5_2','GND','P5_3','P5_4','P5_5','P5_6',
+ 'P5_7','P6_0','P6_1','P6_2','P6_3','GND','P6_4','P6_5','3V3','GND',
+ '1V25','CORE_0V9','PERIPH_1V25','A_1V25','STH_1V25','EST_1V25','HDMI_1V25','MIPI_1V25',
+ 'PLL_1V25','DDR_PHY_1V25','DDR_K_1V5','DDR_PHY_1V5','DDR_PLL_3V3','PLL_3V3','USB_3V3','AO_3V3',
+ 'PWR_EN','RESET_N','DDR_VREF','GND']
+add('J10','GPIO + RAIL SENSE 2x20',[(n,str(n),'passive') for n in range(1,41)],dict(enumerate(service_nets,1)),
+ 'Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical',
+ note='Custom expansion, NOT BPI/RPi pinout: 14 free GPIOs, 22 former measurement signals, four grounds. Internal rails/VREF are sense only; no loads, shunts or external voltage. GPIO requires BSP pinmux configuration.')
+box(sg,'J10',510.54,152.4,left=list(range(1,41,2)),right=list(range(2,41,2)),width=50.8,step=7.62)
+sg.text('J10: CUSTOM GPIO + RAIL SENSE\n14 GPIOs: G_MX40..53, port5/6.\nInternal rails / VREF: measure only.\nNo shunts or external supply.\nNot a second BPI pinout.',434.34,266.7,1.27)
 for i,net in enumerate(['P1_4','P1_5']):passive(sg,res('4.7k','IO_3V3',net),226.06+i*53.34,312.42,True)
 sg.text('BH1750 I2C0: pin3 SDA=G_MX12; pin5 SCL=G_MX13. Fitted 4.7k pulls to IO_3V3.\nMCP2515 SPI0 example: 22 CS,24 MISO,26 MOSI,28 CLK,32 IRQ.\nPWM0..3 example: 35,38,37,40. Header UART8/10 is distinct from boot console98/99.\nGPIO is 3.3V only. Do not inject external 5V/3V3 onto power pins. Header external-load budget is unqualified.\nFirmware must select the matching mux profile; conflicting peripheral examples cannot run together.',20,350,1.52)
 

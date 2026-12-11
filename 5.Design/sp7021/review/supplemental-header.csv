@@ -1,0 +1,41 @@
+pin,net,role,soc_pin,gpio_index,mux_register_selection,x_mm,y_mm
+1,IO_3V3,rail / control measurement,,,,20.0,10.5
+2,5V,rail / control measurement,,,,20.0,7.96
+3,P5_0,GPIO / peripheral mux,47,40,33,22.54,10.5
+4,P5_1,GPIO / peripheral mux,48,41,34,22.54,7.96
+5,P5_2,GPIO / peripheral mux,49,42,35,25.08,10.5
+6,GND,ground,,,,25.08,7.96
+7,P5_3,GPIO / peripheral mux,50,43,36,27.62,10.5
+8,P5_4,GPIO / peripheral mux,51,44,37,27.62,7.96
+9,P5_5,GPIO / peripheral mux,52,45,38,30.16,10.5
+10,P5_6,GPIO / peripheral mux,53,46,39,30.16,7.96
+11,P5_7,GPIO / peripheral mux,54,47,40,32.7,10.5
+12,P6_0,GPIO / peripheral mux,62,48,41,32.7,7.96
+13,P6_1,GPIO / peripheral mux,63,49,42,35.24,10.5
+14,P6_2,GPIO / peripheral mux,64,50,43,35.24,7.96
+15,P6_3,GPIO / peripheral mux,65,51,44,37.78,10.5
+16,GND,ground,,,,37.78,7.96
+17,P6_4,GPIO / peripheral mux,66,52,45,40.32,10.5
+18,P6_5,GPIO / peripheral mux,67,53,46,40.32,7.96
+19,3V3,rail / control measurement,,,,42.86,10.5
+20,GND,ground,,,,42.86,7.96
+21,1V25,rail / control measurement,,,,45.4,10.5
+22,CORE_0V9,rail / control measurement,,,,45.4,7.96
+23,PERIPH_1V25,rail / control measurement,,,,47.94,10.5
+24,A_1V25,rail / control measurement,,,,47.94,7.96
+25,STH_1V25,rail / control measurement,,,,50.48,10.5
+26,EST_1V25,rail / control measurement,,,,50.48,7.96
+27,HDMI_1V25,rail / control measurement,,,,53.02,10.5
+28,MIPI_1V25,rail / control measurement,,,,53.02,7.96
+29,PLL_1V25,rail / control measurement,,,,55.56,10.5
+30,DDR_PHY_1V25,rail / control measurement,,,,55.56,7.96
+31,DDR_K_1V5,rail / control measurement,,,,58.1,10.5
+32,DDR_PHY_1V5,rail / control measurement,,,,58.1,7.96
+33,DDR_PLL_3V3,rail / control measurement,,,,60.64,10.5
+34,PLL_3V3,rail / control measurement,,,,60.64,7.96
+35,USB_3V3,rail / control measurement,,,,63.18,10.5
+36,AO_3V3,rail / control measurement,,,,63.18,7.96
+37,PWR_EN,rail / control measurement,,,,65.72,10.5
+38,RESET_N,rail / control measurement,,,,65.72,7.96
+39,DDR_VREF,rail / control measurement,,,,68.26,10.5
+40,GND,ground,,,,68.26,7.96

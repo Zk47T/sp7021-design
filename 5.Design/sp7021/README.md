@@ -1,4 +1,4 @@
-# SP7021 compact A2 engineering candidate
+# SP7021 compact A3 engineering candidate
 
 The corrected native project is **90 x 50 mm, four layers, two-sided assembly**.
 It implements the owner's HDMI / microSD / three USB-C / BPI-F2S header arrangement.
@@ -17,10 +17,10 @@ Open `sp7021.kicad_pro`, then the schematic or PCB. Reload files if KiCad still
 shows the previous 100 x 90 mm baseline. Symbols, footprints and preview models
 are project-local. Model envelopes are identified in `review/model-manifest.json`.
 
-- [Schematic PDF, 10 A2 sheets](review/sp7021-schematic.pdf)
+- [Schematic PDF, 10 A2-size sheets](review/sp7021-schematic.pdf)
 - [Top](review/placement-top.png), [bottom](review/placement-bottom.png), [perspective](review/placement-isometric.png)
 - [Native top pad/courtyard drawing](review/placement-top-pads.pdf), [bottom drawing](review/placement-bottom-pads.pdf)
-- [Assembly / header / test-point map](review/assembly-map.pdf), [placement coordinates](review/placement.csv), [fitted BOM](review/fitted-bom.csv), [full reference inventory](review/bom.csv)
+- [Assembly / header / rail map](review/assembly-map.pdf), [placement coordinates](review/placement.csv), [fitted BOM](review/fitted-bom.csv), [full reference inventory](review/bom.csv)
 - [ERC](review/erc.rpt), [schematic assertions](review/verification.json), [compact pin/package/distance checks](review/compact-verification.json)
 - [Native placement DRC and parity](review/placement-drc.json), [artifact hashes](review/artifact-sha256.json)
 
@@ -33,7 +33,8 @@ are project-local. Model envelopes are identified in `review/model-manifest.json
 | J4, right USB-C | SoC USB0 dual role, TUSB320 CC detection and switched host VBUS |
 | J2, left short edge | Removable microSD, default boot medium |
 | J8, right short edge | HDMI Type A, with level translation and protection |
-| J9, upper long edge | Single 2x20 header, actual BPI-F2S V3 J45 pin assignment |
+| J9, upper long edge | Outer 2x20 header, unchanged BPI-F2S V3 J45 pin assignment |
+| J10, aligned below J9 | Custom 2x20: 14 extra GPIOs, all 22 former measurement signals, four grounds |
 | J7 | Bare A7 SWD service pads; remove R44/R45 before attaching an external probe |
 | SW1 / SW2 | Edge-accessible RESET / USB BOOT buttons |
 | J5 | Bare ARM926/8051 target JTAG pads for an external probe; no onboard switching |
@@ -63,12 +64,27 @@ positions and 28 GPIO package pins. I2C0 has fitted 4.7k pull-ups. Header UART p
 need matching device-tree pinmux and drivers; wiring reuse is not proof that all
 archived examples run unchanged. GPIO is 3.3 V, not Raspberry Pi HAT compatibility.
 
+## Two aligned headers
+
+J9 retains the BPI-F2S pin assignment. J10 is a separate **custom** header, not a
+second BPI connector: 14 GPIOs (P5_0..7 and P6_0..5), 22 measurement signals from
+the former TP1..22 bank, and GND on pins 6/16/20/40. The new GPIOs were previously
+NC and do not take pins from SD, HDMI, boot straps, UART or SWD/JTAG. They require
+appropriate software pinmux; no new peripheral firmware has been tested.
+
+Both are ordinary 2x20 / 2.54 mm through-hole headers, at x = 20 mm with pin-1
+y = 4.40 / 10.50 mm. There is a 1.02 mm nominal plastic-body gap and 2.53 mm from
+the inner header body to the SoC's top lead tips. They are not a standard single
+4x20 connector. The [header review](review/header-placement-review.json) checks
+underside solder access and records the movement of affected components.
+Install underside parts and the SoC before the tall headers.
+
 ## Hand assembly
 
-The [component audit](review/component-audit.json) separates **204 fitted parts**
-from **24 bare rail/ground test pads, two bare service-pad groups and four holes**.
-This is 12 fewer soldered parts than A1 (216). Required supply decoupling was retained.
-There are 230 schematic references and 234 PCB footprints in total.
+The [component audit](review/component-audit.json) separates **205 fitted parts**
+from **two bare ground lands, two bare service-pad groups and four holes**.
+This is 11 fewer soldered parts than A1 (216). Required supply decoupling was retained.
+There are 209 schematic references and 213 PCB footprints in total.
 
 | Function | Fitted parts |
 |---|---:|
@@ -79,6 +95,7 @@ There are 230 schematic references and 234 PCB footprints in total.
 | USB OTG role control, VBUS switching and protection | 22 |
 | HDMI | 5 |
 | BPI header and I2C pulls | 3 |
+| Additional GPIO / rail-sense header | 1 |
 | Dedicated power USB-C and CC pulls | 3 |
 
 Actual R/C/L packages: **134 x 0603, 27 x 0805, 5 x 1206**, four larger power
@@ -94,8 +111,8 @@ This is not an iron-only board. U1 has 0.4 mm pitch and an underside EP; U12 is 
 1.6 mm X2QFN CC controller; U17 is the requested CH347F QFN28. These require a
 suitable paste/hot-air or reflow process and are explicit assembly exceptions. Bottom components are kept out from beneath both the SoC and CH347F exposed-pad areas;
 through-hole connector joints retain access on the opposite side. Full pin and
-rail names are in the assembly map; rail names are now printed beside an orderly front test-pad bank. Full service-pad
-pin names are in the assembly map. No machine-placement fiducial approval is claimed.
+rail names are in the assembly map; the 22-pad bank is replaced by J10. Full J10 pin names and coordinates are in
+[supplemental-header.csv](review/supplemental-header.csv); J9/J10 identities are on silk. No machine-placement fiducial approval is claimed.
 
 ## Power and boot basis
 
@@ -103,8 +120,9 @@ The Sunplus V3/BPI-F2S reference topology supplies the peripheral rail externall
 uses the internal core and DDR converters, and leaves the internal peripheral
 converter disabled. DDR PHY core pins 159/161 use the external peripheral supply;
 pin 163 uses 3.3 V. OTP ground is tied through 0 ohms. All required supply domains
-remain powered even where a peripheral is unused. Rail and reset test points are
-accessible on the front.
+remain powered even where a peripheral is unused. Rail and reset measurements are
+accessible on the front through J10. Internal supplies and DDR_VREF are sense only;
+no external loads, shunts, or injected voltage. Edge ground lands TP23/TP24 remain.
 
 U2 AP63203WU-7 produces 3.3 V; U3 AP63201WU-7 with 34.8k/62k 0.1% feedback gives
 1.249 V nominal. Reference/resistor corners alone give 1.2357–1.2624 V. This is not

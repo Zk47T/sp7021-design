@@ -40,6 +40,11 @@ for n in [81,82,83,84,85,86,87,112,113,115,116,117,118,174]:SOC[n]=N[n]+' / '+SO
 header_map=json.loads((P/'review/compact-redesign/bpi-f2s-header.json').read_text())['pins']
 for h in header_map:
  if h['sp7021_package_pin'] is not None:N[h['sp7021_package_pin']]=h['signal']
+# J10 adds only previously unused, freely muxable port-5/port-6 GPIOs.
+extra_gpio={**{47+i:'P5_'+str(i) for i in range(8)},**{62+i:'P6_'+str(i) for i in range(6)}}
+for n,net in extra_gpio.items():
+ assert N[n] is None
+ N[n]=net
 for n,net,typ in [(74,'HDMI_HPD','input'),(76,'HDMI_SDA','bidirectional'),(77,'HDMI_SCL','bidirectional'),(104,'A926_TDO','output'),(105,None,'output'),(106,'A926_TCK','input'),(107,'A926_TMS','input')]:N[n]=net;T[n]=typ
 for n,net in [(134,'HDMI_CN'),(135,'HDMI_CP'),(137,'HDMI_D0N'),(138,'HDMI_D0P'),(139,'HDMI_D1N'),(140,'HDMI_D1P'),(141,'HDMI_D2N'),(142,'HDMI_D2P')]:N[n]=net;T[n]='output'
 add('U1','SP7021-IF / 512 MB',[(n,SOC[n],T[n]) for n in SOC],N,'SP7021:SP7021_LQFP176_EP','SP7021-IF','https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579','One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V.')
@@ -57,6 +62,7 @@ def bank(s,refs,x,y,net,spacing=16.51):
  for r in refs:d.passive(r,True)
  s.capbank(refs,snap(x),snap(y),net,spacing=spacing)
 def test(s,net,x,y):
+ if net!='GND':return None # A3: all former TP1..22 nets are exposed on J10.
  count['TP']+=1;r='TP'+str(count['TP']);add(r,net,[(1,'~','passive')],{1:net},'SP7021:TestPoint_D1.5_Bare',note='Top-side probe access, no via in test land.');register();d.box(r,left=[1],width=2.54,height=2.54);s.place(r,snap(x),snap(y),fields=(snap(x+4),snap(y-2.54)));return r
 # Units allocated once; every package pin must occur exactly once.
 used=set();unit=0
@@ -65,7 +71,7 @@ def soc(s,ns,x,y,width=40.64,right=None):
  assert not used.intersection(ns),used.intersection(ns)
  unit+=1;used.update(ns);left=ns if right is None else [n for n in ns if n not in right]
  box(s,'U1',x,y,left=left,right=right or [],width=width,unit=unit);return unit
-s=d.sheet('sp7021','Power entry and conversion','A2 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
+s=d.sheet('sp7021','Power entry and conversion','A3 | 5 V regulated input | 512 MB target | Supply and thermal qualification required before fabrication')
 s.section('1. INPUT: REGULATED 5 V / 3 A SUPPLY',20,42)
 usb_c('J1','USB-C POWER / 5V 3A','5V_IN');box(s,'J1',60.96,78.74,left=['A5','B5','A6','B6','A7','B7','A8','B8'],right=['A4','A9','B4','B9','A1','A12','B1','B12','SH'],width=30.48,step=2.54)
 fuse=two('F','3A / 6V resettable','5V_IN','5V','Fuse:Fuse_1812_4532Metric','1812L300MR');passive(s,fuse,150,55.88)
@@ -111,7 +117,7 @@ bank(s,[cap('22u / 6.3V X7R','DDR_RAW',size='0805'),cap('10u / 6.3V','DDR_RAW',s
 bank(s,[cap('10u / 10V','DCDC12_DISABLED',size='0805'),cap('100n / 16V','DCDC12_DISABLED')],281.94,375.92,'DCDC12_DISABLED')
 s.text('U1: switch nodes are distinct from filtered outputs.\nEP 177: continuous top GND connection to OFF-PAD vias.\nNo vias in EP or solder lands. Thermal verification required.',345,365,1.27)
 # Page 2: functional power-domain units beside their beads and bypass banks.
-s2=d.sheet('power_domains','SoC supply domains and decoupling','Every supply is connected even when its peripheral is unused. Test points are on filtered rails, not switch nodes.')
+s2=d.sheet('power_domains','SoC supply domains and decoupling','Every supply is connected even when its peripheral is unused. J10 measurements use filtered rails, not switch nodes.')
 for i,(net,src,ns) in enumerate(groups):
  col=i%4;row=i//4;x=20.32+col*142.24;y=48.26+row*82.55
  s2.section(net,x,y)
@@ -147,7 +153,7 @@ crystal('Y2','RTC_IN','RTC_OUT',190.5,160.02,True)
 bank(s3,[cap('10u / 6.3V','RTC_VBAT',size='0805')],40.64,187.96,'RTC_VBAT')
 passive(s3,res('0R','OTP_GND','GND'),86.36,182.88,True)
 passive(s3,res('10k','AO_3V3','PWR_EN'),132.08,187.96,True)
-s3.text('RTC_VBAT: decouple only, as V3; no external battery fitted.\nPWR_EN has a pull-up and test point; no shutdown switching.\nOTP pin 173 held at GND. No OTP programming voltage.',20,229,1.27)
+s3.text('RTC_VBAT: decouple only, as V3; no external battery fitted.\nPWR_EN has a pull-up and J10 sense pin; no shutdown switching.\nOTP pin 173 held at GND. No OTP programming voltage.',20,229,1.27)
 test(s3,'PWR_EN',132.08,215.9)
 s3.section('RESET SUPERVISION',284,43)
 add('U4','TLV803EA30DBZR',[(1,'GND','power_in'),(2,'RESET_N','open_collector'),(3,'VDD','power_in')],{1:'GND',2:'RESET_N',3:'AO_3V3'},'Package_TO_SOT_SMD:SOT-23','TLV803EA30DBZR','https://www.ti.com/lit/ds/symlink/tlv803e.pdf',note='3.08V threshold; 200ms typical delay, 130ms minimum. Pin 1 is GND: no R/V suffix.')
@@ -225,8 +231,9 @@ for k in range(0,len(remaining),24):
  ns=remaining[k:k+24];x=71.12+(k//24)*139.7
  soc(s5,ns,x,139.7,width=63.5,right=ns[12:])
 s5.section('PLACEMENT BRIEF FOR THE NEXT STEP',20,255)
-s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail test points must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; single BPI 2x20 header, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
+s5.text('1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail-sense header must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; aligned BPI + GPIO/rail 2x20 headers, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation.',20,270,1.7)
 s5.text('Release holds: exact chip marking/revision and conflicting published voltage limits; EP heat removal without vias;\npassive derating / effective capacitance; crystal startup; native board DRC/parity and first article.',20,365,1.4)
+count['TP']=22 # Keep existing ground-land reference identities.
 for i in range(2):test(s5,'GND',250.19+i*45.72,228.6)
 # PWR_FLAG assertions only on actual source or passive-filtered power branches.
 register();power_nets=sorted({c['nets'][n] for c in PARTS for n,name,t in c['pins'] if t=='power_in' and c['nets'][n] and c['nets'][n]!='DCDC12_DISABLED'})

@@ -52,26 +52,26 @@ def put(r,x,y,a=0,side='F'):
 def padxy(r,n):return xy(next(p for p in F[r].Pads() if p.GetNumber()==str(n)).GetPosition())
 # Long board. GPIO north, SD west, HDMI east, USB/clock south.
 put('U1',46,25.5,270)
-put('J9',20,5.2,90)
+put('J9',20,4.4,90)
+put('J10',20,10.5,90)
 put('J2',6.9,25,90)
 put('J8',86,28.5,90)
 for r,x in [('J1',15),('J3',40),('J4',66)]:put(r,x,46.5)
-put('J7',75.5,10,90)
+put('J7',77.5,10,90)
 put('J5',23,40,0,'B')
 # Side actuators reach the bottom outline; keep these positions fixed.
 put('SW1',74.5,48.2,0);put('SW2',80.5,48.2,0)
-# Deliberate rail bank: bare copper lands, not 22 soldered components.
-for i in range(22):put('TP'+str(i+1),7.5+(i%11)*5,8.9+(i//11)*3.2)
+# J10 replaces the former rail bank; edge ground lands remain.
 put('TP23',7.5,39.5);put('TP24',86,39.8)
 # Board-only M2.5 mounting holes; allow access independent of plugs.
 for i,(x,y) in enumerate([(3.5,3.5),(86.5,3.5),(3.5,46.5),(86.5,46.5)],1):
  f=k.FootprintLoad(str(P/'footprints/MountingHole.pretty'),'MountingHole_2.7mm_M2.5');r='H'+str(i);f.SetReference(r);f.SetValue('M2.5 NPTH');f.SetFPID(k.LIB_ID('MountingHole','MountingHole_2.7mm_M2.5'));f.SetAttributes(f.GetAttributes() | k.FP_BOARD_ONLY);f.SetExcludedFromBOM(True);f.SetExcludedFromPosFiles(True);b.Add(f);F[r]=f;put(r,x,y)
 # Functional placement: converter switch pads first, input loops and feedback next.
-for r,x,y,a,side in [('L5',29.8,22.9,180,'F'),('L6',62.2,20.1,0,'F'),('C14',32.5,22.5,180,'B'),('C13',32.5,19.2,180,'B'),('L3',25,31.6,90,'F'),('R3',27,18,0,'F'),('C17',24.2,21,90,'F'),('C18',24.2,25,90,'F'),('C19',20.8,21,90,'F'),('C20',20.8,24.5,90,'F'),('C16',59.8,18.9,0,'B'),('C15',64.5,16.5,0,'B'),('L4',65.5,14,90,'F'),('C21',68,18.3,90,'F'),('C22',68,22.5,90,'F'),('C23',71.3,18.3,90,'F'),('C24',71.3,22,90,'F'),('C25',60,9.3,90,'B'),('C26',56.2,9.3,90,'B'),('R5',66.3,9.5,90,'F')]:put(r,x,y,a,side)
-for u,l,cin,chf,cb,co1,co2,x,y in [('U2','L1','C6','C7','C3','C4','C5',16,13),('U3','L2','C11','C12','C8','C9','C10',16,27)]:
+for r,x,y,a,side in [('L5',29.8,22.9,180,'F'),('L6',62.2,20.1,0,'F'),('C14',32.5,22.5,180,'B'),('C13',32.5,19.2,180,'B'),('L3',25,31.6,90,'F'),('R3',27,18,0,'F'),('C17',24.2,21,90,'F'),('C18',24.2,25,90,'F'),('C19',20.8,21,90,'F'),('C20',20.8,24.5,90,'F'),('C16',59.8,18.9,0,'B'),('C15',64.5,16.5,0,'B'),('L4',72,13.5,90,'F'),('C21',68,18.3,90,'F'),('C22',68,22.5,90,'F'),('C23',71.3,18.3,90,'F'),('C24',71.3,22,90,'F'),('C25',60,15,90,'B'),('C26',56.2,15,90,'B'),('R5',72,6.8,90,'F')]:put(r,x,y,a,side)
+for u,l,cin,chf,cb,co1,co2,x,y in [('U2','L1','C6','C7','C3','C4','C5',16,17),('U3','L2','C11','C12','C8','C9','C10',16,29)]:
  for r,xx,yy,a in [(u,x,y,0),(l,x+7,y,0),(cin,x,y-5.4,0),(chf,x,y-2.7,0),(cb,x,y+3.3,180),(co1,x+13.1,y-2.4,90),(co2,x+13.1,y+2.4,90)]:put(r,xx,yy,a,'B')
-put('R1',12,28.1,0,'B');put('R2',12,30.3,180,'B')
-put('R40',33.3,8.4,0,'B');put('R41',36.6,8.4,0,'B')
+put('R1',12,30.1,0,'B');put('R2',12,32.3,180,'B')
+put('R40',33.3,14.4,0,'B');put('R41',36.6,14.4,0,'B')
 for r,x,y,a in [('F1',15,36,90),('C1',19.3,35.5,90),('C2',19.3,40.3,90),('Y1',45.8,39.5,0),('C74',42,39.5,180),('C75',49.6,39.5,0),('R4',48.5,43.3,0),('R6',59.4,34.4,0),('R10',60,25.2,0),]:put(r,x,y,a)
 # USB data protectors immediately behind each receptacle's row.
 put('U8',66,39,0);put('U15',36.5,41,0)
@@ -85,7 +85,7 @@ for r,x,y,a,side in [('C84',42,33,90,'B'),('C86',33.5,44,90,'B'),('C88',73.5,34,
 # No parts beneath exposed pad; preserve top fanout space and local oscillator corridors.
 ep=box(40.9,20.4,51.1,30.6)
 bridge_ep=box(27.25,38.45,30.35,41.55)
-reserved={'F':[box(33.6,13.1,58.4,37.9),box(5.5,6.95,60.5,14.2)],'B':[ep,bridge_ep]}
+reserved={'F':[box(33.6,13.1,58.4,37.9)],'B':[ep,bridge_ep]}
 # Placement candidates are accepted only against actual courtyards and both-side THT access.
 def free(r,g,side,margin=.15):
  x0,y0,x1,y1=g.bounds
@@ -103,7 +103,7 @@ def choose(r,sites):
   if free(r,g,side):return put(r,x,y,a,side)
  raise RuntimeError('No site for '+r)
 # Legalize manually planned cells before adding lower-priority parts. Record every movement.
-manual=dict(placed);fixed={'U1','U17','J1','J2','J3','J4','J5','J7','J8','J9','SW1','SW2','H1','H2','H3','H4'} | {'TP'+str(i) for i in range(1,25)}
+manual=dict(placed);fixed={'U1','U17','J1','J2','J3','J4','J5','J7','J8','J9','J10','SW1','SW2','H1','H2','H3','H4','TP23','TP24'}
 for r in list(placed):
  if r not in fixed:
   for t in [placed,regions,sides,through]:t.pop(r,None)
@@ -215,7 +215,7 @@ for r,f in F.items():
 def text(s,x,y,size=1,layer=k.F_SilkS):
  t=k.PCB_TEXT(b);t.SetText(s);t.SetPosition(V(x,y));t.SetTextSize(V(size,size));t.SetTextThickness(k.FromMM(.15));t.SetLayer(layer);t.SetMirrored(layer==k.B_SilkS);b.Add(t)
 for s,x,y in [('POWER 5V',15,49),('DEBUG+UART',40,49),('USB OTG',66,49),('BPI-F2S GPIO',44,1),('HDMI',85,17),('SD BOOT',6,16),('RESET',74.5,45),('USB BOOT',80.5,45)]:text(s,x,y,.8)
-text('SP7021 A2 - UNROUTED',46,25.5,1.2,k.B_SilkS)
+text('SP7021 A3 - UNROUTED',46,25.5,1.2,k.B_SilkS)
 # Only EP keepout is hard; all functional routing corridors remain under engineering review.
 def keepout(name,g,layers,via=False,footprints=False):
  z=k.ZONE(b);z.SetIsRuleArea(True);z.SetZoneName(name);ls=k.LSET()

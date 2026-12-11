@@ -936,14 +936,14 @@
       "44": "P4_7",
       "45": "IO_3V3",
       "46": "PERIPH_1V25",
-      "47": null,
-      "48": null,
-      "49": null,
-      "50": null,
-      "51": null,
-      "52": null,
-      "53": null,
-      "54": null,
+      "47": "P5_0",
+      "48": "P5_1",
+      "49": "P5_2",
+      "50": "P5_3",
+      "51": "P5_4",
+      "52": "P5_5",
+      "53": "P5_6",
+      "54": "P5_7",
       "55": "EST_1V25",
       "56": "A_1V25",
       "57": "CORE_0V9",
@@ -951,12 +951,12 @@
       "59": "DCDC09_VIN",
       "60": "SW_CORE",
       "61": "GND",
-      "62": null,
-      "63": null,
-      "64": null,
-      "65": null,
-      "66": null,
-      "67": null,
+      "62": "P6_0",
+      "63": "P6_1",
+      "64": "P6_2",
+      "65": "P6_3",
+      "66": "P6_4",
+      "67": "P6_5",
       "68": null,
       "69": null,
       "70": null,
@@ -1270,26 +1270,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP1",
-    "value": "5V",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "5V"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "U2",
     "value": "AP63203WU-7",
     "pins": [
@@ -1494,26 +1474,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP2",
-    "value": "3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "U3",
@@ -1772,26 +1732,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP3",
-    "value": "1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L3",
@@ -2470,26 +2410,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP4",
-    "value": "IO_3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "IO_3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L8",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -2618,26 +2538,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP5",
-    "value": "CORE_0V9",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "CORE_0V9"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L9",
@@ -2822,26 +2722,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP6",
-    "value": "PERIPH_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "PERIPH_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L10",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -2946,26 +2826,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP7",
-    "value": "A_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "A_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L11",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -3042,26 +2902,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP8",
-    "value": "STH_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "STH_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L12",
@@ -3142,26 +2982,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP9",
-    "value": "EST_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "EST_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L13",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -3238,26 +3058,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP10",
-    "value": "HDMI_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "HDMI_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L14",
@@ -3338,26 +3138,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP11",
-    "value": "MIPI_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "MIPI_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L15",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -3434,26 +3214,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP12",
-    "value": "PLL_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "PLL_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L16",
@@ -3560,26 +3320,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP13",
-    "value": "DDR_PHY_1V25",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DDR_PHY_1V25"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L17",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -3682,26 +3422,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP14",
-    "value": "DDR_K_1V5",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DDR_K_1V5"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L18",
@@ -3834,26 +3554,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP15",
-    "value": "DDR_PHY_1V5",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DDR_PHY_1V5"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L19",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -3930,26 +3630,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP16",
-    "value": "DDR_PLL_3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DDR_PLL_3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "L20",
@@ -4030,26 +3710,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP17",
-    "value": "PLL_3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "PLL_3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L21",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -4128,26 +3788,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP18",
-    "value": "USB_3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "USB_3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "L22",
     "value": "60R@100MHz / 3A",
     "pins": [
@@ -4224,26 +3864,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP19",
-    "value": "AO_3V3",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "AO_3V3"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "Y1",
@@ -4518,26 +4138,6 @@
     "bare_pad": false
   },
   {
-    "ref": "TP20",
-    "value": "PWR_EN",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "PWR_EN"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
-  },
-  {
     "ref": "U4",
     "value": "TLV803EA30DBZR",
     "pins": [
@@ -4646,26 +4246,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP21",
-    "value": "RESET_N",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "RESET_N"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "R8",
@@ -4796,26 +4376,6 @@
     "note": "",
     "dnp": false,
     "bare_pad": false
-  },
-  {
-    "ref": "TP22",
-    "value": "DDR_VREF",
-    "pins": [
-      [
-        "1",
-        "~",
-        "passive"
-      ]
-    ],
-    "nets": {
-      "1": "DDR_VREF"
-    },
-    "footprint": "SP7021:TestPoint_D1.5_Bare",
-    "mpn": "",
-    "source": "",
-    "note": "Top-side probe access, no via in test land.",
-    "dnp": false,
-    "bare_pad": true
   },
   {
     "ref": "R11",
@@ -7006,6 +6566,260 @@
     "mpn": "",
     "source": "",
     "note": "Verified against local BPI-F2S V3 J45 and tutorial pinmux. Pins1/17 use the SoC IO_3V3 rail; external loads require a power-budget check.",
+    "dnp": false,
+    "bare_pad": false
+  },
+  {
+    "ref": "J10",
+    "value": "GPIO + RAIL SENSE 2x20",
+    "pins": [
+      [
+        "1",
+        "1",
+        "passive"
+      ],
+      [
+        "2",
+        "2",
+        "passive"
+      ],
+      [
+        "3",
+        "3",
+        "passive"
+      ],
+      [
+        "4",
+        "4",
+        "passive"
+      ],
+      [
+        "5",
+        "5",
+        "passive"
+      ],
+      [
+        "6",
+        "6",
+        "passive"
+      ],
+      [
+        "7",
+        "7",
+        "passive"
+      ],
+      [
+        "8",
+        "8",
+        "passive"
+      ],
+      [
+        "9",
+        "9",
+        "passive"
+      ],
+      [
+        "10",
+        "10",
+        "passive"
+      ],
+      [
+        "11",
+        "11",
+        "passive"
+      ],
+      [
+        "12",
+        "12",
+        "passive"
+      ],
+      [
+        "13",
+        "13",
+        "passive"
+      ],
+      [
+        "14",
+        "14",
+        "passive"
+      ],
+      [
+        "15",
+        "15",
+        "passive"
+      ],
+      [
+        "16",
+        "16",
+        "passive"
+      ],
+      [
+        "17",
+        "17",
+        "passive"
+      ],
+      [
+        "18",
+        "18",
+        "passive"
+      ],
+      [
+        "19",
+        "19",
+        "passive"
+      ],
+      [
+        "20",
+        "20",
+        "passive"
+      ],
+      [
+        "21",
+        "21",
+        "passive"
+      ],
+      [
+        "22",
+        "22",
+        "passive"
+      ],
+      [
+        "23",
+        "23",
+        "passive"
+      ],
+      [
+        "24",
+        "24",
+        "passive"
+      ],
+      [
+        "25",
+        "25",
+        "passive"
+      ],
+      [
+        "26",
+        "26",
+        "passive"
+      ],
+      [
+        "27",
+        "27",
+        "passive"
+      ],
+      [
+        "28",
+        "28",
+        "passive"
+      ],
+      [
+        "29",
+        "29",
+        "passive"
+      ],
+      [
+        "30",
+        "30",
+        "passive"
+      ],
+      [
+        "31",
+        "31",
+        "passive"
+      ],
+      [
+        "32",
+        "32",
+        "passive"
+      ],
+      [
+        "33",
+        "33",
+        "passive"
+      ],
+      [
+        "34",
+        "34",
+        "passive"
+      ],
+      [
+        "35",
+        "35",
+        "passive"
+      ],
+      [
+        "36",
+        "36",
+        "passive"
+      ],
+      [
+        "37",
+        "37",
+        "passive"
+      ],
+      [
+        "38",
+        "38",
+        "passive"
+      ],
+      [
+        "39",
+        "39",
+        "passive"
+      ],
+      [
+        "40",
+        "40",
+        "passive"
+      ]
+    ],
+    "nets": {
+      "1": "IO_3V3",
+      "2": "5V",
+      "3": "P5_0",
+      "4": "P5_1",
+      "5": "P5_2",
+      "6": "GND",
+      "7": "P5_3",
+      "8": "P5_4",
+      "9": "P5_5",
+      "10": "P5_6",
+      "11": "P5_7",
+      "12": "P6_0",
+      "13": "P6_1",
+      "14": "P6_2",
+      "15": "P6_3",
+      "16": "GND",
+      "17": "P6_4",
+      "18": "P6_5",
+      "19": "3V3",
+      "20": "GND",
+      "21": "1V25",
+      "22": "CORE_0V9",
+      "23": "PERIPH_1V25",
+      "24": "A_1V25",
+      "25": "STH_1V25",
+      "26": "EST_1V25",
+      "27": "HDMI_1V25",
+      "28": "MIPI_1V25",
+      "29": "PLL_1V25",
+      "30": "DDR_PHY_1V25",
+      "31": "DDR_K_1V5",
+      "32": "DDR_PHY_1V5",
+      "33": "DDR_PLL_3V3",
+      "34": "PLL_3V3",
+      "35": "USB_3V3",
+      "36": "AO_3V3",
+      "37": "PWR_EN",
+      "38": "RESET_N",
+      "39": "DDR_VREF",
+      "40": "GND"
+    },
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical",
+    "mpn": "",
+    "source": "",
+    "note": "Custom expansion, NOT BPI/RPi pinout: 14 free GPIOs, 22 former measurement signals, four grounds. Internal rails/VREF are sense only; no loads, shunts or external voltage. GPIO requires BSP pinmux configuration.",
     "dnp": false,
     "bare_pad": false
   },

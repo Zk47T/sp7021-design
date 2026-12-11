@@ -1,0 +1,1164 @@
+{
+  "independent-review": {
+    "before": 162,
+    "after": 176,
+    "added": [
+      {
+        "side": "B.Cu",
+        "fiducial_count": 0,
+        "fiducial_refs": [],
+        "smd_component_count": 129,
+        "finest_smd_pad_dim_mm": 0.4,
+        "detector": "analyze_fiducials",
+        "rule_id": "FD-001",
+        "category": "assembly",
+        "severity": "warning",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "No fiducials on B.Cu (129 SMD components) (finest pad dim 0.40mm \u2014 medium-pitch part present)",
+        "description": "B.Cu has 0 fiducial(s) but 129 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place alignment",
+          "standard_ref": "IPC-7351"
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:FD-001:398ca852f3b7"
+      },
+      {
+        "side": "F.Cu",
+        "fiducial_count": 0,
+        "fiducial_refs": [],
+        "smd_component_count": 78,
+        "finest_smd_pad_dim_mm": 0.2,
+        "detector": "analyze_fiducials",
+        "rule_id": "FD-001",
+        "category": "assembly",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "No fiducials on F.Cu (78 SMD components) (finest pad dim 0.20mm \u2014 BGA/fine-pitch QFN present)",
+        "description": "F.Cu has 0 fiducial(s) but 78 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place alignment",
+          "standard_ref": "IPC-7351"
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:FD-001:7886fc680104"
+      },
+      {
+        "side": "F.Cu",
+        "total_passives": 55,
+        "majority_angle": 0,
+        "majority_count": 28,
+        "deviator_count": 27,
+        "deviator_refs": [
+          "C93",
+          "C43",
+          "R5",
+          "L21",
+          "C66",
+          "C21",
+          "C19",
+          "C90",
+          "C2",
+          "L3",
+          "C24",
+          "R46",
+          "L4",
+          "C23",
+          "C22",
+          "C54",
+          "C17",
+          "C18",
+          "C95",
+          "C1"
+        ],
+        "detector": "analyze_orientation_consistency",
+        "rule_id": "OR-001",
+        "category": "assembly",
+        "severity": "info",
+        "confidence": "heuristic",
+        "evidence_source": "topology",
+        "summary": "Orientation: 27 passives on F.Cu deviate from 0 deg majority",
+        "description": "27 of 55 passives on F.Cu are not at the majority 0 deg orientation.",
+        "components": [
+          "C1",
+          "C17",
+          "C18",
+          "C19",
+          "C2",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C43",
+          "C54",
+          "C66",
+          "C90",
+          "C93",
+          "C95",
+          "L21",
+          "L3",
+          "L4",
+          "R46",
+          "R5"
+        ],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Align passive component orientations for consistent pick-and-place.",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place efficiency",
+          "standard_ref": ""
+        },
+        "stages": [
+          "layout"
+        ],
+        "finding_id": "pcb:OR-001:c1"
+      },
+      {
+        "side": "B.Cu",
+        "total_passives": 116,
+        "majority_angle": 0,
+        "majority_count": 79,
+        "deviator_count": 37,
+        "deviator_refs": [
+          "R48",
+          "C27",
+          "C56",
+          "C97",
+          "C86",
+          "C68",
+          "C76",
+          "R37",
+          "C5",
+          "C72",
+          "C96",
+          "C9",
+          "C77",
+          "C25",
+          "C10",
+          "C26",
+          "R18",
+          "R26",
+          "C82",
+          "C59"
+        ],
+        "detector": "analyze_orientation_consistency",
+        "rule_id": "OR-001",
+        "category": "assembly",
+        "severity": "info",
+        "confidence": "heuristic",
+        "evidence_source": "topology",
+        "summary": "Orientation: 37 passives on B.Cu deviate from 0 deg majority",
+        "description": "37 of 116 passives on B.Cu are not at the majority 0 deg orientation.",
+        "components": [
+          "C10",
+          "C25",
+          "C26",
+          "C27",
+          "C5",
+          "C56",
+          "C59",
+          "C68",
+          "C72",
+          "C76",
+          "C77",
+          "C82",
+          "C86",
+          "C9",
+          "C96",
+          "C97",
+          "R18",
+          "R26",
+          "R37",
+          "R48"
+        ],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Align passive component orientations for consistent pick-and-place.",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place efficiency",
+          "standard_ref": ""
+        },
+        "stages": [
+          "layout"
+        ],
+        "finding_id": "pcb:OR-001:c10"
+      },
+      {
+        "net_number": 34,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_0",
+        "pad_count": 2,
+        "pads": [
+          "U1.47",
+          "J10.3"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_0 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_0 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_0"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_0 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10"
+      },
+      {
+        "net_number": 35,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_1",
+        "pad_count": 2,
+        "pads": [
+          "U1.48",
+          "J10.4"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_1 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_1 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_1"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_1 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#1"
+      },
+      {
+        "net_number": 44,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_2",
+        "pad_count": 2,
+        "pads": [
+          "U1.64",
+          "J10.14"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_2 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_2 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_2"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_2 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#10"
+      },
+      {
+        "net_number": 45,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_3",
+        "pad_count": 2,
+        "pads": [
+          "U1.65",
+          "J10.15"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_3 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_3 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_3"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_3 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#11"
+      },
+      {
+        "net_number": 46,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_4",
+        "pad_count": 2,
+        "pads": [
+          "U1.66",
+          "J10.17"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_4 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_4 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_4"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_4 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#12"
+      },
+      {
+        "net_number": 47,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_5",
+        "pad_count": 2,
+        "pads": [
+          "U1.67",
+          "J10.18"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_5 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_5 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_5"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_5 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#13"
+      },
+      {
+        "net_number": 143,
+        "net_name": "PWR_EN",
+        "pad_count": 3,
+        "pads": [
+          "U1.120",
+          "R6.2",
+          "J10.37"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net PWR_EN (3 pads)",
+        "description": "Net PWR_EN has 3 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "R6",
+          "U1"
+        ],
+        "nets": [
+          "PWR_EN"
+        ],
+        "pins": [],
+        "recommendation": "Route net PWR_EN to connect 3 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#14"
+      },
+      {
+        "net_number": 144,
+        "net_name": "RESET_N",
+        "pad_count": 11,
+        "pads": [
+          "J7.5",
+          "SW1.1",
+          "SW1.1",
+          "U1.119",
+          "J10.38",
+          "U4.2",
+          "Q4.1",
+          "R48.1",
+          "J5.8",
+          "R7.2",
+          "U6.4"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net RESET_N (11 pads)",
+        "description": "Net RESET_N has 11 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "J5",
+          "J7",
+          "Q4",
+          "R48",
+          "R7",
+          "SW1",
+          "U1",
+          "U4",
+          "U6"
+        ],
+        "nets": [
+          "RESET_N"
+        ],
+        "pins": [],
+        "recommendation": "Route net RESET_N to connect 11 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#15"
+      },
+      {
+        "net_number": 36,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_2",
+        "pad_count": 2,
+        "pads": [
+          "U1.49",
+          "J10.5"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_2 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_2 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_2"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_2 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#2"
+      },
+      {
+        "net_number": 37,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_3",
+        "pad_count": 2,
+        "pads": [
+          "U1.50",
+          "J10.7"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_3 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_3 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_3"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_3 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#3"
+      },
+      {
+        "net_number": 38,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_4",
+        "pad_count": 2,
+        "pads": [
+          "U1.51",
+          "J10.8"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_4 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_4 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_4"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_4 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#4"
+      },
+      {
+        "net_number": 39,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_5",
+        "pad_count": 2,
+        "pads": [
+          "U1.52",
+          "J10.9"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_5 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_5 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_5"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_5 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#5"
+      },
+      {
+        "net_number": 40,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_6",
+        "pad_count": 2,
+        "pads": [
+          "U1.53",
+          "J10.10"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_6 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_6 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_6"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_6 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#6"
+      },
+      {
+        "net_number": 41,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P5_7",
+        "pad_count": 2,
+        "pads": [
+          "U1.54",
+          "J10.11"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P5_7 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P5_7 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P5_7"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P5_7 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#7"
+      },
+      {
+        "net_number": 42,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_0",
+        "pad_count": 2,
+        "pads": [
+          "U1.62",
+          "J10.12"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_0 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_0 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_0"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_0 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#8"
+      },
+      {
+        "net_number": 43,
+        "net_name": "/BPI-F2S compatible 40-pin expansion/P6_1",
+        "pad_count": 2,
+        "pads": [
+          "U1.63",
+          "J10.13"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /BPI-F2S compatible 40-pin expansion/P6_1 (2 pads)",
+        "description": "Net /BPI-F2S compatible 40-pin expansion/P6_1 has 2 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J10",
+          "U1"
+        ],
+        "nets": [
+          "/BPI-F2S compatible 40-pin expansion/P6_1"
+        ],
+        "pins": [],
+        "recommendation": "Route net /BPI-F2S compatible 40-pin expansion/P6_1 to connect 2 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j10#9"
+      },
+      {
+        "total_signal_nets": 245,
+        "nets_with_test_points": 0,
+        "coverage_pct": 0.0,
+        "test_point_count": 2,
+        "detector": "analyze_test_point_coverage",
+        "rule_id": "TE-001",
+        "category": "testability",
+        "severity": "warning",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Test point coverage: 0/245 nets (0%)",
+        "description": "0 of 245 signal nets have test points (0% coverage).",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add test points to improve ICT/flying probe coverage.",
+        "report_context": {
+          "section": "Testability",
+          "impact": "ICT accessibility",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:TE-001:0cdb66ff6f2b"
+      }
+    ],
+    "removed": [
+      {
+        "side": "F.Cu",
+        "fiducial_count": 0,
+        "fiducial_refs": [],
+        "smd_component_count": 90,
+        "finest_smd_pad_dim_mm": 0.2,
+        "detector": "analyze_fiducials",
+        "rule_id": "FD-001",
+        "category": "assembly",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "No fiducials on F.Cu (90 SMD components) (finest pad dim 0.20mm \u2014 BGA/fine-pitch QFN present)",
+        "description": "F.Cu has 0 fiducial(s) but 90 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place alignment",
+          "standard_ref": "IPC-7351"
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:FD-001:886e913fa963"
+      },
+      {
+        "side": "B.Cu",
+        "fiducial_count": 0,
+        "fiducial_refs": [],
+        "smd_component_count": 139,
+        "finest_smd_pad_dim_mm": 0.4,
+        "detector": "analyze_fiducials",
+        "rule_id": "FD-001",
+        "category": "assembly",
+        "severity": "warning",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "No fiducials on B.Cu (139 SMD components) (finest pad dim 0.40mm \u2014 medium-pitch part present)",
+        "description": "B.Cu has 0 fiducial(s) but 139 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place alignment",
+          "standard_ref": "IPC-7351"
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:FD-001:c72ef99f4c50"
+      },
+      {
+        "side": "F.Cu",
+        "total_passives": 45,
+        "majority_angle": 90,
+        "majority_count": 23,
+        "deviator_count": 22,
+        "deviator_refs": [
+          "C51",
+          "R19",
+          "R32",
+          "L5",
+          "R4",
+          "R20",
+          "R30",
+          "L6",
+          "C75",
+          "L15",
+          "R6",
+          "C74",
+          "C99",
+          "C55",
+          "C88",
+          "R3",
+          "R45",
+          "C100",
+          "C98",
+          "C94"
+        ],
+        "detector": "analyze_orientation_consistency",
+        "rule_id": "OR-001",
+        "category": "assembly",
+        "severity": "info",
+        "confidence": "heuristic",
+        "evidence_source": "topology",
+        "summary": "Orientation: 22 passives on F.Cu deviate from 90 deg majority",
+        "description": "22 of 45 passives on F.Cu are not at the majority 90 deg orientation.",
+        "components": [
+          "C100",
+          "C51",
+          "C55",
+          "C74",
+          "C75",
+          "C88",
+          "C94",
+          "C98",
+          "C99",
+          "L15",
+          "L5",
+          "L6",
+          "R19",
+          "R20",
+          "R3",
+          "R30",
+          "R32",
+          "R4",
+          "R45",
+          "R6"
+        ],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Align passive component orientations for consistent pick-and-place.",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place efficiency",
+          "standard_ref": ""
+        },
+        "stages": [
+          "layout"
+        ],
+        "finding_id": "pcb:OR-001:c100"
+      },
+      {
+        "side": "B.Cu",
+        "total_passives": 126,
+        "majority_angle": 0,
+        "majority_count": 85,
+        "deviator_count": 41,
+        "deviator_refs": [
+          "C59",
+          "R48",
+          "R49",
+          "C50",
+          "C97",
+          "C82",
+          "C5",
+          "C48",
+          "C78",
+          "R31",
+          "C43",
+          "C52",
+          "R18",
+          "C83",
+          "R7",
+          "C37",
+          "C56",
+          "C62",
+          "C46",
+          "R12"
+        ],
+        "detector": "analyze_orientation_consistency",
+        "rule_id": "OR-001",
+        "category": "assembly",
+        "severity": "info",
+        "confidence": "heuristic",
+        "evidence_source": "topology",
+        "summary": "Orientation: 41 passives on B.Cu deviate from 0 deg majority",
+        "description": "41 of 126 passives on B.Cu are not at the majority 0 deg orientation.",
+        "components": [
+          "C37",
+          "C43",
+          "C46",
+          "C48",
+          "C5",
+          "C50",
+          "C52",
+          "C56",
+          "C59",
+          "C62",
+          "C78",
+          "C82",
+          "C83",
+          "C97",
+          "R12",
+          "R18",
+          "R31",
+          "R48",
+          "R49",
+          "R7"
+        ],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Align passive component orientations for consistent pick-and-place.",
+        "report_context": {
+          "section": "Assembly",
+          "impact": "Pick-and-place efficiency",
+          "standard_ref": ""
+        },
+        "stages": [
+          "layout"
+        ],
+        "finding_id": "pcb:OR-001:c37"
+      },
+      {
+        "net_number": 132,
+        "net_name": "RESET_N",
+        "pad_count": 11,
+        "pads": [
+          "U1.119",
+          "TP21.1",
+          "SW1.1",
+          "SW1.1",
+          "J7.5",
+          "R48.1",
+          "J5.8",
+          "R7.2",
+          "U4.2",
+          "U6.4",
+          "Q4.1"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net RESET_N (11 pads)",
+        "description": "Net RESET_N has 11 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "J5",
+          "J7",
+          "Q4",
+          "R48",
+          "R7",
+          "SW1",
+          "TP21",
+          "U1",
+          "U4",
+          "U6"
+        ],
+        "nets": [
+          "RESET_N"
+        ],
+        "pins": [],
+        "recommendation": "Route net RESET_N to connect 11 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:j5#5"
+      },
+      {
+        "net_number": 54,
+        "net_name": "/Clock, reset, straps and DDR references/PWR_EN",
+        "pad_count": 3,
+        "pads": [
+          "TP20.1",
+          "U1.120",
+          "R6.2"
+        ],
+        "detector": "analyze_connectivity",
+        "rule_id": "RT-001",
+        "category": "connectivity",
+        "severity": "error",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Unrouted net /Clock, reset, straps and DDR references/PWR_EN (3 pads)",
+        "description": "Net /Clock, reset, straps and DDR references/PWR_EN has 3 pads but no routing (tracks, vias, or zones).",
+        "components": [
+          "R6",
+          "TP20",
+          "U1"
+        ],
+        "nets": [
+          "/Clock, reset, straps and DDR references/PWR_EN"
+        ],
+        "pins": [],
+        "recommendation": "Route net /Clock, reset, straps and DDR references/PWR_EN to connect 3 pads",
+        "report_context": {
+          "section": "Connectivity",
+          "impact": "functionality",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:RT-001:r6"
+      },
+      {
+        "total_signal_nets": 245,
+        "nets_with_test_points": 22,
+        "coverage_pct": 9.0,
+        "test_point_count": 24,
+        "detector": "analyze_test_point_coverage",
+        "rule_id": "TE-001",
+        "category": "testability",
+        "severity": "warning",
+        "confidence": "deterministic",
+        "evidence_source": "topology",
+        "summary": "Test point coverage: 22/245 nets (9%)",
+        "description": "22 of 245 signal nets have test points (9% coverage).",
+        "components": [],
+        "nets": [],
+        "pins": [],
+        "recommendation": "Add test points to improve ICT/flying probe coverage.",
+        "report_context": {
+          "section": "Testability",
+          "impact": "ICT accessibility",
+          "standard_ref": ""
+        },
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "pcb:TE-001:b78a0f6e0378"
+      }
+    ]
+  },
+  "independent-emc": {
+    "before": 6,
+    "after": 7,
+    "added": [
+      {
+        "category": "io_filtering",
+        "severity": "info",
+        "rule_id": "IO-002",
+        "confidence": "heuristic",
+        "title": "Insufficient ground pins on J10",
+        "description": "J10 (GPIO + RAIL SENSE 2x20) has 4 ground pin(s) for 32 signal pins. Recommended: at least 8 ground pins for adequate return current path and cable shielding.",
+        "components": [
+          "J10"
+        ],
+        "nets": [],
+        "recommendation": "Ensure J10 has sufficient ground pins. For high-speed interfaces, ground pins should be distributed among signal pins, not grouped at one end.",
+        "detector": "emc_io_filtering",
+        "summary": "Insufficient ground pins on J10",
+        "pins": [],
+        "evidence_source": "heuristic_rule",
+        "report_context": {
+          "section": "Io Filtering",
+          "impact": "",
+          "standard_ref": ""
+        },
+        "suppressed": false,
+        "suppression_reason": "",
+        "stages": [
+          "pre_fab"
+        ],
+        "finding_id": "emc:IO-002:j10"
+      }
+    ],
+    "removed": []
+  },
+  "disposition": "14 added unrouted GPIO net findings; J10 four-ground connector heuristic recorded as short-lead/return-path limitation, not a high-speed ribbon approval. Existing thermal/plane/fabrication gates remain."
+}

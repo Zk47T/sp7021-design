@@ -3,5 +3,5 @@
   "legend_failures": [],
   "text_height_mm": 0.8,
   "stroke_mm": 0.13,
-  "status": "Component references and rail names placed; verify visual ownership and service-pad pin map"
+  "status": "Component references and header identities placed; verify visual ownership and service-pad pin map"
 }

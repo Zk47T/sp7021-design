@@ -89,6 +89,15 @@ for row in header:
     if row['sp7021_package_pin'] is not None:
         check('U1', {row['sp7021_package_pin']:net})
 
+# A3 custom header: reviewed independently of the generator; J9 is still BPI.
+check('J10', {1:'IO_3V3',2:'5V',3:'P5_0',4:'P5_1',5:'P5_2',6:'GND',7:'P5_3',8:'P5_4',
+ 9:'P5_5',10:'P5_6',11:'P5_7',12:'P6_0',13:'P6_1',14:'P6_2',15:'P6_3',16:'GND',17:'P6_4',18:'P6_5',
+ 19:'3V3',20:'GND',21:'1V25',22:'CORE_0V9',23:'PERIPH_1V25',24:'A_1V25',25:'STH_1V25',26:'EST_1V25',
+ 27:'HDMI_1V25',28:'MIPI_1V25',29:'PLL_1V25',30:'DDR_PHY_1V25',31:'DDR_K_1V5',32:'DDR_PHY_1V5',
+ 33:'DDR_PLL_3V3',34:'PLL_3V3',35:'USB_3V3',36:'AO_3V3',37:'PWR_EN',38:'RESET_N',39:'DDR_VREF',40:'GND'})
+check('U1',{47:'P5_0',48:'P5_1',49:'P5_2',50:'P5_3',51:'P5_4',52:'P5_5',53:'P5_6',54:'P5_7',
+            62:'P6_0',63:'P6_1',64:'P6_2',65:'P6_3',66:'P6_4',67:'P6_5'})
+
 b = k.LoadBoard(str(B/'sp7021.kicad_pcb'))
 b.BuildConnectivity()
 F = {f.GetReference():f for f in b.GetFootprints()}
@@ -134,6 +143,11 @@ decoupling = [{'ref':r,'pin':v['pin'],'straight_mm':distance('U1',v['pin'],r,1),
 for ref in ['SW1','SW2']:
     if abs(k.ToMM(F[ref].GetPosition().y)-48.2)>.001 or F[ref].GetOrientationDegrees()!=0:errors.append('Edge actuator moved: '+ref)
 if F['U17'].GetLayer()!=k.F_Cu:errors.append('CH347F must remain visible on front')
+for ref,y in [('J9',4.4),('J10',10.5)]:
+    if distance(ref,1,ref,39)!=48.26:errors.append('Header column span '+ref)
+    if abs(k.ToMM(F[ref].GetPosition().x)-20)>.001 or abs(k.ToMM(F[ref].GetPosition().y)-y)>.001 or F[ref].GetOrientationDegrees()!=90:
+        errors.append('Aligned header moved '+ref)
+if any('TP'+str(i) in F for i in range(1,23)):errors.append('Removed test-point bank returned')
 report = {'result':'FAIL' if errors else 'PASS_STATIC_CHECKS_ONLY','errors':errors,
           'independent_pin_assertions':assertions,'schematic_references':len(F)-4,'soldered_components':len([r for r in F if not r.startswith(('H','TP')) and r not in ['J5','J7']]),'bare_test_pads':len([r for r in F if r.startswith('TP')]),'bare_service_pad_groups':2,'board_only_holes':4,
           'footprints_by_side':dict(side_counts),'RCL_package_counts':dict(counts),

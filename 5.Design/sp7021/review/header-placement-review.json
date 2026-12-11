@@ -1,0 +1,1368 @@
+{
+  "revision": "A3",
+  "header_centres_mm": {
+    "J9": [
+      20,
+      4.4,
+      90,
+      "F"
+    ],
+    "J10": [
+      20,
+      10.5,
+      90,
+      "F"
+    ]
+  },
+  "body_gap_nominal_mm": 1.02,
+  "header_to_soc_top_lead_gap_nominal_mm": 2.53,
+  "J9_minimum_copper_to_top_edge_mm": 1.01,
+  "bottom_courtyards_within_0p45mm_of_header_pad_edges": [],
+  "moved_components": [
+    {
+      "ref": "C10",
+      "before": [
+        29.1,
+        29.799999999999997,
+        90,
+        "B"
+      ],
+      "after": [
+        29.1,
+        31.799999999999997,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C11",
+      "before": [
+        16.0,
+        21.6,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        23.6,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C12",
+      "before": [
+        16.0,
+        24.3,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        26.3,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C25",
+      "before": [
+        60.0,
+        9.3,
+        90,
+        "B"
+      ],
+      "after": [
+        60.0,
+        15.0,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C26",
+      "before": [
+        56.2,
+        9.3,
+        90,
+        "B"
+      ],
+      "after": [
+        56.2,
+        15.0,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C27",
+      "before": [
+        36.0,
+        26.6,
+        90,
+        "B"
+      ],
+      "after": [
+        50.0,
+        17.8,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C3",
+      "before": [
+        16.0,
+        16.3,
+        180,
+        "B"
+      ],
+      "after": [
+        16.0,
+        20.3,
+        180,
+        "B"
+      ]
+    },
+    {
+      "ref": "C30",
+      "before": [
+        33.3,
+        15.8,
+        180,
+        "B"
+      ],
+      "after": [
+        36.6,
+        18.3,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C33",
+      "before": [
+        36.0,
+        11.2,
+        90,
+        "B"
+      ],
+      "after": [
+        32.0,
+        15.600000000000001,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "C36",
+      "before": [
+        36.6,
+        23.3,
+        0,
+        "B"
+      ],
+      "after": [
+        36.6,
+        25.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C37",
+      "before": [
+        50.0,
+        17.8,
+        90,
+        "B"
+      ],
+      "after": [
+        32.0,
+        28.8,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "C39",
+      "before": [
+        36.6,
+        15.8,
+        0,
+        "B"
+      ],
+      "after": [
+        39.9,
+        18.3,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C4",
+      "before": [
+        29.1,
+        10.6,
+        90,
+        "B"
+      ],
+      "after": [
+        29.1,
+        14.6,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C43",
+      "before": [
+        40.0,
+        9.0,
+        90,
+        "B"
+      ],
+      "after": [
+        24.0,
+        15.600000000000001,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "C45",
+      "before": [
+        36.6,
+        20.8,
+        0,
+        "B"
+      ],
+      "after": [
+        36.6,
+        23.3,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C46",
+      "before": [
+        46.0,
+        9.0,
+        90,
+        "B"
+      ],
+      "after": [
+        32.0,
+        35.400000000000006,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C48",
+      "before": [
+        26.0,
+        20.0,
+        90,
+        "B"
+      ],
+      "after": [
+        26.0,
+        35.400000000000006,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C49",
+      "before": [
+        36.6,
+        18.3,
+        0,
+        "B"
+      ],
+      "after": [
+        36.6,
+        20.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C5",
+      "before": [
+        29.1,
+        15.8,
+        90,
+        "B"
+      ],
+      "after": [
+        29.1,
+        19.799999999999997,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C56",
+      "before": [
+        58.0,
+        15.600000000000001,
+        90,
+        "B"
+      ],
+      "after": [
+        68.0,
+        22.200000000000003,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C59",
+      "before": [
+        62.0,
+        13.4,
+        90,
+        "B"
+      ],
+      "after": [
+        68.0,
+        26.6,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C6",
+      "before": [
+        16.0,
+        7.6,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        11.6,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C62",
+      "before": [
+        68.0,
+        22.200000000000003,
+        90,
+        "B"
+      ],
+      "after": [
+        68.0,
+        15.600000000000001,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C66",
+      "before": [
+        50.0,
+        13.4,
+        90,
+        "B"
+      ],
+      "after": [
+        64.0,
+        33.2,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "C68",
+      "before": [
+        68.0,
+        26.6,
+        90,
+        "B"
+      ],
+      "after": [
+        68.0,
+        33.2,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "C7",
+      "before": [
+        16.0,
+        10.3,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        14.3,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "C8",
+      "before": [
+        16.0,
+        30.3,
+        180,
+        "B"
+      ],
+      "after": [
+        16.0,
+        32.3,
+        180,
+        "B"
+      ]
+    },
+    {
+      "ref": "C9",
+      "before": [
+        29.1,
+        24.6,
+        90,
+        "B"
+      ],
+      "after": [
+        29.1,
+        26.6,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "J7",
+      "before": [
+        75.5,
+        10,
+        90,
+        "F"
+      ],
+      "after": [
+        77.5,
+        10,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "J9",
+      "before": [
+        20,
+        5.2,
+        90,
+        "F"
+      ],
+      "after": [
+        20,
+        4.4,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "L1",
+      "before": [
+        23.0,
+        13.0,
+        0,
+        "B"
+      ],
+      "after": [
+        23.0,
+        17.0,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L10",
+      "before": [
+        42.8,
+        9.0,
+        0,
+        "B"
+      ],
+      "after": [
+        21.2,
+        15.600000000000001,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "L11",
+      "before": [
+        48.8,
+        9.0,
+        0,
+        "B"
+      ],
+      "after": [
+        29.2,
+        35.400000000000006,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L12",
+      "before": [
+        23.2,
+        20.0,
+        0,
+        "B"
+      ],
+      "after": [
+        23.2,
+        35.400000000000006,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L16",
+      "before": [
+        58.0,
+        12.8,
+        0,
+        "B"
+      ],
+      "after": [
+        68.0,
+        19.400000000000002,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L17",
+      "before": [
+        64.8,
+        13.4,
+        0,
+        "B"
+      ],
+      "after": [
+        68.0,
+        29.400000000000002,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L18",
+      "before": [
+        68.0,
+        19.400000000000002,
+        0,
+        "B"
+      ],
+      "after": [
+        68.0,
+        12.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L19",
+      "before": [
+        52.8,
+        10.600000000000001,
+        0,
+        "B"
+      ],
+      "after": [
+        64.0,
+        36.0,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "L2",
+      "before": [
+        23.0,
+        27.0,
+        0,
+        "B"
+      ],
+      "after": [
+        23.0,
+        29.0,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L20",
+      "before": [
+        68.0,
+        29.400000000000002,
+        0,
+        "B"
+      ],
+      "after": [
+        68.0,
+        36.0,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L4",
+      "before": [
+        65.5,
+        14.0,
+        90,
+        "F"
+      ],
+      "after": [
+        72.0,
+        13.5,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "L7",
+      "before": [
+        33.2,
+        26.6,
+        0,
+        "B"
+      ],
+      "after": [
+        47.2,
+        17.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "L8",
+      "before": [
+        33.2,
+        11.2,
+        0,
+        "B"
+      ],
+      "after": [
+        29.2,
+        15.600000000000001,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "L9",
+      "before": [
+        47.2,
+        17.8,
+        0,
+        "B"
+      ],
+      "after": [
+        29.2,
+        28.8,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "R1",
+      "before": [
+        12.0,
+        28.1,
+        0,
+        "B"
+      ],
+      "after": [
+        12.0,
+        30.1,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R12",
+      "before": [
+        32.400000000000006,
+        35.6,
+        90,
+        "B"
+      ],
+      "after": [
+        38.800000000000004,
+        43.6,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "R17",
+      "before": [
+        29.200000000000003,
+        35.6,
+        0,
+        "B"
+      ],
+      "after": [
+        26.0,
+        38.800000000000004,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "R18",
+      "before": [
+        26.0,
+        40.4,
+        90,
+        "B"
+      ],
+      "after": [
+        26.0,
+        42.0,
+        90,
+        "B"
+      ]
+    },
+    {
+      "ref": "R2",
+      "before": [
+        12.0,
+        30.3,
+        180,
+        "B"
+      ],
+      "after": [
+        12.0,
+        32.3,
+        180,
+        "B"
+      ]
+    },
+    {
+      "ref": "R21",
+      "before": [
+        21.200000000000003,
+        32.4,
+        0,
+        "B"
+      ],
+      "after": [
+        18.0,
+        30.800000000000004,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "R22",
+      "before": [
+        19.6,
+        21.200000000000003,
+        0,
+        "B"
+      ],
+      "after": [
+        19.6,
+        22.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R23",
+      "before": [
+        21.200000000000003,
+        18.0,
+        0,
+        "B"
+      ],
+      "after": [
+        22.8,
+        22.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R24",
+      "before": [
+        16.4,
+        19.6,
+        0,
+        "B"
+      ],
+      "after": [
+        26.0,
+        22.8,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R25",
+      "before": [
+        18.0,
+        32.4,
+        0,
+        "B"
+      ],
+      "after": [
+        19.6,
+        34.0,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R34",
+      "before": [
+        67.60000000000001,
+        37.2,
+        0,
+        "B"
+      ],
+      "after": [
+        66.0,
+        43.6,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R36",
+      "before": [
+        69.2,
+        34.0,
+        0,
+        "B"
+      ],
+      "after": [
+        69.2,
+        35.6,
+        0,
+        "F"
+      ]
+    },
+    {
+      "ref": "R40",
+      "before": [
+        33.3,
+        8.4,
+        0,
+        "B"
+      ],
+      "after": [
+        33.3,
+        14.4,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R41",
+      "before": [
+        36.6,
+        8.4,
+        0,
+        "B"
+      ],
+      "after": [
+        36.6,
+        14.4,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R42",
+      "before": [
+        38.800000000000004,
+        43.6,
+        90,
+        "B"
+      ],
+      "after": [
+        38.800000000000004,
+        46.800000000000004,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "R5",
+      "before": [
+        66.3,
+        9.5,
+        90,
+        "F"
+      ],
+      "after": [
+        72.0,
+        6.8,
+        90,
+        "F"
+      ]
+    },
+    {
+      "ref": "U2",
+      "before": [
+        16.0,
+        13.0,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        17.0,
+        0,
+        "B"
+      ]
+    },
+    {
+      "ref": "U3",
+      "before": [
+        16.0,
+        27.0,
+        0,
+        "B"
+      ],
+      "after": [
+        16.0,
+        29.0,
+        0,
+        "B"
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "pin": 1,
+      "net": "IO_3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 20.0,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 2,
+      "net": "5V",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 20.0,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 3,
+      "net": "P5_0",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "47",
+      "gpio_index": 40,
+      "mux_register_selection": 33,
+      "x_mm": 22.54,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 4,
+      "net": "P5_1",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "48",
+      "gpio_index": 41,
+      "mux_register_selection": 34,
+      "x_mm": 22.54,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 5,
+      "net": "P5_2",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "49",
+      "gpio_index": 42,
+      "mux_register_selection": 35,
+      "x_mm": 25.08,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 6,
+      "net": "GND",
+      "role": "ground",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 25.08,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 7,
+      "net": "P5_3",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "50",
+      "gpio_index": 43,
+      "mux_register_selection": 36,
+      "x_mm": 27.62,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 8,
+      "net": "P5_4",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "51",
+      "gpio_index": 44,
+      "mux_register_selection": 37,
+      "x_mm": 27.62,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 9,
+      "net": "P5_5",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "52",
+      "gpio_index": 45,
+      "mux_register_selection": 38,
+      "x_mm": 30.16,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 10,
+      "net": "P5_6",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "53",
+      "gpio_index": 46,
+      "mux_register_selection": 39,
+      "x_mm": 30.16,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 11,
+      "net": "P5_7",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "54",
+      "gpio_index": 47,
+      "mux_register_selection": 40,
+      "x_mm": 32.7,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 12,
+      "net": "P6_0",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "62",
+      "gpio_index": 48,
+      "mux_register_selection": 41,
+      "x_mm": 32.7,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 13,
+      "net": "P6_1",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "63",
+      "gpio_index": 49,
+      "mux_register_selection": 42,
+      "x_mm": 35.24,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 14,
+      "net": "P6_2",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "64",
+      "gpio_index": 50,
+      "mux_register_selection": 43,
+      "x_mm": 35.24,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 15,
+      "net": "P6_3",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "65",
+      "gpio_index": 51,
+      "mux_register_selection": 44,
+      "x_mm": 37.78,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 16,
+      "net": "GND",
+      "role": "ground",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 37.78,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 17,
+      "net": "P6_4",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "66",
+      "gpio_index": 52,
+      "mux_register_selection": 45,
+      "x_mm": 40.32,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 18,
+      "net": "P6_5",
+      "role": "GPIO / peripheral mux",
+      "soc_pin": "67",
+      "gpio_index": 53,
+      "mux_register_selection": 46,
+      "x_mm": 40.32,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 19,
+      "net": "3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 42.86,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 20,
+      "net": "GND",
+      "role": "ground",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 42.86,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 21,
+      "net": "1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 45.4,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 22,
+      "net": "CORE_0V9",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 45.4,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 23,
+      "net": "PERIPH_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 47.94,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 24,
+      "net": "A_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 47.94,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 25,
+      "net": "STH_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 50.48,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 26,
+      "net": "EST_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 50.48,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 27,
+      "net": "HDMI_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 53.02,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 28,
+      "net": "MIPI_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 53.02,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 29,
+      "net": "PLL_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 55.56,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 30,
+      "net": "DDR_PHY_1V25",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 55.56,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 31,
+      "net": "DDR_K_1V5",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 58.1,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 32,
+      "net": "DDR_PHY_1V5",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 58.1,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 33,
+      "net": "DDR_PLL_3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 60.64,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 34,
+      "net": "PLL_3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 60.64,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 35,
+      "net": "USB_3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 63.18,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 36,
+      "net": "AO_3V3",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 63.18,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 37,
+      "net": "PWR_EN",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 65.72,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 38,
+      "net": "RESET_N",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 65.72,
+      "y_mm": 7.96
+    },
+    {
+      "pin": 39,
+      "net": "DDR_VREF",
+      "role": "rail / control measurement",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 68.26,
+      "y_mm": 10.5
+    },
+    {
+      "pin": 40,
+      "net": "GND",
+      "role": "ground",
+      "soc_pin": "",
+      "gpio_index": "",
+      "mux_register_selection": "",
+      "x_mm": 68.26,
+      "y_mm": 7.96
+    }
+  ],
+  "signal_counts": {
+    "GPIO": 14,
+    "former_measurements": 22,
+    "GND": 4
+  },
+  "notes": [
+    "Two independent 2x20 2.54 mm headers, not one standard 4x20 footprint.",
+    "J9 pinout unchanged; J10 custom pinout. 1.02 mm nominal plastic-body gap; headers fitted after underside and SoC assembly.",
+    "Only low-speed/high-impedance measurement intended on internal rails; no external supply, loads or shunts.",
+    "GPIO index G_MX40..53 differs from encoded pinmux selection 33..46. No firmware preset is claimed.",
+    "Solder clearances are geometric checks, not assembled connector qualification."
+  ],
+  "board_sha256": "9fe75588f2e5063b633acf46f1f97480faf5f1f9fb1a152ceb9f9df6502c7c8e"
+}

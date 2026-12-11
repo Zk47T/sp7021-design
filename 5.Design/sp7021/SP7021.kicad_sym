@@ -1576,6 +1576,170 @@
               (size 1.016 1.016))))))
     (symbol "U1_27_0"
       (rectangle
+        (start -20.32 22.86)
+        (end 20.32 -22.86)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "U1_27_1"
+      (pin bidirectional line
+        (at -25.4 15.24 0)
+        (length 5.08)
+        (name "GPIO_P5_00"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "47"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 10.16 0)
+        (length 5.08)
+        (name "GPIO_P5_01"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "48"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 5.08 0)
+        (length 5.08)
+        (name "GPIO_P5_02"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "49"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 -0 0)
+        (length 5.08)
+        (name "GPIO_P5_03"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "50"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 -5.08 0)
+        (length 5.08)
+        (name "GPIO_P5_04"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "51"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 -10.16 0)
+        (length 5.08)
+        (name "GPIO_P5_05"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "52"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at -25.4 -15.24 0)
+        (length 5.08)
+        (name "GPIO_P5_06"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "53"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 15.24 180)
+        (length 5.08)
+        (name "GPIO_P5_07"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "54"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 10.16 180)
+        (length 5.08)
+        (name "GPIO_P6_00"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "62"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 5.08 180)
+        (length 5.08)
+        (name "GPIO_P6_01"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "63"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 -0 180)
+        (length 5.08)
+        (name "GPIO_P6_02"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "64"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 -5.08 180)
+        (length 5.08)
+        (name "GPIO_P6_03"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "65"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 -10.16 180)
+        (length 5.08)
+        (name "GPIO_P6_04"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "66"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin bidirectional line
+        (at 25.4 -15.24 180)
+        (length 5.08)
+        (name "GPIO_P6_05"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "67"
+          (effects
+            (font
+              (size 1.016 1.016))))))
+    (symbol "U1_28_0"
+      (rectangle
         (start -19.05 12.7)
         (end 19.05 -12.7)
         (stroke
@@ -1583,7 +1747,7 @@
           (type default))
         (fill
           (type none))))
-    (symbol "U1_27_1"
+    (symbol "U1_28_1"
       (pin input line
         (at 24.13 10.16 180)
         (length 5.08)
@@ -1617,7 +1781,7 @@
           (effects
             (font
               (size 1.016 1.016))))))
-    (symbol "U1_28_0"
+    (symbol "U1_29_0"
       (rectangle
         (start -31.75 35.56)
         (end 31.75 -35.56)
@@ -1626,7 +1790,7 @@
           (type default))
         (fill
           (type none))))
-    (symbol "U1_28_1"
+    (symbol "U1_29_1"
       (pin bidirectional line
         (at -36.83 27.94 0)
         (length 5.08)
@@ -1729,160 +1893,6 @@
       (pin bidirectional line
         (at -36.83 -17.78 0)
         (length 5.08)
-        (name "GPIO_P5_00"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "47"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at -36.83 -22.86 0)
-        (length 5.08)
-        (name "GPIO_P5_01"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "48"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at -36.83 -27.94 0)
-        (length 5.08)
-        (name "GPIO_P5_02"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "49"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 27.94 180)
-        (length 5.08)
-        (name "GPIO_P5_03"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "50"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 22.86 180)
-        (length 5.08)
-        (name "GPIO_P5_04"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "51"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 17.78 180)
-        (length 5.08)
-        (name "GPIO_P5_05"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "52"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 12.7 180)
-        (length 5.08)
-        (name "GPIO_P5_06"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "53"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 7.62 180)
-        (length 5.08)
-        (name "GPIO_P5_07"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "54"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 2.54 180)
-        (length 5.08)
-        (name "GPIO_P6_00"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "62"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -2.54 180)
-        (length 5.08)
-        (name "GPIO_P6_01"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "63"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -7.62 180)
-        (length 5.08)
-        (name "GPIO_P6_02"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "64"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -12.7 180)
-        (length 5.08)
-        (name "GPIO_P6_03"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "65"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -17.78 180)
-        (length 5.08)
-        (name "GPIO_P6_04"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "66"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -22.86 180)
-        (length 5.08)
-        (name "GPIO_P6_05"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "67"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin bidirectional line
-        (at 36.83 -27.94 180)
-        (length 5.08)
         (name "GPIO_P6_06"
           (effects
             (font
@@ -1890,19 +1900,9 @@
         (number "68"
           (effects
             (font
-              (size 1.016 1.016))))))
-    (symbol "U1_29_0"
-      (rectangle
-        (start -31.75 35.56)
-        (end 31.75 -35.56)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "U1_29_1"
+              (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 27.94 0)
+        (at -36.83 -22.86 0)
         (length 5.08)
         (name "GPIO_P6_07"
           (effects
@@ -1913,7 +1913,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 22.86 0)
+        (at -36.83 -27.94 0)
         (length 5.08)
         (name "GPIO_P7_00"
           (effects
@@ -1924,7 +1924,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 17.78 0)
+        (at 36.83 27.94 180)
         (length 5.08)
         (name "GPIO_P7_01"
           (effects
@@ -1935,7 +1935,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 12.7 0)
+        (at 36.83 22.86 180)
         (length 5.08)
         (name "GPIO_P7_02"
           (effects
@@ -1946,7 +1946,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 7.62 0)
+        (at 36.83 17.78 180)
         (length 5.08)
         (name "GPIO_P7_03"
           (effects
@@ -1957,7 +1957,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 2.54 0)
+        (at 36.83 12.7 180)
         (length 5.08)
         (name "GPIO_P7_05"
           (effects
@@ -1968,7 +1968,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -2.54 0)
+        (at 36.83 7.62 180)
         (length 5.08)
         (name "GPIO_P8_00"
           (effects
@@ -1979,7 +1979,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -7.62 0)
+        (at 36.83 2.54 180)
         (length 5.08)
         (name "EMMC_CMD"
           (effects
@@ -1990,7 +1990,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -12.7 0)
+        (at 36.83 -2.54 180)
         (length 5.08)
         (name "EMMC_D5"
           (effects
@@ -2001,7 +2001,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -17.78 0)
+        (at 36.83 -7.62 180)
         (length 5.08)
         (name "EMMC_D3"
           (effects
@@ -2012,7 +2012,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -22.86 0)
+        (at 36.83 -12.7 180)
         (length 5.08)
         (name "EMMC_D4"
           (effects
@@ -2023,7 +2023,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -27.94 0)
+        (at 36.83 -17.78 180)
         (length 5.08)
         (name "EMMC_D0"
           (effects
@@ -2034,7 +2034,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 27.94 180)
+        (at 36.83 -22.86 180)
         (length 5.08)
         (name "EMMC_D1"
           (effects
@@ -2045,7 +2045,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 22.86 180)
+        (at 36.83 -27.94 180)
         (length 5.08)
         (name "EMMC_CLK"
           (effects
@@ -2054,9 +2054,19 @@
         (number "94"
           (effects
             (font
-              (size 1.016 1.016)))))
+              (size 1.016 1.016))))))
+    (symbol "U1_30_0"
+      (rectangle
+        (start -31.75 35.56)
+        (end 31.75 -35.56)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "U1_30_1"
       (pin bidirectional line
-        (at 36.83 17.78 180)
+        (at -36.83 27.94 0)
         (length 5.08)
         (name "EMMC_D2"
           (effects
@@ -2067,7 +2077,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 12.7 180)
+        (at -36.83 22.86 0)
         (length 5.08)
         (name "EMMC_D7"
           (effects
@@ -2078,7 +2088,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 7.62 180)
+        (at -36.83 17.78 0)
         (length 5.08)
         (name "EMMC_D6"
           (effects
@@ -2089,7 +2099,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 2.54 180)
+        (at -36.83 12.7 0)
         (length 5.08)
         (name "USB0_VBUS_EN"
           (effects
@@ -2100,7 +2110,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 -2.54 180)
+        (at -36.83 7.62 0)
         (length 5.08)
         (name "USB1_VBUS_EN"
           (effects
@@ -2111,7 +2121,7 @@
             (font
               (size 1.016 1.016)))))
       (pin output line
-        (at 36.83 -7.62 180)
+        (at -36.83 2.54 0)
         (length 5.08)
         (name "JTAG_RTCK_A926"
           (effects
@@ -2122,7 +2132,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 -12.7 180)
+        (at -36.83 -2.54 0)
         (length 5.08)
         (name "MIPI_D3N"
           (effects
@@ -2133,7 +2143,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 -17.78 180)
+        (at -36.83 -7.62 0)
         (length 5.08)
         (name "MIPI_D3P"
           (effects
@@ -2144,7 +2154,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 -22.86 180)
+        (at -36.83 -12.7 0)
         (length 5.08)
         (name "MIPI_D1N"
           (effects
@@ -2155,7 +2165,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at 36.83 -27.94 180)
+        (at -36.83 -17.78 0)
         (length 5.08)
         (name "MIPI_D1P"
           (effects
@@ -2164,19 +2174,9 @@
         (number "146"
           (effects
             (font
-              (size 1.016 1.016))))))
-    (symbol "U1_30_0"
-      (rectangle
-        (start -31.75 25.4)
-        (end 31.75 -25.4)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "U1_30_1"
+              (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 17.78 0)
+        (at -36.83 -22.86 0)
         (length 5.08)
         (name "MIPI_SN"
           (effects
@@ -2187,7 +2187,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 12.7 0)
+        (at -36.83 -27.94 0)
         (length 5.08)
         (name "MIPI_SP"
           (effects
@@ -2198,7 +2198,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 7.62 0)
+        (at 36.83 12.7 180)
         (length 5.08)
         (name "MIPI_D0N"
           (effects
@@ -2209,7 +2209,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 2.54 0)
+        (at 36.83 7.62 180)
         (length 5.08)
         (name "MIPI_D0P"
           (effects
@@ -2220,7 +2220,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -2.54 0)
+        (at 36.83 2.54 180)
         (length 5.08)
         (name "MIPI_D2N"
           (effects
@@ -2231,7 +2231,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -7.62 0)
+        (at 36.83 -2.54 180)
         (length 5.08)
         (name "MIPI_D2P"
           (effects
@@ -2242,7 +2242,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -12.7 0)
+        (at 36.83 -7.62 180)
         (length 5.08)
         (name "GPIO_P0_01"
           (effects
@@ -2253,7 +2253,7 @@
             (font
               (size 1.016 1.016)))))
       (pin bidirectional line
-        (at -36.83 -17.78 0)
+        (at 36.83 -12.7 180)
         (length 5.08)
         (name "GPIO_P0_02"
           (effects
@@ -2684,42 +2684,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP1"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "5V"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP1_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP1_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -3273,42 +3237,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP2"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP2_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP2_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -3960,42 +3888,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP3"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP3_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP3_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -5973,42 +5865,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP4"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "IO_3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP4_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP4_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L8"
     (pin_names
       (offset 1.016))
@@ -6391,42 +6247,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP5"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "CORE_0V9"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP5_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP5_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -6969,42 +6789,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP6"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "PERIPH_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP6_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP6_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L10"
     (pin_names
       (offset 1.016))
@@ -7313,42 +7097,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP7"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "A_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP7_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP7_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L11"
     (pin_names
       (offset 1.016))
@@ -7577,42 +7325,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP8"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "STH_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP8_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP8_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -7847,42 +7559,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP9"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "EST_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP9_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP9_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L13"
     (pin_names
       (offset 1.016))
@@ -8111,42 +7787,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP10"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "HDMI_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP10_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP10_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -8381,42 +8021,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP11"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "MIPI_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP11_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP11_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L15"
     (pin_names
       (offset 1.016))
@@ -8645,42 +8249,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP12"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "PLL_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP12_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP12_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -8992,42 +8560,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP13"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "DDR_PHY_1V25"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP13_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP13_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L17"
     (pin_names
       (offset 1.016))
@@ -9333,42 +8865,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP14"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "DDR_K_1V5"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP14_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP14_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -9757,42 +9253,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP15"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "DDR_PHY_1V5"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP15_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP15_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L19"
     (pin_names
       (offset 1.016))
@@ -10021,42 +9481,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP16"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "DDR_PLL_3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP16_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP16_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -10291,42 +9715,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP17"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "PLL_3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP17_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP17_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L21"
     (pin_names
       (offset 1.016))
@@ -10558,42 +9946,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP18"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "USB_3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP18_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP18_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "L22"
     (pin_names
       (offset 1.016))
@@ -10822,42 +10174,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP19"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "AO_3V3"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP19_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP19_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -11545,42 +10861,6 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "TP20"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "PWR_EN"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP20_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP20_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
   (symbol "U4"
     (pin_names
       (offset 1.016))
@@ -11855,42 +11135,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP21"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "RESET_N"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP21_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP21_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -12192,42 +11436,6 @@
             (font
               (size 1.27 1.27))))
         (number "2"
-          (effects
-            (font
-              (size 1.016 1.016)))))))
-  (symbol "TP22"
-    (pin_names
-      (offset 1.016))
-    (in_bom yes)
-    (on_board yes)
-    (property "Reference" "TP"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "DDR_VREF"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (symbol "TP22_1_0"
-      (rectangle
-        (start -1.27 1.27)
-        (end 1.27 -1.27)
-        (stroke
-          (width 0.254)
-          (type default))
-        (fill
-          (type none))))
-    (symbol "TP22_1_1"
-      (pin passive line
-        (at -6.35 -0 0)
-        (length 5.08)
-        (name "~"
-          (effects
-            (font
-              (size 1.27 1.27))))
-        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -16838,6 +16046,471 @@
         (at 35.56 -72.39 180)
         (length 5.08)
         (name "P4_7"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "40"
+          (effects
+            (font
+              (size 1.016 1.016)))))))
+  (symbol "J10"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GPIO + RAIL SENSE 2x20"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol "J10_1_0"
+      (rectangle
+        (start -25.4 80.01)
+        (end 25.4 -80.01)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "J10_1_1"
+      (pin passive line
+        (at -30.48 72.39 0)
+        (length 5.08)
+        (name "1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 64.77 0)
+        (length 5.08)
+        (name "3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 57.15 0)
+        (length 5.08)
+        (name "5"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 49.53 0)
+        (length 5.08)
+        (name "7"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 41.91 0)
+        (length 5.08)
+        (name "9"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 34.29 0)
+        (length 5.08)
+        (name "11"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 26.67 0)
+        (length 5.08)
+        (name "13"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 19.05 0)
+        (length 5.08)
+        (name "15"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "15"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 11.43 0)
+        (length 5.08)
+        (name "17"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "17"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 3.81 0)
+        (length 5.08)
+        (name "19"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "19"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -3.81 0)
+        (length 5.08)
+        (name "21"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "21"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -11.43 0)
+        (length 5.08)
+        (name "23"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "23"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -19.05 0)
+        (length 5.08)
+        (name "25"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "25"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -26.67 0)
+        (length 5.08)
+        (name "27"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "27"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -34.29 0)
+        (length 5.08)
+        (name "29"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "29"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -41.91 0)
+        (length 5.08)
+        (name "31"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "31"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -49.53 0)
+        (length 5.08)
+        (name "33"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "33"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -57.15 0)
+        (length 5.08)
+        (name "35"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "35"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -64.77 0)
+        (length 5.08)
+        (name "37"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "37"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at -30.48 -72.39 0)
+        (length 5.08)
+        (name "39"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "39"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 72.39 180)
+        (length 5.08)
+        (name "2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 64.77 180)
+        (length 5.08)
+        (name "4"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 57.15 180)
+        (length 5.08)
+        (name "6"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 49.53 180)
+        (length 5.08)
+        (name "8"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 41.91 180)
+        (length 5.08)
+        (name "10"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 34.29 180)
+        (length 5.08)
+        (name "12"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 26.67 180)
+        (length 5.08)
+        (name "14"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 19.05 180)
+        (length 5.08)
+        (name "16"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "16"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 11.43 180)
+        (length 5.08)
+        (name "18"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "18"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 3.81 180)
+        (length 5.08)
+        (name "20"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "20"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -3.81 180)
+        (length 5.08)
+        (name "22"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "22"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -11.43 180)
+        (length 5.08)
+        (name "24"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "24"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -19.05 180)
+        (length 5.08)
+        (name "26"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "26"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -26.67 180)
+        (length 5.08)
+        (name "28"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "28"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -34.29 180)
+        (length 5.08)
+        (name "30"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "30"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -41.91 180)
+        (length 5.08)
+        (name "32"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "32"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -49.53 180)
+        (length 5.08)
+        (name "34"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "34"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -57.15 180)
+        (length 5.08)
+        (name "36"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "36"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -64.77 180)
+        (length 5.08)
+        (name "38"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "38"
+          (effects
+            (font
+              (size 1.016 1.016)))))
+      (pin passive line
+        (at 30.48 -72.39 180)
+        (length 5.08)
+        (name "40"
           (effects
             (font
               (size 1.27 1.27))))

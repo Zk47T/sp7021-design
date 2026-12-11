@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>/home/zk47/Project/4.sp7021/5.Design/sp7021/sp7021.kicad_sch</source>
-    <date>2026-12-11T07:19:17</date>
+    <date>2026-12-11T08:09:24</date>
     <tool>Eeschema 10.0.6-10.0.6~ubuntu22.04.1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Power entry and conversion</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>sp7021.kicad_sch</source>
         <comment number="1" value=""/>
@@ -26,7 +26,7 @@
       <title_block>
         <title>SoC supply domains and decoupling</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>power_domains.kicad_sch</source>
         <comment number="1" value=""/>
@@ -44,7 +44,7 @@
       <title_block>
         <title>Clock, reset, straps and DDR references</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>boot_clock.kicad_sch</source>
         <comment number="1" value=""/>
@@ -62,7 +62,7 @@
       <title_block>
         <title>SD boot, console isolation and A7 SWD</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>interfaces.kicad_sch</source>
         <comment number="1" value=""/>
@@ -80,7 +80,7 @@
       <title_block>
         <title>USB-C roles and isolated VBUS paths</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>usb_control.kicad_sch</source>
         <comment number="1" value=""/>
@@ -98,7 +98,7 @@
       <title_block>
         <title>HDMI output and protection</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>hdmi.kicad_sch</source>
         <comment number="1" value=""/>
@@ -116,7 +116,7 @@
       <title_block>
         <title>BPI-F2S compatible 40-pin expansion</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>gpio_header.kicad_sch</source>
         <comment number="1" value=""/>
@@ -134,7 +134,7 @@
       <title_block>
         <title>CH347F USB debug and UART0</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>debug_usb.kicad_sch</source>
         <comment number="1" value=""/>
@@ -152,7 +152,7 @@
       <title_block>
         <title>A7 SWD and UART isolation</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>debug_target.kicad_sch</source>
         <comment number="1" value=""/>
@@ -170,7 +170,7 @@
       <title_block>
         <title>Unused SoC pins and placement requirements</title>
         <company>SP7021-IF minimal boot board | engineering review</company>
-        <rev>A2</rev>
+        <rev>A3</rev>
         <date>2026-12-11</date>
         <source>unused_pins.kicad_sch</source>
         <comment number="1" value=""/>
@@ -1163,84 +1163,6 @@
         </unit>
       </units>
     </comp>
-    <comp ref="TP1">
-      <value>5V</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP1" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="sp7021"/>
-      <property name="Sheetfile" value="sp7021.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>0903313e-1c64-50e0-853c-a81cc8b95197</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP2">
-      <value>3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP2" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="sp7021"/>
-      <property name="Sheetfile" value="sp7021.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>5df59fc3-d20f-59b0-9cc1-eb833bd3fc3a</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP3">
-      <value>1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP3" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="sp7021"/>
-      <property name="Sheetfile" value="sp7021.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>eb5645ca-29fa-5c22-965c-13a22a4632ee</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="U1">
       <value>SP7021-IF / 512 MB</value>
       <footprint>SP7021:SP7021_LQFP176_EP</footprint>
@@ -1484,22 +1406,6 @@
         </unit>
         <unit name="AA">
           <pins>
-            <pin num="106"/>
-            <pin num="107"/>
-            <pin num="104"/>
-          </pins>
-        </unit>
-        <unit name="AB">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-            <pin num="3"/>
-            <pin num="5"/>
-            <pin num="6"/>
-            <pin num="7"/>
-            <pin num="8"/>
-            <pin num="9"/>
-            <pin num="10"/>
             <pin num="47"/>
             <pin num="48"/>
             <pin num="49"/>
@@ -1514,11 +1420,27 @@
             <pin num="65"/>
             <pin num="66"/>
             <pin num="67"/>
-            <pin num="68"/>
+          </pins>
+        </unit>
+        <unit name="AB">
+          <pins>
+            <pin num="106"/>
+            <pin num="107"/>
+            <pin num="104"/>
           </pins>
         </unit>
         <unit name="AC">
           <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="68"/>
             <pin num="69"/>
             <pin num="70"/>
             <pin num="71"/>
@@ -1533,6 +1455,10 @@
             <pin num="92"/>
             <pin num="93"/>
             <pin num="94"/>
+          </pins>
+        </unit>
+        <unit name="AD">
+          <pins>
             <pin num="95"/>
             <pin num="96"/>
             <pin num="97"/>
@@ -1543,10 +1469,6 @@
             <pin num="144"/>
             <pin num="145"/>
             <pin num="146"/>
-          </pins>
-        </unit>
-        <unit name="AD">
-          <pins>
             <pin num="147"/>
             <pin num="148"/>
             <pin num="149"/>
@@ -3259,422 +3181,6 @@
         </unit>
       </units>
     </comp>
-    <comp ref="TP4">
-      <value>IO_3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP4" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>b85b9290-ea44-56c9-8519-eb551cc1aa48</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP5">
-      <value>CORE_0V9</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP5" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>b738119d-8d58-54ac-9611-e8505c2849d2</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP6">
-      <value>PERIPH_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP6" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>b3e1f81e-1d92-57d5-991a-64abe783ccca</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP7">
-      <value>A_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP7" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>4d326cd0-af7b-5e07-aa50-62421ea0b69e</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP8">
-      <value>STH_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP8" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>acf039d8-c1ca-585d-8d4d-05b50ceb04a8</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP9">
-      <value>EST_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP9" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>1b68b3a8-0aa0-55d4-9c78-79f51b729d47</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP10">
-      <value>HDMI_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP10" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>5de1235a-c534-531f-acd8-749203e38c48</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP11">
-      <value>MIPI_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP11" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>fa46c4f7-0b3c-5535-9004-f6f78ea3496e</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP12">
-      <value>PLL_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP12" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>cdec09d8-3188-5229-8d7e-09f7a0b56f37</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP13">
-      <value>DDR_PHY_1V25</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP13" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>8e5838a3-821d-5055-8629-0e12b743ffde</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP14">
-      <value>DDR_K_1V5</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP14" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>31915f22-ee09-59f9-973e-ba2e25c0759a</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP15">
-      <value>DDR_PHY_1V5</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP15" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>a3bd360f-7284-5592-b906-e4d4b08b2ae2</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP16">
-      <value>DDR_PLL_3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP16" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>be140227-8afa-52a5-84d2-14ab23fdd815</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP17">
-      <value>PLL_3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP17" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>2879c361-f6ae-5e6d-b374-1a1e29c91ad9</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP18">
-      <value>USB_3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP18" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>9b8c16ff-bed7-56b2-8113-38d8b185fe85</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP19">
-      <value>AO_3V3</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP19" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="SoC supply domains and decoupling"/>
-      <property name="Sheetfile" value="power_domains.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/SoC supply domains and decoupling/" tstamps="/5ec4a354-ed5a-56e3-9a9d-b6f85b78dce9/"/>
-      <tstamps>f66583ab-44f5-50c9-b8c4-efedd4c49622</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="C74">
       <value>33p / C0G</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
@@ -4295,84 +3801,6 @@
           <pins>
             <pin num="1"/>
             <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP20">
-      <value>PWR_EN</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP20" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="Clock, reset, straps and DDR references"/>
-      <property name="Sheetfile" value="boot_clock.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/Clock, reset, straps and DDR references/" tstamps="/ba91e604-9dfb-5050-b5d6-37bebd4aeef8/"/>
-      <tstamps>d0770fcc-8250-5271-af88-fbce12f8ff56</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP21">
-      <value>RESET_N</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP21" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="Clock, reset, straps and DDR references"/>
-      <property name="Sheetfile" value="boot_clock.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/Clock, reset, straps and DDR references/" tstamps="/ba91e604-9dfb-5050-b5d6-37bebd4aeef8/"/>
-      <tstamps>7afc51ff-2195-57b6-ae30-c73935ff436d</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP22">
-      <value>DDR_VREF</value>
-      <footprint>SP7021:TestPoint_D1.5_Bare</footprint>
-      <fields>
-        <field name="MPN"/>
-        <field name="Review">Top-side probe access, no via in test land.</field>
-        <field name="Footprint">SP7021:TestPoint_D1.5_Bare</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="SP7021" part="TP22" description=""/>
-      <property name="MPN" value=""/>
-      <property name="Review" value="Top-side probe access, no via in test land."/>
-      <property name="Sheetname" value="Clock, reset, straps and DDR references"/>
-      <property name="Sheetfile" value="boot_clock.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <sheetpath names="/Clock, reset, straps and DDR references/" tstamps="/ba91e604-9dfb-5050-b5d6-37bebd4aeef8/"/>
-      <tstamps>ff22dbd5-ab1c-53ec-b02a-2dc97d80f653</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
           </pins>
         </unit>
       </units>
@@ -5712,6 +5140,70 @@
       <property name="Sheetfile" value="gpio_header.kicad_sch"/>
       <sheetpath names="/BPI-F2S compatible 40-pin expansion/" tstamps="/2500a897-6e15-56ed-8009-a7d0d208e1db/"/>
       <tstamps>94091cfb-e6dd-5290-9e1d-338c52db07d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="25"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="33"/>
+            <pin num="35"/>
+            <pin num="37"/>
+            <pin num="39"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="20"/>
+            <pin num="22"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="28"/>
+            <pin num="30"/>
+            <pin num="32"/>
+            <pin num="34"/>
+            <pin num="36"/>
+            <pin num="38"/>
+            <pin num="40"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>GPIO + RAIL SENSE 2x20</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Review">Custom expansion, NOT BPI/RPi pinout: 14 free GPIOs, 22 former measurement signals, four grounds. Internal rails/VREF are sense only; no loads, shunts or external voltage. GPIO requires BSP pinmux configuration.</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SP7021" part="J10" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Review" value="Custom expansion, NOT BPI/RPi pinout: 14 free GPIOs, 22 former measurement signals, four grounds. Internal rails/VREF are sense only; no loads, shunts or external voltage. GPIO requires BSP pinmux configuration."/>
+      <property name="Sheetname" value="BPI-F2S compatible 40-pin expansion"/>
+      <property name="Sheetfile" value="gpio_header.kicad_sch"/>
+      <sheetpath names="/BPI-F2S compatible 40-pin expansion/" tstamps="/2500a897-6e15-56ed-8009-a7d0d208e1db/"/>
+      <tstamps>f31b1714-addf-59f6-a4ff-789d4efae05d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -8057,6 +7549,57 @@
         <pin num="SH" name="SH" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="SP7021" part="J10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">GPIO + RAIL SENSE 2x20</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="13" name="13" type="passive"/>
+        <pin num="14" name="14" type="passive"/>
+        <pin num="15" name="15" type="passive"/>
+        <pin num="16" name="16" type="passive"/>
+        <pin num="17" name="17" type="passive"/>
+        <pin num="18" name="18" type="passive"/>
+        <pin num="19" name="19" type="passive"/>
+        <pin num="20" name="20" type="passive"/>
+        <pin num="21" name="21" type="passive"/>
+        <pin num="22" name="22" type="passive"/>
+        <pin num="23" name="23" type="passive"/>
+        <pin num="24" name="24" type="passive"/>
+        <pin num="25" name="25" type="passive"/>
+        <pin num="26" name="26" type="passive"/>
+        <pin num="27" name="27" type="passive"/>
+        <pin num="28" name="28" type="passive"/>
+        <pin num="29" name="29" type="passive"/>
+        <pin num="30" name="30" type="passive"/>
+        <pin num="31" name="31" type="passive"/>
+        <pin num="32" name="32" type="passive"/>
+        <pin num="33" name="33" type="passive"/>
+        <pin num="34" name="34" type="passive"/>
+        <pin num="35" name="35" type="passive"/>
+        <pin num="36" name="36" type="passive"/>
+        <pin num="37" name="37" type="passive"/>
+        <pin num="38" name="38" type="passive"/>
+        <pin num="39" name="39" type="passive"/>
+        <pin num="40" name="40" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="SP7021" part="J2">
       <fields>
         <field name="Reference">J</field>
@@ -9271,186 +8814,6 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="SP7021" part="TP1">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">5V</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP10">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">HDMI_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP11">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">MIPI_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP12">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">PLL_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP13">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">DDR_PHY_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP14">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">DDR_K_1V5</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP15">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">DDR_PHY_1V5</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP16">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">DDR_PLL_3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP17">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">PLL_3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP18">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">USB_3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP19">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">AO_3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP2">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP20">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">PWR_EN</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP21">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">RESET_N</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP22">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">DDR_VREF</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="SP7021" part="TP23">
       <fields>
         <field name="Reference">TP</field>
@@ -9467,90 +8830,6 @@
       <fields>
         <field name="Reference">TP</field>
         <field name="Value">GND</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP3">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP4">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">IO_3V3</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP5">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">CORE_0V9</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP6">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">PERIPH_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP7">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">A_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP8">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">STH_1V25</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="SP7021" part="TP9">
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">EST_1V25</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -10258,49 +9537,105 @@
       <node ref="J9" pin="40" pinfunction="P4_7_40" pintype="passive"/>
       <node ref="U1" pin="44" pinfunction="GPIO_P4_07_44" pintype="bidirectional"/>
     </net>
-    <net code="34" name="/BST_U2" class="Default">
+    <net code="34" name="/BPI-F2S compatible 40-pin expansion/P5_0" class="Default">
+      <node ref="J10" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="GPIO_P5_00_47" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/BPI-F2S compatible 40-pin expansion/P5_1" class="Default">
+      <node ref="J10" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="GPIO_P5_01_48" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/BPI-F2S compatible 40-pin expansion/P5_2" class="Default">
+      <node ref="J10" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="U1" pin="49" pinfunction="GPIO_P5_02_49" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/BPI-F2S compatible 40-pin expansion/P5_3" class="Default">
+      <node ref="J10" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="U1" pin="50" pinfunction="GPIO_P5_03_50" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="/BPI-F2S compatible 40-pin expansion/P5_4" class="Default">
+      <node ref="J10" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="U1" pin="51" pinfunction="GPIO_P5_04_51" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/BPI-F2S compatible 40-pin expansion/P5_5" class="Default">
+      <node ref="J10" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="U1" pin="52" pinfunction="GPIO_P5_05_52" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="/BPI-F2S compatible 40-pin expansion/P5_6" class="Default">
+      <node ref="J10" pin="10" pinfunction="10_10" pintype="passive"/>
+      <node ref="U1" pin="53" pinfunction="GPIO_P5_06_53" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="/BPI-F2S compatible 40-pin expansion/P5_7" class="Default">
+      <node ref="J10" pin="11" pinfunction="11_11" pintype="passive"/>
+      <node ref="U1" pin="54" pinfunction="GPIO_P5_07_54" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="/BPI-F2S compatible 40-pin expansion/P6_0" class="Default">
+      <node ref="J10" pin="12" pinfunction="12_12" pintype="passive"/>
+      <node ref="U1" pin="62" pinfunction="GPIO_P6_00_62" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/BPI-F2S compatible 40-pin expansion/P6_1" class="Default">
+      <node ref="J10" pin="13" pinfunction="13_13" pintype="passive"/>
+      <node ref="U1" pin="63" pinfunction="GPIO_P6_01_63" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="/BPI-F2S compatible 40-pin expansion/P6_2" class="Default">
+      <node ref="J10" pin="14" pinfunction="14_14" pintype="passive"/>
+      <node ref="U1" pin="64" pinfunction="GPIO_P6_02_64" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/BPI-F2S compatible 40-pin expansion/P6_3" class="Default">
+      <node ref="J10" pin="15" pinfunction="15_15" pintype="passive"/>
+      <node ref="U1" pin="65" pinfunction="GPIO_P6_03_65" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/BPI-F2S compatible 40-pin expansion/P6_4" class="Default">
+      <node ref="J10" pin="17" pinfunction="17_17" pintype="passive"/>
+      <node ref="U1" pin="66" pinfunction="GPIO_P6_04_66" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="/BPI-F2S compatible 40-pin expansion/P6_5" class="Default">
+      <node ref="J10" pin="18" pinfunction="18_18" pintype="passive"/>
+      <node ref="U1" pin="67" pinfunction="GPIO_P6_05_67" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="/BST_U2" class="Default">
       <node ref="C3" pin="1" pintype="passive"/>
       <node ref="U2" pin="6" pinfunction="BST_6" pintype="passive"/>
     </net>
-    <net code="35" name="/BST_U3" class="Default">
+    <net code="49" name="/BST_U3" class="Default">
       <node ref="C8" pin="1" pintype="passive"/>
       <node ref="U3" pin="6" pinfunction="BST_6" pintype="passive"/>
     </net>
-    <net code="36" name="/CH347F USB debug and UART0/BR_RESET_N" class="Default">
+    <net code="50" name="/CH347F USB debug and UART0/BR_RESET_N" class="Default">
       <node ref="R46" pin="2" pintype="passive"/>
       <node ref="U17" pin="3" pinfunction="RST_N_3" pintype="input"/>
     </net>
-    <net code="37" name="/CH347F USB debug and UART0/BR_TCK" class="Default">
+    <net code="51" name="/CH347F USB debug and UART0/BR_TCK" class="Default">
       <node ref="R44" pin="1" pintype="passive"/>
       <node ref="U17" pin="23" pinfunction="TCK_SWCLK_23" pintype="output"/>
     </net>
-    <net code="38" name="/CH347F USB debug and UART0/BR_TMS" class="Default">
+    <net code="52" name="/CH347F USB debug and UART0/BR_TMS" class="Default">
       <node ref="R45" pin="1" pintype="passive"/>
       <node ref="U17" pin="26" pinfunction="TMS_SWDIO_26" pintype="bidirectional"/>
     </net>
-    <net code="39" name="/CH347F USB debug and UART0/BR_XI" class="Default">
+    <net code="53" name="/CH347F USB debug and UART0/BR_XI" class="Default">
       <node ref="C99" pin="1" pintype="passive"/>
       <node ref="U17" pin="1" pinfunction="XI_1" pintype="input"/>
       <node ref="Y3" pin="1" pintype="passive"/>
     </net>
-    <net code="40" name="/CH347F USB debug and UART0/BR_XO" class="Default">
+    <net code="54" name="/CH347F USB debug and UART0/BR_XO" class="Default">
       <node ref="C100" pin="1" pintype="passive"/>
       <node ref="U17" pin="2" pinfunction="XO_2" pintype="output"/>
       <node ref="Y3" pin="3" pintype="passive"/>
     </net>
-    <net code="41" name="/CH347F USB debug and UART0/DEBUG_DM" class="Default">
+    <net code="55" name="/CH347F USB debug and UART0/DEBUG_DM" class="Default">
       <node ref="J3" pin="A7" pinfunction="A7_A7" pintype="passive"/>
       <node ref="J3" pin="B7" pinfunction="B7_B7" pintype="passive"/>
       <node ref="U15" pin="2" pinfunction="IO1_2" pintype="passive"/>
       <node ref="U17" pin="27" pinfunction="UD_N_27" pintype="bidirectional"/>
     </net>
-    <net code="42" name="/CH347F USB debug and UART0/DEBUG_DP" class="Default">
+    <net code="56" name="/CH347F USB debug and UART0/DEBUG_DP" class="Default">
       <node ref="J3" pin="A6" pinfunction="A6_A6" pintype="passive"/>
       <node ref="J3" pin="B6" pinfunction="B6_B6" pintype="passive"/>
       <node ref="U15" pin="3" pinfunction="IO2_3" pintype="passive"/>
       <node ref="U17" pin="28" pinfunction="UD_P_28" pintype="bidirectional"/>
     </net>
-    <net code="43" name="/CH347F USB debug and UART0/DEBUG_VBUS" class="Default">
+    <net code="57" name="/CH347F USB debug and UART0/DEBUG_VBUS" class="Default">
       <node ref="C96" pin="1" pintype="passive"/>
       <node ref="J3" pin="A4" pinfunction="A4_A4" pintype="passive"/>
       <node ref="J3" pin="A9" pinfunction="A9_A9" pintype="passive"/>
@@ -10310,397 +9645,276 @@
       <node ref="U16" pin="1" pinfunction="IN_1" pintype="power_in"/>
       <node ref="U16" pin="3" pinfunction="EN_3" pintype="input"/>
     </net>
-    <net code="44" name="/CH347F USB debug and UART0/J3_CC1" class="Default">
+    <net code="58" name="/CH347F USB debug and UART0/J3_CC1" class="Default">
       <node ref="J3" pin="A5" pinfunction="A5_A5" pintype="passive"/>
       <node ref="R42" pin="1" pintype="passive"/>
     </net>
-    <net code="45" name="/CH347F USB debug and UART0/J3_CC2" class="Default">
+    <net code="59" name="/CH347F USB debug and UART0/J3_CC2" class="Default">
       <node ref="J3" pin="B5" pinfunction="B5_B5" pintype="passive"/>
       <node ref="R43" pin="1" pintype="passive"/>
     </net>
-    <net code="46" name="/CORE_FB" class="Default">
+    <net code="60" name="/CORE_FB" class="Default">
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="U1" pin="58" pinfunction="DCDC09_FB_58" pintype="input"/>
     </net>
-    <net code="47" name="/Clock, reset, straps and DDR references/BOOT_MX3" class="Default">
+    <net code="61" name="/Clock, reset, straps and DDR references/BOOT_MX3" class="Default">
       <node ref="R13" pin="2" pintype="passive"/>
       <node ref="U1" pin="116" pinfunction="BOOT_MX3_/_IV_MX[3]_116" pintype="bidirectional"/>
     </net>
-    <net code="48" name="/Clock, reset, straps and DDR references/BOOT_MX4" class="Default">
+    <net code="62" name="/Clock, reset, straps and DDR references/BOOT_MX4" class="Default">
       <node ref="R14" pin="2" pintype="passive"/>
       <node ref="U1" pin="117" pinfunction="BOOT_MX4_/_IV_MX[4]_117" pintype="bidirectional"/>
     </net>
-    <net code="49" name="/Clock, reset, straps and DDR references/BOOT_MX5" class="Default">
+    <net code="63" name="/Clock, reset, straps and DDR references/BOOT_MX5" class="Default">
       <node ref="R15" pin="1" pintype="passive"/>
       <node ref="U1" pin="118" pinfunction="BOOT_MX5_/_IV_MX[5]_118" pintype="bidirectional"/>
     </net>
-    <net code="50" name="/Clock, reset, straps and DDR references/BOOT_MX6_SEL" class="Default">
+    <net code="64" name="/Clock, reset, straps and DDR references/BOOT_MX6_SEL" class="Default">
       <node ref="R18" pin="2" pintype="passive"/>
       <node ref="SW2" pin="1" pintype="passive"/>
     </net>
-    <net code="51" name="/Clock, reset, straps and DDR references/DDR_VREF" class="Default">
-      <node ref="C80" pin="2" pintype="passive"/>
-      <node ref="C81" pin="1" pintype="passive"/>
-      <node ref="R8" pin="2" pintype="passive"/>
-      <node ref="R9" pin="1" pintype="passive"/>
-      <node ref="TP22" pin="1" pintype="passive"/>
-      <node ref="U1" pin="164" pinfunction="DDR3-PHY-VREF_164" pintype="input"/>
-    </net>
-    <net code="52" name="/Clock, reset, straps and DDR references/DDR_ZQ" class="Default">
+    <net code="65" name="/Clock, reset, straps and DDR references/DDR_ZQ" class="Default">
       <node ref="R10" pin="1" pintype="passive"/>
       <node ref="U1" pin="165" pinfunction="DDR3-PHY-PZQ_165" pintype="passive"/>
     </net>
-    <net code="53" name="/Clock, reset, straps and DDR references/OTP_GND" class="Default">
+    <net code="66" name="/Clock, reset, straps and DDR references/OTP_GND" class="Default">
       <node ref="R5" pin="1" pintype="passive"/>
       <node ref="U1" pin="173" pinfunction="OTP_AVDDQ_173" pintype="input"/>
     </net>
-    <net code="54" name="/Clock, reset, straps and DDR references/PWR_EN" class="Default">
-      <node ref="R6" pin="2" pintype="passive"/>
-      <node ref="TP20" pin="1" pintype="passive"/>
-      <node ref="U1" pin="120" pinfunction="PWR_EN_120" pintype="output"/>
-    </net>
-    <net code="55" name="/Clock, reset, straps and DDR references/RTC_IN" class="Default">
+    <net code="67" name="/Clock, reset, straps and DDR references/RTC_IN" class="Default">
       <node ref="C76" pin="1" pintype="passive"/>
       <node ref="U1" pin="123" pinfunction="XTAL32K_IN_123" pintype="input"/>
       <node ref="Y2" pin="1" pintype="passive"/>
     </net>
-    <net code="56" name="/Clock, reset, straps and DDR references/RTC_OUT" class="Default">
+    <net code="68" name="/Clock, reset, straps and DDR references/RTC_OUT" class="Default">
       <node ref="C77" pin="1" pintype="passive"/>
       <node ref="U1" pin="124" pinfunction="XTAL32K_OUT_124" pintype="output"/>
       <node ref="Y2" pin="2" pintype="passive"/>
     </net>
-    <net code="57" name="/Clock, reset, straps and DDR references/RTC_VBAT" class="Default">
+    <net code="69" name="/Clock, reset, straps and DDR references/RTC_VBAT" class="Default">
       <node ref="C78" pin="1" pintype="passive"/>
       <node ref="U1" pin="122" pinfunction="RTC_VBAT_122" pintype="passive"/>
     </net>
-    <net code="58" name="/Clock, reset, straps and DDR references/WAKE_IN" class="Default">
+    <net code="70" name="/Clock, reset, straps and DDR references/WAKE_IN" class="Default">
       <node ref="R11" pin="2" pintype="passive"/>
       <node ref="U1" pin="115" pinfunction="WAKE_IN_/_WAKE_IN_115" pintype="input"/>
     </net>
-    <net code="59" name="/Clock, reset, straps and DDR references/XTAL_IN" class="Default">
+    <net code="71" name="/Clock, reset, straps and DDR references/XTAL_IN" class="Default">
       <node ref="C74" pin="1" pintype="passive"/>
       <node ref="R4" pin="1" pintype="passive"/>
       <node ref="U1" pin="110" pinfunction="XTAL_IN_110" pintype="input"/>
       <node ref="Y1" pin="1" pintype="passive"/>
     </net>
-    <net code="60" name="/Clock, reset, straps and DDR references/XTAL_OUT" class="Default">
+    <net code="72" name="/Clock, reset, straps and DDR references/XTAL_OUT" class="Default">
       <node ref="C75" pin="1" pintype="passive"/>
       <node ref="R4" pin="2" pintype="passive"/>
       <node ref="U1" pin="111" pinfunction="XTAL_OUT_111" pintype="output"/>
       <node ref="Y1" pin="3" pintype="passive"/>
     </net>
-    <net code="61" name="/DCDC09_VIN" class="Default">
+    <net code="73" name="/DCDC09_VIN" class="Default">
       <node ref="C13" pin="1" pintype="passive"/>
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="L3" pin="2" pintype="passive"/>
       <node ref="U1" pin="59" pinfunction="DCDC09_VI_VDD33_59" pintype="power_in"/>
     </net>
-    <net code="62" name="/DCDC12_DISABLED" class="Default">
+    <net code="74" name="/DCDC12_DISABLED" class="Default">
       <node ref="C25" pin="1" pintype="passive"/>
       <node ref="C26" pin="1" pintype="passive"/>
       <node ref="U1" pin="172" pinfunction="DCDC12_VI_VDD33_172" pintype="passive"/>
     </net>
-    <net code="63" name="/DCDC15_VIN" class="Default">
+    <net code="75" name="/DCDC15_VIN" class="Default">
       <node ref="C15" pin="1" pintype="passive"/>
       <node ref="C16" pin="1" pintype="passive"/>
       <node ref="L4" pin="2" pintype="passive"/>
       <node ref="U1" pin="167" pinfunction="DCDC15_VI_VDD33_167" pintype="power_in"/>
     </net>
-    <net code="64" name="/FB_1V25" class="Default">
+    <net code="76" name="/FB_1V25" class="Default">
       <node ref="R1" pin="2" pintype="passive"/>
       <node ref="R2" pin="1" pintype="passive"/>
       <node ref="U3" pin="1" pinfunction="FB_1" pintype="input"/>
     </net>
-    <net code="65" name="/HDMI output and protection/HDMI_5V" class="Default">
+    <net code="77" name="/HDMI output and protection/HDMI_5V" class="Default">
       <node ref="C95" pin="1" pintype="passive"/>
       <node ref="J8" pin="18" pinfunction="18_18" pintype="passive"/>
       <node ref="U14" pin="13" pinfunction="5V_OUT_13" pintype="passive"/>
     </net>
-    <net code="66" name="/HDMI output and protection/HDMI_CEC_EXT" class="Default">
+    <net code="78" name="/HDMI output and protection/HDMI_CEC_EXT" class="Default">
       <node ref="J8" pin="13" pinfunction="13_13" pintype="passive"/>
       <node ref="U14" pin="7" pinfunction="CEC_B_7" pintype="passive"/>
     </net>
-    <net code="67" name="/HDMI output and protection/HDMI_CN" class="Default">
+    <net code="79" name="/HDMI output and protection/HDMI_CN" class="Default">
       <node ref="J8" pin="12" pinfunction="12_12" pintype="passive"/>
       <node ref="U1" pin="134" pinfunction="HDMITX_CN_134" pintype="output"/>
       <node ref="U14" pin="15" pinfunction="CLK_N_15" pintype="passive"/>
     </net>
-    <net code="68" name="/HDMI output and protection/HDMI_CP" class="Default">
+    <net code="80" name="/HDMI output and protection/HDMI_CP" class="Default">
       <node ref="J8" pin="10" pinfunction="10_10" pintype="passive"/>
       <node ref="U1" pin="135" pinfunction="HDMITX_CP_135" pintype="output"/>
       <node ref="U14" pin="16" pinfunction="CLK_P_16" pintype="passive"/>
     </net>
-    <net code="69" name="/HDMI output and protection/HDMI_D0N" class="Default">
+    <net code="81" name="/HDMI output and protection/HDMI_D0N" class="Default">
       <node ref="J8" pin="9" pinfunction="9_9" pintype="passive"/>
       <node ref="U1" pin="137" pinfunction="HDMITX_DN0_137" pintype="output"/>
       <node ref="U14" pin="17" pinfunction="D0_N_17" pintype="passive"/>
     </net>
-    <net code="70" name="/HDMI output and protection/HDMI_D0P" class="Default">
+    <net code="82" name="/HDMI output and protection/HDMI_D0P" class="Default">
       <node ref="J8" pin="7" pinfunction="7_7" pintype="passive"/>
       <node ref="U1" pin="138" pinfunction="HDMITX_DP0_138" pintype="output"/>
       <node ref="U14" pin="18" pinfunction="D0_P_18" pintype="passive"/>
     </net>
-    <net code="71" name="/HDMI output and protection/HDMI_D1N" class="Default">
+    <net code="83" name="/HDMI output and protection/HDMI_D1N" class="Default">
       <node ref="J8" pin="6" pinfunction="6_6" pintype="passive"/>
       <node ref="U1" pin="139" pinfunction="HDMITX_DN1_139" pintype="output"/>
       <node ref="U14" pin="20" pinfunction="D1_N_20" pintype="passive"/>
     </net>
-    <net code="72" name="/HDMI output and protection/HDMI_D1P" class="Default">
+    <net code="84" name="/HDMI output and protection/HDMI_D1P" class="Default">
       <node ref="J8" pin="4" pinfunction="4_4" pintype="passive"/>
       <node ref="U1" pin="140" pinfunction="HDMITX_DP1_140" pintype="output"/>
       <node ref="U14" pin="21" pinfunction="D1_P_21" pintype="passive"/>
     </net>
-    <net code="73" name="/HDMI output and protection/HDMI_D2N" class="Default">
+    <net code="85" name="/HDMI output and protection/HDMI_D2N" class="Default">
       <node ref="J8" pin="3" pinfunction="3_3" pintype="passive"/>
       <node ref="U1" pin="141" pinfunction="HDMITX_DN2_141" pintype="output"/>
       <node ref="U14" pin="22" pinfunction="D2_N_22" pintype="passive"/>
     </net>
-    <net code="74" name="/HDMI output and protection/HDMI_D2P" class="Default">
+    <net code="86" name="/HDMI output and protection/HDMI_D2P" class="Default">
       <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="142" pinfunction="HDMITX_DP2_142" pintype="output"/>
       <node ref="U14" pin="23" pinfunction="D2_P_23" pintype="passive"/>
     </net>
-    <net code="75" name="/HDMI output and protection/HDMI_HPD" class="Default">
+    <net code="87" name="/HDMI output and protection/HDMI_HPD" class="Default">
       <node ref="U1" pin="74" pinfunction="GPIO_P7_04_74" pintype="input"/>
       <node ref="U14" pin="4" pinfunction="HPD_A_4" pintype="passive"/>
     </net>
-    <net code="76" name="/HDMI output and protection/HDMI_HPD_EXT" class="Default">
+    <net code="88" name="/HDMI output and protection/HDMI_HPD_EXT" class="Default">
       <node ref="J8" pin="19" pinfunction="19_19" pintype="passive"/>
       <node ref="U14" pin="10" pinfunction="HPD_B_10" pintype="passive"/>
     </net>
-    <net code="77" name="/HDMI output and protection/HDMI_SCL" class="Default">
+    <net code="89" name="/HDMI output and protection/HDMI_SCL" class="Default">
       <node ref="U1" pin="77" pinfunction="GPIO_P7_07_77" pintype="bidirectional"/>
       <node ref="U14" pin="2" pinfunction="SCL_A_2" pintype="passive"/>
     </net>
-    <net code="78" name="/HDMI output and protection/HDMI_SCL_EXT" class="Default">
+    <net code="90" name="/HDMI output and protection/HDMI_SCL_EXT" class="Default">
       <node ref="J8" pin="15" pinfunction="15_15" pintype="passive"/>
       <node ref="U14" pin="8" pinfunction="SCL_B_8" pintype="passive"/>
     </net>
-    <net code="79" name="/HDMI output and protection/HDMI_SDA" class="Default">
+    <net code="91" name="/HDMI output and protection/HDMI_SDA" class="Default">
       <node ref="U1" pin="76" pinfunction="GPIO_P7_06_76" pintype="bidirectional"/>
       <node ref="U14" pin="3" pinfunction="SDA_A_3" pintype="passive"/>
     </net>
-    <net code="80" name="/HDMI output and protection/HDMI_SDA_EXT" class="Default">
+    <net code="92" name="/HDMI output and protection/HDMI_SDA_EXT" class="Default">
       <node ref="J8" pin="16" pinfunction="16_16" pintype="passive"/>
       <node ref="U14" pin="9" pinfunction="SDA_B_9" pintype="passive"/>
     </net>
-    <net code="81" name="/SD boot, console isolation and A7 SWD/SD_CLK" class="Default">
+    <net code="93" name="/SD boot, console isolation and A7 SWD/SD_CLK" class="Default">
       <node ref="R19" pin="1" pintype="passive"/>
       <node ref="U1" pin="83" pinfunction="SD_CLK_/_GPIO_P8_03_83" pintype="output"/>
     </net>
-    <net code="82" name="/SD boot, console isolation and A7 SWD/SD_CLK_CARD" class="Default">
+    <net code="94" name="/SD boot, console isolation and A7 SWD/SD_CLK_CARD" class="Default">
       <node ref="J2" pin="5" pinfunction="CLK_5" pintype="passive"/>
       <node ref="R19" pin="2" pintype="passive"/>
       <node ref="U11" pin="1" pinfunction="IO1_1" pintype="passive"/>
       <node ref="U11" pin="6" pinfunction="IO1_6" pintype="passive"/>
     </net>
-    <net code="83" name="/SD boot, console isolation and A7 SWD/SD_CMD" class="Default">
+    <net code="95" name="/SD boot, console isolation and A7 SWD/SD_CMD" class="Default">
       <node ref="J2" pin="3" pinfunction="CMD_3" pintype="passive"/>
       <node ref="R24" pin="2" pintype="passive"/>
       <node ref="U1" pin="84" pinfunction="SD_CMD_/_GPIO_P8_04_84" pintype="bidirectional"/>
       <node ref="U11" pin="3" pinfunction="IO2_3" pintype="passive"/>
       <node ref="U11" pin="4" pinfunction="IO2_4" pintype="passive"/>
     </net>
-    <net code="84" name="/SD boot, console isolation and A7 SWD/SD_D0" class="Default">
+    <net code="96" name="/SD boot, console isolation and A7 SWD/SD_D0" class="Default">
       <node ref="J2" pin="7" pinfunction="DAT0_7" pintype="passive"/>
       <node ref="R20" pin="2" pintype="passive"/>
       <node ref="U1" pin="82" pinfunction="SD_D0_/_GPIO_P8_02_82" pintype="bidirectional"/>
       <node ref="U9" pin="1" pinfunction="IO1_1" pintype="passive"/>
       <node ref="U9" pin="6" pinfunction="IO1_6" pintype="passive"/>
     </net>
-    <net code="85" name="/SD boot, console isolation and A7 SWD/SD_D1" class="Default">
+    <net code="97" name="/SD boot, console isolation and A7 SWD/SD_D1" class="Default">
       <node ref="J2" pin="8" pinfunction="DAT1_8" pintype="passive"/>
       <node ref="R21" pin="2" pintype="passive"/>
       <node ref="U1" pin="81" pinfunction="SD_D1_/_GPIO_P8_01_81" pintype="bidirectional"/>
       <node ref="U9" pin="3" pinfunction="IO2_3" pintype="passive"/>
       <node ref="U9" pin="4" pinfunction="IO2_4" pintype="passive"/>
     </net>
-    <net code="86" name="/SD boot, console isolation and A7 SWD/SD_D2" class="Default">
+    <net code="98" name="/SD boot, console isolation and A7 SWD/SD_D2" class="Default">
       <node ref="J2" pin="1" pinfunction="DAT2_1" pintype="passive"/>
       <node ref="R22" pin="2" pintype="passive"/>
       <node ref="U1" pin="86" pinfunction="SD_D2_/_GPIO_P8_06_86" pintype="bidirectional"/>
       <node ref="U10" pin="1" pinfunction="IO1_1" pintype="passive"/>
       <node ref="U10" pin="6" pinfunction="IO1_6" pintype="passive"/>
     </net>
-    <net code="87" name="/SD boot, console isolation and A7 SWD/SD_D3" class="Default">
+    <net code="99" name="/SD boot, console isolation and A7 SWD/SD_D3" class="Default">
       <node ref="J2" pin="2" pinfunction="DAT3_2" pintype="passive"/>
       <node ref="R23" pin="2" pintype="passive"/>
       <node ref="U1" pin="85" pinfunction="SD_D3_/_GPIO_P8_05_85" pintype="bidirectional"/>
       <node ref="U10" pin="3" pinfunction="IO2_3" pintype="passive"/>
       <node ref="U10" pin="4" pinfunction="IO2_4" pintype="passive"/>
     </net>
-    <net code="88" name="/SD boot, console isolation and A7 SWD/SD_SEN" class="Default">
+    <net code="100" name="/SD boot, console isolation and A7 SWD/SD_SEN" class="Default">
       <node ref="J2" pin="9" pinfunction="DETECT_9" pintype="passive"/>
       <node ref="R25" pin="2" pintype="passive"/>
       <node ref="U1" pin="87" pinfunction="SD_SEN_/_GPIO_P8_07_87" pintype="input"/>
     </net>
-    <net code="89" name="/SD boot, console isolation and A7 SWD/USB1_ID" class="Default">
+    <net code="101" name="/SD boot, console isolation and A7 SWD/USB1_ID" class="Default">
       <node ref="R29" pin="2" pintype="passive"/>
       <node ref="U1" pin="132" pinfunction="USB1_ID_132" pintype="input"/>
     </net>
-    <net code="90" name="/SD boot, console isolation and A7 SWD/USB_OC_N" class="Default">
+    <net code="102" name="/SD boot, console isolation and A7 SWD/USB_OC_N" class="Default">
       <node ref="R30" pin="2" pintype="passive"/>
       <node ref="U1" pin="174" pinfunction="USB_OC_N_/_GPIO_P0_00_174" pintype="input"/>
       <node ref="U7" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
     </net>
-    <net code="91" name="/SW_CORE" class="Default">
+    <net code="103" name="/SW_CORE" class="Default">
       <node ref="L5" pin="1" pintype="passive"/>
       <node ref="U1" pin="60" pinfunction="DCDC09_VO_60" pintype="power_out"/>
     </net>
-    <net code="92" name="/SW_DDR" class="Default">
+    <net code="104" name="/SW_DDR" class="Default">
       <node ref="L6" pin="1" pintype="passive"/>
       <node ref="U1" pin="168" pinfunction="DCDC15_VO_168" pintype="power_out"/>
     </net>
-    <net code="93" name="/SW_U2" class="Default">
+    <net code="105" name="/SW_U2" class="Default">
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="L1" pin="1" pintype="passive"/>
       <node ref="U2" pin="5" pinfunction="SW_5" pintype="power_out"/>
     </net>
-    <net code="94" name="/SW_U3" class="Default">
+    <net code="106" name="/SW_U3" class="Default">
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="L2" pin="1" pintype="passive"/>
       <node ref="U3" pin="5" pinfunction="SW_5" pintype="power_out"/>
     </net>
-    <net code="95" name="/SoC supply domains and decoupling/A_1V25" class="Default">
-      <node ref="C43" pin="1" pintype="passive"/>
-      <node ref="C44" pin="1" pintype="passive"/>
-      <node ref="C45" pin="1" pintype="passive"/>
-      <node ref="L10" pin="2" pintype="passive"/>
-      <node ref="TP7" pin="1" pintype="passive"/>
-      <node ref="U1" pin="35" pinfunction="VDD12_A_35" pintype="power_in"/>
-      <node ref="U1" pin="56" pinfunction="VDD12_A_56" pintype="power_in"/>
-    </net>
-    <net code="96" name="/SoC supply domains and decoupling/CORE_0V9" class="Default">
-      <node ref="C33" pin="1" pintype="passive"/>
-      <node ref="C34" pin="1" pintype="passive"/>
-      <node ref="C35" pin="1" pintype="passive"/>
-      <node ref="C36" pin="1" pintype="passive"/>
-      <node ref="L8" pin="2" pintype="passive"/>
-      <node ref="TP5" pin="1" pintype="passive"/>
-      <node ref="U1" pin="33" pinfunction="VDD09_A_33" pintype="power_in"/>
-      <node ref="U1" pin="36" pinfunction="VDD09_A_36" pintype="power_in"/>
-      <node ref="U1" pin="57" pinfunction="VDD09_A_57" pintype="power_in"/>
-    </net>
-    <net code="97" name="/SoC supply domains and decoupling/DDR_K_1V5" class="Default">
-      <node ref="C59" pin="1" pintype="passive"/>
-      <node ref="C60" pin="1" pintype="passive"/>
-      <node ref="C61" pin="1" pintype="passive"/>
-      <node ref="L17" pin="2" pintype="passive"/>
-      <node ref="TP14" pin="1" pintype="passive"/>
-      <node ref="U1" pin="157" pinfunction="DDR3-K-VDDQ_157" pintype="power_in"/>
-      <node ref="U1" pin="166" pinfunction="DDR3-K-VDDQ_166" pintype="power_in"/>
-    </net>
-    <net code="98" name="/SoC supply domains and decoupling/DDR_PHY_1V25" class="Default">
-      <node ref="C56" pin="1" pintype="passive"/>
-      <node ref="C57" pin="1" pintype="passive"/>
-      <node ref="C58" pin="1" pintype="passive"/>
-      <node ref="L16" pin="2" pintype="passive"/>
-      <node ref="TP13" pin="1" pintype="passive"/>
-      <node ref="U1" pin="159" pinfunction="DDR3-PHY-12Core_159" pintype="power_in"/>
-      <node ref="U1" pin="161" pinfunction="DDR3-PHY-1.2Core_161" pintype="power_in"/>
-    </net>
-    <net code="99" name="/SoC supply domains and decoupling/DDR_PLL_3V3" class="Default">
-      <node ref="C66" pin="1" pintype="passive"/>
-      <node ref="C67" pin="1" pintype="passive"/>
-      <node ref="L19" pin="2" pintype="passive"/>
-      <node ref="TP16" pin="1" pintype="passive"/>
-      <node ref="U1" pin="163" pinfunction="DDR3-PHY-3.3PLL_163" pintype="power_in"/>
-    </net>
-    <net code="100" name="/SoC supply domains and decoupling/EST_1V25" class="Default">
-      <node ref="C48" pin="1" pintype="passive"/>
-      <node ref="C49" pin="1" pintype="passive"/>
-      <node ref="L12" pin="2" pintype="passive"/>
-      <node ref="TP9" pin="1" pintype="passive"/>
-      <node ref="U1" pin="55" pinfunction="VDD12_EST_55" pintype="power_in"/>
-    </net>
-    <net code="101" name="/SoC supply domains and decoupling/HDMI_1V25" class="Default">
-      <node ref="C50" pin="1" pintype="passive"/>
-      <node ref="C51" pin="1" pintype="passive"/>
-      <node ref="L13" pin="2" pintype="passive"/>
-      <node ref="TP10" pin="1" pintype="passive"/>
-      <node ref="U1" pin="136" pinfunction="HDMITX_PLL_AVDD12_136" pintype="power_in"/>
-    </net>
-    <net code="102" name="/SoC supply domains and decoupling/MIPI_1V25" class="Default">
-      <node ref="C52" pin="1" pintype="passive"/>
-      <node ref="C53" pin="1" pintype="passive"/>
-      <node ref="L14" pin="2" pintype="passive"/>
-      <node ref="TP11" pin="1" pintype="passive"/>
-      <node ref="U1" pin="153" pinfunction="MIPIAVDD_153" pintype="power_in"/>
-    </net>
-    <net code="103" name="/SoC supply domains and decoupling/PERIPH_1V25" class="Default">
-      <node ref="C37" pin="1" pintype="passive"/>
-      <node ref="C38" pin="1" pintype="passive"/>
-      <node ref="C39" pin="1" pintype="passive"/>
-      <node ref="C40" pin="1" pintype="passive"/>
-      <node ref="C41" pin="1" pintype="passive"/>
-      <node ref="C42" pin="1" pintype="passive"/>
-      <node ref="L9" pin="2" pintype="passive"/>
-      <node ref="TP6" pin="1" pintype="passive"/>
-      <node ref="U1" pin="108" pinfunction="CVDD12_108" pintype="power_in"/>
-      <node ref="U1" pin="154" pinfunction="CVDD12_154" pintype="power_in"/>
-      <node ref="U1" pin="23" pinfunction="CVDD12_23" pintype="power_in"/>
-      <node ref="U1" pin="46" pinfunction="CVDD12_46" pintype="power_in"/>
-      <node ref="U1" pin="79" pinfunction="CVDD12_79" pintype="power_in"/>
-    </net>
-    <net code="104" name="/SoC supply domains and decoupling/PLL_1V25" class="Default">
-      <node ref="C54" pin="1" pintype="passive"/>
-      <node ref="C55" pin="1" pintype="passive"/>
-      <node ref="L15" pin="2" pintype="passive"/>
-      <node ref="TP12" pin="1" pintype="passive"/>
-      <node ref="U1" pin="156" pinfunction="PLL_CVDD12_156" pintype="power_in"/>
-    </net>
-    <net code="105" name="/SoC supply domains and decoupling/PLL_3V3" class="Default">
-      <node ref="C68" pin="1" pintype="passive"/>
-      <node ref="C69" pin="1" pintype="passive"/>
-      <node ref="L20" pin="2" pintype="passive"/>
-      <node ref="TP17" pin="1" pintype="passive"/>
-      <node ref="U1" pin="155" pinfunction="PLL_AVDD33_155" pintype="power_in"/>
-    </net>
-    <net code="106" name="/SoC supply domains and decoupling/STH_1V25" class="Default">
-      <node ref="C46" pin="1" pintype="passive"/>
-      <node ref="C47" pin="1" pintype="passive"/>
-      <node ref="L11" pin="2" pintype="passive"/>
-      <node ref="TP8" pin="1" pintype="passive"/>
-      <node ref="U1" pin="34" pinfunction="VDD12_STH_34" pintype="power_in"/>
-    </net>
-    <net code="107" name="/SoC supply domains and decoupling/USB_3V3" class="Default">
-      <node ref="C70" pin="1" pintype="passive"/>
-      <node ref="C71" pin="1" pintype="passive"/>
-      <node ref="L21" pin="2" pintype="passive"/>
-      <node ref="TP18" pin="1" pintype="passive"/>
-      <node ref="U1" pin="129" pinfunction="USB_VDD33_129" pintype="power_in"/>
-    </net>
-    <net code="108" name="/USB-C roles and isolated VBUS paths/BULK_COMMON" class="Default">
+    <net code="107" name="/USB-C roles and isolated VBUS paths/BULK_COMMON" class="Default">
       <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R35" pin="1" pintype="passive"/>
     </net>
-    <net code="109" name="/USB-C roles and isolated VBUS paths/BULK_GATE" class="Default">
+    <net code="108" name="/USB-C roles and isolated VBUS paths/BULK_GATE" class="Default">
       <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R35" pin="2" pintype="passive"/>
     </net>
-    <net code="110" name="/USB-C roles and isolated VBUS paths/J4_CC1" class="Default">
+    <net code="109" name="/USB-C roles and isolated VBUS paths/J4_CC1" class="Default">
       <node ref="J4" pin="A5" pinfunction="A5_A5" pintype="passive"/>
       <node ref="U12" pin="1" pinfunction="CC1_1" pintype="bidirectional"/>
     </net>
-    <net code="111" name="/USB-C roles and isolated VBUS paths/J4_CC2" class="Default">
+    <net code="110" name="/USB-C roles and isolated VBUS paths/J4_CC2" class="Default">
       <node ref="J4" pin="B5" pinfunction="B5_B5" pintype="passive"/>
       <node ref="U12" pin="2" pinfunction="CC2_2" pintype="bidirectional"/>
     </net>
-    <net code="112" name="/USB-C roles and isolated VBUS paths/USB_SOURCE_EN" class="Default">
+    <net code="111" name="/USB-C roles and isolated VBUS paths/USB_SOURCE_EN" class="Default">
       <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R36" pin="1" pintype="passive"/>
       <node ref="U13" pin="4" pinfunction="Y_4" pintype="output"/>
     </net>
-    <net code="113" name="/USB-C roles and isolated VBUS paths/USB_VBUS_DET" class="Default">
+    <net code="112" name="/USB-C roles and isolated VBUS paths/USB_VBUS_DET" class="Default">
       <node ref="R31" pin="2" pintype="passive"/>
       <node ref="U12" pin="4" pinfunction="VBUS_DET_4" pintype="input"/>
     </net>
-    <net code="114" name="1V25" class="Default">
+    <net code="113" name="1V25" class="Default">
       <node ref="C10" pin="1" pintype="passive"/>
       <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J10" pin="21" pinfunction="21_21" pintype="passive"/>
       <node ref="L10" pin="1" pintype="passive"/>
       <node ref="L11" pin="1" pintype="passive"/>
       <node ref="L12" pin="1" pintype="passive"/>
@@ -10711,9 +9925,8 @@
       <node ref="L2" pin="2" pintype="passive"/>
       <node ref="L9" pin="1" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
-      <node ref="TP3" pin="1" pintype="passive"/>
     </net>
-    <net code="115" name="3V3" class="Default">
+    <net code="114" name="3V3" class="Default">
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="C82" pin="1" pintype="passive"/>
@@ -10721,6 +9934,7 @@
       <node ref="C91" pin="1" pintype="passive"/>
       <node ref="C92" pin="1" pintype="passive"/>
       <node ref="C93" pin="1" pintype="passive"/>
+      <node ref="J10" pin="19" pinfunction="19_19" pintype="passive"/>
       <node ref="J2" pin="4" pinfunction="VDD_4" pintype="passive"/>
       <node ref="L1" pin="2" pintype="passive"/>
       <node ref="L19" pin="1" pintype="passive"/>
@@ -10739,7 +9953,6 @@
       <node ref="R29" pin="1" pintype="passive"/>
       <node ref="R30" pin="1" pintype="passive"/>
       <node ref="R32" pin="1" pintype="passive"/>
-      <node ref="TP2" pin="1" pintype="passive"/>
       <node ref="U10" pin="5" pinfunction="VDD_5" pintype="passive"/>
       <node ref="U11" pin="5" pinfunction="VDD_5" pintype="passive"/>
       <node ref="U12" pin="12" pinfunction="VDD_12" pintype="power_in"/>
@@ -10751,7 +9964,7 @@
       <node ref="U3" pin="2" pinfunction="EN_2" pintype="input"/>
       <node ref="U9" pin="5" pinfunction="VDD_5" pintype="passive"/>
     </net>
-    <net code="116" name="5V" class="Default">
+    <net code="115" name="5V" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="C11" pin="1" pintype="passive"/>
       <node ref="C12" pin="1" pintype="passive"/>
@@ -10761,28 +9974,29 @@
       <node ref="C88" pin="1" pintype="passive"/>
       <node ref="C94" pin="1" pintype="passive"/>
       <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="J9" pin="2" pinfunction="5V_2" pintype="passive"/>
       <node ref="J9" pin="4" pinfunction="5V_4" pintype="passive"/>
-      <node ref="TP1" pin="1" pintype="passive"/>
       <node ref="U14" pin="11" pinfunction="VCC5V_11" pintype="power_in"/>
       <node ref="U2" pin="2" pinfunction="EN_2" pintype="input"/>
       <node ref="U2" pin="3" pinfunction="VIN_3" pintype="power_in"/>
       <node ref="U3" pin="3" pinfunction="VIN_3" pintype="power_in"/>
       <node ref="U7" pin="1" pinfunction="IN_1" pintype="power_in"/>
     </net>
-    <net code="117" name="ADAPTER_RX" class="Default">
+    <net code="116" name="ADAPTER_RX" class="Default">
       <node ref="U17" pin="22" pinfunction="RXD0_FT_22" pintype="input"/>
       <node ref="U5" pin="3" pinfunction="A2_3" pintype="passive"/>
     </net>
-    <net code="118" name="ADAPTER_TX" class="Default">
+    <net code="117" name="ADAPTER_TX" class="Default">
       <node ref="R27" pin="2" pintype="passive"/>
       <node ref="U17" pin="19" pinfunction="TXD0_19" pintype="output"/>
       <node ref="U5" pin="2" pinfunction="A1_2" pintype="passive"/>
     </net>
-    <net code="119" name="AO_3V3" class="Default">
+    <net code="118" name="AO_3V3" class="Default">
       <node ref="C72" pin="1" pintype="passive"/>
       <node ref="C73" pin="1" pintype="passive"/>
       <node ref="C79" pin="1" pintype="passive"/>
+      <node ref="J10" pin="36" pinfunction="36_36" pintype="passive"/>
       <node ref="L22" pin="2" pintype="passive"/>
       <node ref="R11" pin="1" pintype="passive"/>
       <node ref="R12" pin="1" pintype="passive"/>
@@ -10791,9 +10005,17 @@
       <node ref="R18" pin="1" pintype="passive"/>
       <node ref="R6" pin="1" pintype="passive"/>
       <node ref="R7" pin="1" pintype="passive"/>
-      <node ref="TP19" pin="1" pintype="passive"/>
       <node ref="U1" pin="121" pinfunction="AO33V_121" pintype="power_in"/>
       <node ref="U4" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="119" name="A_1V25" class="Default">
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C45" pin="1" pintype="passive"/>
+      <node ref="J10" pin="24" pinfunction="24_24" pintype="passive"/>
+      <node ref="L10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="VDD12_A_35" pintype="power_in"/>
+      <node ref="U1" pin="56" pinfunction="VDD12_A_56" pintype="power_in"/>
     </net>
     <net code="120" name="BOOT_MX2" class="Default">
       <node ref="J5" pin="5" pinfunction="TDI_/_MX2_5" pintype="passive"/>
@@ -10819,7 +10041,18 @@
       <node ref="R45" pin="2" pintype="passive"/>
       <node ref="U5" pin="5" pinfunction="A4_5" pintype="passive"/>
     </net>
-    <net code="125" name="CORE_RAW" class="Default">
+    <net code="125" name="CORE_0V9" class="Default">
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="J10" pin="22" pinfunction="22_22" pintype="passive"/>
+      <node ref="L8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="VDD09_A_33" pintype="power_in"/>
+      <node ref="U1" pin="36" pinfunction="VDD09_A_36" pintype="power_in"/>
+      <node ref="U1" pin="57" pinfunction="VDD09_A_57" pintype="power_in"/>
+    </net>
+    <net code="126" name="CORE_RAW" class="Default">
       <node ref="C17" pin="1" pintype="passive"/>
       <node ref="C18" pin="1" pintype="passive"/>
       <node ref="C19" pin="1" pintype="passive"/>
@@ -10828,20 +10061,45 @@
       <node ref="L8" pin="1" pintype="passive"/>
       <node ref="R3" pin="1" pintype="passive"/>
     </net>
-    <net code="126" name="DDR_PHY_1V5" class="Default">
+    <net code="127" name="DDR_K_1V5" class="Default">
+      <node ref="C59" pin="1" pintype="passive"/>
+      <node ref="C60" pin="1" pintype="passive"/>
+      <node ref="C61" pin="1" pintype="passive"/>
+      <node ref="J10" pin="31" pinfunction="31_31" pintype="passive"/>
+      <node ref="L17" pin="2" pintype="passive"/>
+      <node ref="U1" pin="157" pinfunction="DDR3-K-VDDQ_157" pintype="power_in"/>
+      <node ref="U1" pin="166" pinfunction="DDR3-K-VDDQ_166" pintype="power_in"/>
+    </net>
+    <net code="128" name="DDR_PHY_1V5" class="Default">
       <node ref="C62" pin="1" pintype="passive"/>
       <node ref="C63" pin="1" pintype="passive"/>
       <node ref="C64" pin="1" pintype="passive"/>
       <node ref="C65" pin="1" pintype="passive"/>
       <node ref="C80" pin="1" pintype="passive"/>
+      <node ref="J10" pin="32" pinfunction="32_32" pintype="passive"/>
       <node ref="L18" pin="2" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
-      <node ref="TP15" pin="1" pintype="passive"/>
       <node ref="U1" pin="158" pinfunction="DDR3-PHY-VDDQ_158" pintype="power_in"/>
       <node ref="U1" pin="160" pinfunction="DDR3-PHY-VDDQ_160" pintype="power_in"/>
       <node ref="U1" pin="162" pinfunction="DDR3-PHY-VDDQ_162" pintype="power_in"/>
     </net>
-    <net code="127" name="DDR_RAW" class="Default">
+    <net code="129" name="DDR_PHY_1V25" class="Default">
+      <node ref="C56" pin="1" pintype="passive"/>
+      <node ref="C57" pin="1" pintype="passive"/>
+      <node ref="C58" pin="1" pintype="passive"/>
+      <node ref="J10" pin="30" pinfunction="30_30" pintype="passive"/>
+      <node ref="L16" pin="2" pintype="passive"/>
+      <node ref="U1" pin="159" pinfunction="DDR3-PHY-12Core_159" pintype="power_in"/>
+      <node ref="U1" pin="161" pinfunction="DDR3-PHY-1.2Core_161" pintype="power_in"/>
+    </net>
+    <net code="130" name="DDR_PLL_3V3" class="Default">
+      <node ref="C66" pin="1" pintype="passive"/>
+      <node ref="C67" pin="1" pintype="passive"/>
+      <node ref="J10" pin="33" pinfunction="33_33" pintype="passive"/>
+      <node ref="L19" pin="2" pintype="passive"/>
+      <node ref="U1" pin="163" pinfunction="DDR3-PHY-3.3PLL_163" pintype="power_in"/>
+    </net>
+    <net code="131" name="DDR_RAW" class="Default">
       <node ref="C21" pin="1" pintype="passive"/>
       <node ref="C22" pin="1" pintype="passive"/>
       <node ref="C23" pin="1" pintype="passive"/>
@@ -10850,7 +10108,22 @@
       <node ref="L18" pin="1" pintype="passive"/>
       <node ref="L6" pin="2" pintype="passive"/>
     </net>
-    <net code="128" name="GND" class="Default">
+    <net code="132" name="DDR_VREF" class="Default">
+      <node ref="C80" pin="2" pintype="passive"/>
+      <node ref="C81" pin="1" pintype="passive"/>
+      <node ref="J10" pin="39" pinfunction="39_39" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="164" pinfunction="DDR3-PHY-VREF_164" pintype="input"/>
+    </net>
+    <net code="133" name="EST_1V25" class="Default">
+      <node ref="C48" pin="1" pintype="passive"/>
+      <node ref="C49" pin="1" pintype="passive"/>
+      <node ref="J10" pin="26" pinfunction="26_26" pintype="passive"/>
+      <node ref="L12" pin="2" pintype="passive"/>
+      <node ref="U1" pin="55" pinfunction="VDD12_EST_55" pintype="power_in"/>
+    </net>
+    <net code="134" name="GND" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C10" pin="2" pintype="passive"/>
       <node ref="C100" pin="2" pintype="passive"/>
@@ -10952,6 +10225,10 @@
       <node ref="J1" pin="B1" pinfunction="B1_B1" pintype="passive"/>
       <node ref="J1" pin="B12" pinfunction="B12_B12" pintype="passive"/>
       <node ref="J1" pin="SH" pinfunction="SH_SH" pintype="passive"/>
+      <node ref="J10" pin="16" pinfunction="16_16" pintype="passive"/>
+      <node ref="J10" pin="20" pinfunction="20_20" pintype="passive"/>
+      <node ref="J10" pin="40" pinfunction="40_40" pintype="passive"/>
+      <node ref="J10" pin="6" pinfunction="6_6" pintype="passive"/>
       <node ref="J2" pin="10" pinfunction="DETECT_GND_10" pintype="passive"/>
       <node ref="J2" pin="6" pinfunction="VSS_6" pintype="passive"/>
       <node ref="J2" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
@@ -11035,13 +10312,21 @@
       <node ref="Y3" pin="2" pintype="passive"/>
       <node ref="Y3" pin="4" pintype="passive"/>
     </net>
-    <net code="129" name="IO_3V3" class="Default">
+    <net code="135" name="HDMI_1V25" class="Default">
+      <node ref="C50" pin="1" pintype="passive"/>
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="J10" pin="27" pinfunction="27_27" pintype="passive"/>
+      <node ref="L13" pin="2" pintype="passive"/>
+      <node ref="U1" pin="136" pinfunction="HDMITX_PLL_AVDD12_136" pintype="power_in"/>
+    </net>
+    <net code="136" name="IO_3V3" class="Default">
       <node ref="C27" pin="1" pintype="passive"/>
       <node ref="C28" pin="1" pintype="passive"/>
       <node ref="C29" pin="1" pintype="passive"/>
       <node ref="C30" pin="1" pintype="passive"/>
       <node ref="C31" pin="1" pintype="passive"/>
       <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="J5" pin="1" pinfunction="VTREF_ONLY_1" pintype="passive"/>
       <node ref="J7" pin="1" pinfunction="VTREF_ONLY_1" pintype="passive"/>
       <node ref="J9" pin="1" pinfunction="IO_3V3_1" pintype="passive"/>
@@ -11051,46 +10336,93 @@
       <node ref="R40" pin="1" pintype="passive"/>
       <node ref="R41" pin="1" pintype="passive"/>
       <node ref="R51" pin="1" pintype="passive"/>
-      <node ref="TP4" pin="1" pintype="passive"/>
       <node ref="U1" pin="109" pinfunction="VDD33_4_109" pintype="power_in"/>
       <node ref="U1" pin="24" pinfunction="VDD33_1_24" pintype="power_in"/>
       <node ref="U1" pin="4" pinfunction="VDD33_0_4" pintype="power_in"/>
       <node ref="U1" pin="45" pinfunction="VDD33_2_45" pintype="power_in"/>
       <node ref="U1" pin="78" pinfunction="VDD33_3_78" pintype="power_in"/>
     </net>
-    <net code="130" name="J1_CC1" class="Default">
+    <net code="137" name="J1_CC1" class="Default">
       <node ref="J1" pin="A5" pinfunction="A5_A5" pintype="passive"/>
       <node ref="R38" pin="1" pintype="passive"/>
     </net>
-    <net code="131" name="J1_CC2" class="Default">
+    <net code="138" name="J1_CC2" class="Default">
       <node ref="J1" pin="B5" pinfunction="B5_B5" pintype="passive"/>
       <node ref="R39" pin="1" pintype="passive"/>
     </net>
-    <net code="132" name="RESET_N" class="Default">
+    <net code="139" name="MIPI_1V25" class="Default">
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="J10" pin="28" pinfunction="28_28" pintype="passive"/>
+      <node ref="L14" pin="2" pintype="passive"/>
+      <node ref="U1" pin="153" pinfunction="MIPIAVDD_153" pintype="power_in"/>
+    </net>
+    <net code="140" name="PERIPH_1V25" class="Default">
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="C39" pin="1" pintype="passive"/>
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="J10" pin="23" pinfunction="23_23" pintype="passive"/>
+      <node ref="L9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="108" pinfunction="CVDD12_108" pintype="power_in"/>
+      <node ref="U1" pin="154" pinfunction="CVDD12_154" pintype="power_in"/>
+      <node ref="U1" pin="23" pinfunction="CVDD12_23" pintype="power_in"/>
+      <node ref="U1" pin="46" pinfunction="CVDD12_46" pintype="power_in"/>
+      <node ref="U1" pin="79" pinfunction="CVDD12_79" pintype="power_in"/>
+    </net>
+    <net code="141" name="PLL_1V25" class="Default">
+      <node ref="C54" pin="1" pintype="passive"/>
+      <node ref="C55" pin="1" pintype="passive"/>
+      <node ref="J10" pin="29" pinfunction="29_29" pintype="passive"/>
+      <node ref="L15" pin="2" pintype="passive"/>
+      <node ref="U1" pin="156" pinfunction="PLL_CVDD12_156" pintype="power_in"/>
+    </net>
+    <net code="142" name="PLL_3V3" class="Default">
+      <node ref="C68" pin="1" pintype="passive"/>
+      <node ref="C69" pin="1" pintype="passive"/>
+      <node ref="J10" pin="34" pinfunction="34_34" pintype="passive"/>
+      <node ref="L20" pin="2" pintype="passive"/>
+      <node ref="U1" pin="155" pinfunction="PLL_AVDD33_155" pintype="power_in"/>
+    </net>
+    <net code="143" name="PWR_EN" class="Default">
+      <node ref="J10" pin="37" pinfunction="37_37" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="120" pinfunction="PWR_EN_120" pintype="output"/>
+    </net>
+    <net code="144" name="RESET_N" class="Default">
+      <node ref="J10" pin="38" pinfunction="38_38" pintype="passive"/>
       <node ref="J5" pin="8" pinfunction="SYS_RESET_N_8" pintype="passive"/>
       <node ref="J7" pin="5" pinfunction="RESET_N_5" pintype="passive"/>
       <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R48" pin="1" pintype="passive"/>
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="SW1" pin="1" pintype="passive"/>
-      <node ref="TP21" pin="1" pintype="passive"/>
       <node ref="U1" pin="119" pinfunction="RESET_119" pintype="input"/>
       <node ref="U4" pin="2" pinfunction="RESET_N_2" pintype="open_collector"/>
       <node ref="U6" pin="4" pinfunction="Y_4" pintype="open_collector"/>
     </net>
-    <net code="133" name="SWCLK" class="Default">
+    <net code="145" name="STH_1V25" class="Default">
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="C47" pin="1" pintype="passive"/>
+      <node ref="J10" pin="25" pinfunction="25_25" pintype="passive"/>
+      <node ref="L11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="VDD12_STH_34" pintype="power_in"/>
+    </net>
+    <net code="146" name="SWCLK" class="Default">
       <node ref="J7" pin="2" pinfunction="SWCLK_2" pintype="passive"/>
       <node ref="R50" pin="1" pintype="passive"/>
       <node ref="U1" pin="102" pinfunction="SWD_CLK_102" pintype="input"/>
       <node ref="U5" pin="16" pinfunction="B3_16" pintype="passive"/>
     </net>
-    <net code="134" name="SWDIO" class="Default">
+    <net code="147" name="SWDIO" class="Default">
       <node ref="J7" pin="4" pinfunction="SWDIO_4" pintype="passive"/>
       <node ref="R51" pin="2" pintype="passive"/>
       <node ref="U1" pin="103" pinfunction="SWD_DAT_103" pintype="bidirectional"/>
       <node ref="U5" pin="15" pinfunction="B4_15" pintype="passive"/>
     </net>
-    <net code="135" name="UART_ADAPTER_3V3" class="Default">
+    <net code="148" name="UART_ADAPTER_3V3" class="Default">
       <node ref="C101" pin="1" pintype="passive"/>
       <node ref="C84" pin="1" pintype="passive"/>
       <node ref="C86" pin="1" pintype="passive"/>
@@ -11107,44 +10439,51 @@
       <node ref="U5" pin="20" pinfunction="VCC_20" pintype="power_in"/>
       <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
     </net>
-    <net code="136" name="UART_RX" class="Default">
+    <net code="149" name="UART_RX" class="Default">
       <node ref="R28" pin="2" pintype="passive"/>
       <node ref="U1" pin="99" pinfunction="UA0_RX_99" pintype="input"/>
       <node ref="U5" pin="18" pinfunction="B1_18" pintype="passive"/>
     </net>
-    <net code="137" name="UART_TX" class="Default">
+    <net code="150" name="UART_TX" class="Default">
       <node ref="U1" pin="98" pinfunction="UA0_TX_98" pintype="output"/>
       <node ref="U5" pin="17" pinfunction="B2_17" pintype="passive"/>
     </net>
-    <net code="138" name="USB_DM" class="Default">
+    <net code="151" name="USB_3V3" class="Default">
+      <node ref="C70" pin="1" pintype="passive"/>
+      <node ref="C71" pin="1" pintype="passive"/>
+      <node ref="J10" pin="35" pinfunction="35_35" pintype="passive"/>
+      <node ref="L21" pin="2" pintype="passive"/>
+      <node ref="U1" pin="129" pinfunction="USB_VDD33_129" pintype="power_in"/>
+    </net>
+    <net code="152" name="USB_DM" class="Default">
       <node ref="J4" pin="A7" pinfunction="A7_A7" pintype="passive"/>
       <node ref="J4" pin="B7" pinfunction="B7_B7" pintype="passive"/>
       <node ref="U1" pin="127" pinfunction="USB0_DM_127" pintype="bidirectional"/>
       <node ref="U8" pin="2" pinfunction="IO1_2" pintype="passive"/>
     </net>
-    <net code="139" name="USB_DP" class="Default">
+    <net code="153" name="USB_DP" class="Default">
       <node ref="J4" pin="A6" pinfunction="A6_A6" pintype="passive"/>
       <node ref="J4" pin="B6" pinfunction="B6_B6" pintype="passive"/>
       <node ref="U1" pin="128" pinfunction="USB0_DP_128" pintype="bidirectional"/>
       <node ref="U8" pin="3" pinfunction="IO2_3" pintype="passive"/>
     </net>
-    <net code="140" name="USB_HOST_BULK" class="Default">
+    <net code="154" name="USB_HOST_BULK" class="Default">
       <node ref="C89" pin="1" pintype="passive"/>
       <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R37" pin="1" pintype="passive"/>
     </net>
-    <net code="141" name="USB_ID" class="Default">
+    <net code="155" name="USB_ID" class="Default">
       <node ref="R32" pin="2" pintype="passive"/>
       <node ref="U1" pin="126" pinfunction="USB0_ID_126" pintype="input"/>
       <node ref="U12" pin="9" pinfunction="ID_N_9" pintype="open_collector"/>
       <node ref="U13" pin="2" pinfunction="A_2" pintype="input"/>
       <node ref="U7" pin="3" pinfunction="EN_N_3" pintype="input"/>
     </net>
-    <net code="142" name="USB_ILIM" class="Default">
+    <net code="156" name="USB_ILIM" class="Default">
       <node ref="R33" pin="1" pintype="passive"/>
       <node ref="U7" pin="5" pinfunction="ILIM_5" pintype="passive"/>
     </net>
-    <net code="143" name="USB_VBUS" class="Default">
+    <net code="157" name="USB_VBUS" class="Default">
       <node ref="C90" pin="1" pintype="passive"/>
       <node ref="J4" pin="A4" pinfunction="A4_A4" pintype="passive"/>
       <node ref="J4" pin="A9" pinfunction="A9_A9" pintype="passive"/>
@@ -11157,206 +10496,164 @@
       <node ref="U7" pin="6" pinfunction="OUT_6" pintype="power_out"/>
       <node ref="U8" pin="4" pinfunction="VCC_4" pintype="passive"/>
     </net>
-    <net code="144" name="unconnected-(J1-PadA6)" class="Default">
+    <net code="158" name="unconnected-(J1-PadA6)" class="Default">
       <node ref="J1" pin="A6" pinfunction="A6_A6" pintype="passive+no_connect"/>
     </net>
-    <net code="145" name="unconnected-(J1-PadA7)" class="Default">
+    <net code="159" name="unconnected-(J1-PadA7)" class="Default">
       <node ref="J1" pin="A7" pinfunction="A7_A7" pintype="passive+no_connect"/>
     </net>
-    <net code="146" name="unconnected-(J1-PadA8)" class="Default">
+    <net code="160" name="unconnected-(J1-PadA8)" class="Default">
       <node ref="J1" pin="A8" pinfunction="A8_A8" pintype="passive+no_connect"/>
     </net>
-    <net code="147" name="unconnected-(J1-PadB6)" class="Default">
+    <net code="161" name="unconnected-(J1-PadB6)" class="Default">
       <node ref="J1" pin="B6" pinfunction="B6_B6" pintype="passive+no_connect"/>
     </net>
-    <net code="148" name="unconnected-(J1-PadB7)" class="Default">
+    <net code="162" name="unconnected-(J1-PadB7)" class="Default">
       <node ref="J1" pin="B7" pinfunction="B7_B7" pintype="passive+no_connect"/>
     </net>
-    <net code="149" name="unconnected-(J1-PadB8)" class="Default">
+    <net code="163" name="unconnected-(J1-PadB8)" class="Default">
       <node ref="J1" pin="B8" pinfunction="B8_B8" pintype="passive+no_connect"/>
     </net>
-    <net code="150" name="unconnected-(J3-PadA8)" class="Default">
+    <net code="164" name="unconnected-(J3-PadA8)" class="Default">
       <node ref="J3" pin="A8" pinfunction="A8_A8" pintype="passive+no_connect"/>
     </net>
-    <net code="151" name="unconnected-(J3-PadB8)" class="Default">
+    <net code="165" name="unconnected-(J3-PadB8)" class="Default">
       <node ref="J3" pin="B8" pinfunction="B8_B8" pintype="passive+no_connect"/>
     </net>
-    <net code="152" name="unconnected-(J4-PadA8)" class="Default">
+    <net code="166" name="unconnected-(J4-PadA8)" class="Default">
       <node ref="J4" pin="A8" pinfunction="A8_A8" pintype="passive+no_connect"/>
     </net>
-    <net code="153" name="unconnected-(J4-PadB8)" class="Default">
+    <net code="167" name="unconnected-(J4-PadB8)" class="Default">
       <node ref="J4" pin="B8" pinfunction="B8_B8" pintype="passive+no_connect"/>
     </net>
-    <net code="154" name="unconnected-(J8-Pad14)" class="Default">
+    <net code="168" name="unconnected-(J8-Pad14)" class="Default">
       <node ref="J8" pin="14" pinfunction="14_14" pintype="passive+no_connect"/>
     </net>
-    <net code="155" name="unconnected-(U1AB-GPIO_P0_03-Pad1)" class="Default">
-      <node ref="U1" pin="1" pinfunction="GPIO_P0_03_1" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="156" name="unconnected-(U1AB-GPIO_P0_04-Pad2)" class="Default">
-      <node ref="U1" pin="2" pinfunction="GPIO_P0_04_2" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="157" name="unconnected-(U1AB-GPIO_P0_05-Pad3)" class="Default">
-      <node ref="U1" pin="3" pinfunction="GPIO_P0_05_3" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="158" name="unconnected-(U1AB-GPIO_P0_06-Pad5)" class="Default">
-      <node ref="U1" pin="5" pinfunction="GPIO_P0_06_5" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="159" name="unconnected-(U1AB-GPIO_P0_07-Pad6)" class="Default">
-      <node ref="U1" pin="6" pinfunction="GPIO_P0_07_6" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="160" name="unconnected-(U1AB-GPIO_P1_00-Pad7)" class="Default">
-      <node ref="U1" pin="7" pinfunction="GPIO_P1_00_7" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="161" name="unconnected-(U1AB-GPIO_P1_01-Pad8)" class="Default">
-      <node ref="U1" pin="8" pinfunction="GPIO_P1_01_8" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="162" name="unconnected-(U1AB-GPIO_P1_02-Pad9)" class="Default">
-      <node ref="U1" pin="9" pinfunction="GPIO_P1_02_9" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="163" name="unconnected-(U1AB-GPIO_P1_03-Pad10)" class="Default">
-      <node ref="U1" pin="10" pinfunction="GPIO_P1_03_10" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="164" name="unconnected-(U1AB-GPIO_P5_00-Pad47)" class="Default">
-      <node ref="U1" pin="47" pinfunction="GPIO_P5_00_47" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="165" name="unconnected-(U1AB-GPIO_P5_01-Pad48)" class="Default">
-      <node ref="U1" pin="48" pinfunction="GPIO_P5_01_48" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="166" name="unconnected-(U1AB-GPIO_P5_02-Pad49)" class="Default">
-      <node ref="U1" pin="49" pinfunction="GPIO_P5_02_49" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="167" name="unconnected-(U1AB-GPIO_P5_03-Pad50)" class="Default">
-      <node ref="U1" pin="50" pinfunction="GPIO_P5_03_50" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="168" name="unconnected-(U1AB-GPIO_P5_04-Pad51)" class="Default">
-      <node ref="U1" pin="51" pinfunction="GPIO_P5_04_51" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="169" name="unconnected-(U1AB-GPIO_P5_05-Pad52)" class="Default">
-      <node ref="U1" pin="52" pinfunction="GPIO_P5_05_52" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="170" name="unconnected-(U1AB-GPIO_P5_06-Pad53)" class="Default">
-      <node ref="U1" pin="53" pinfunction="GPIO_P5_06_53" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="171" name="unconnected-(U1AB-GPIO_P5_07-Pad54)" class="Default">
-      <node ref="U1" pin="54" pinfunction="GPIO_P5_07_54" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="172" name="unconnected-(U1AB-GPIO_P6_00-Pad62)" class="Default">
-      <node ref="U1" pin="62" pinfunction="GPIO_P6_00_62" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="173" name="unconnected-(U1AB-GPIO_P6_01-Pad63)" class="Default">
-      <node ref="U1" pin="63" pinfunction="GPIO_P6_01_63" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="174" name="unconnected-(U1AB-GPIO_P6_02-Pad64)" class="Default">
-      <node ref="U1" pin="64" pinfunction="GPIO_P6_02_64" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="175" name="unconnected-(U1AB-GPIO_P6_03-Pad65)" class="Default">
-      <node ref="U1" pin="65" pinfunction="GPIO_P6_03_65" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="176" name="unconnected-(U1AB-GPIO_P6_04-Pad66)" class="Default">
-      <node ref="U1" pin="66" pinfunction="GPIO_P6_04_66" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="177" name="unconnected-(U1AB-GPIO_P6_05-Pad67)" class="Default">
-      <node ref="U1" pin="67" pinfunction="GPIO_P6_05_67" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="178" name="unconnected-(U1AB-GPIO_P6_06-Pad68)" class="Default">
-      <node ref="U1" pin="68" pinfunction="GPIO_P6_06_68" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="179" name="unconnected-(U1AC-EMMC_CLK-Pad94)" class="Default">
+    <net code="169" name="unconnected-(U1AC-EMMC_CLK-Pad94)" class="Default">
       <node ref="U1" pin="94" pinfunction="EMMC_CLK_94" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="180" name="unconnected-(U1AC-EMMC_CMD-Pad88)" class="Default">
+    <net code="170" name="unconnected-(U1AC-EMMC_CMD-Pad88)" class="Default">
       <node ref="U1" pin="88" pinfunction="EMMC_CMD_88" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="181" name="unconnected-(U1AC-EMMC_D0-Pad92)" class="Default">
+    <net code="171" name="unconnected-(U1AC-EMMC_D0-Pad92)" class="Default">
       <node ref="U1" pin="92" pinfunction="EMMC_D0_92" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="182" name="unconnected-(U1AC-EMMC_D1-Pad93)" class="Default">
+    <net code="172" name="unconnected-(U1AC-EMMC_D1-Pad93)" class="Default">
       <node ref="U1" pin="93" pinfunction="EMMC_D1_93" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="183" name="unconnected-(U1AC-EMMC_D2-Pad95)" class="Default">
-      <node ref="U1" pin="95" pinfunction="EMMC_D2_95" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="184" name="unconnected-(U1AC-EMMC_D3-Pad90)" class="Default">
+    <net code="173" name="unconnected-(U1AC-EMMC_D3-Pad90)" class="Default">
       <node ref="U1" pin="90" pinfunction="EMMC_D3_90" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="185" name="unconnected-(U1AC-EMMC_D4-Pad91)" class="Default">
+    <net code="174" name="unconnected-(U1AC-EMMC_D4-Pad91)" class="Default">
       <node ref="U1" pin="91" pinfunction="EMMC_D4_91" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="186" name="unconnected-(U1AC-EMMC_D5-Pad89)" class="Default">
+    <net code="175" name="unconnected-(U1AC-EMMC_D5-Pad89)" class="Default">
       <node ref="U1" pin="89" pinfunction="EMMC_D5_89" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="187" name="unconnected-(U1AC-EMMC_D6-Pad97)" class="Default">
-      <node ref="U1" pin="97" pinfunction="EMMC_D6_97" pintype="bidirectional+no_connect"/>
+    <net code="176" name="unconnected-(U1AC-GPIO_P0_03-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="GPIO_P0_03_1" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="188" name="unconnected-(U1AC-EMMC_D7-Pad96)" class="Default">
-      <node ref="U1" pin="96" pinfunction="EMMC_D7_96" pintype="bidirectional+no_connect"/>
+    <net code="177" name="unconnected-(U1AC-GPIO_P0_04-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="GPIO_P0_04_2" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="189" name="unconnected-(U1AC-GPIO_P6_07-Pad69)" class="Default">
+    <net code="178" name="unconnected-(U1AC-GPIO_P0_05-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="GPIO_P0_05_3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="179" name="unconnected-(U1AC-GPIO_P0_06-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="GPIO_P0_06_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="180" name="unconnected-(U1AC-GPIO_P0_07-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="GPIO_P0_07_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="181" name="unconnected-(U1AC-GPIO_P1_00-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="GPIO_P1_00_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="182" name="unconnected-(U1AC-GPIO_P1_01-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="GPIO_P1_01_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="183" name="unconnected-(U1AC-GPIO_P1_02-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="GPIO_P1_02_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="184" name="unconnected-(U1AC-GPIO_P1_03-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="GPIO_P1_03_10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="185" name="unconnected-(U1AC-GPIO_P6_06-Pad68)" class="Default">
+      <node ref="U1" pin="68" pinfunction="GPIO_P6_06_68" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="186" name="unconnected-(U1AC-GPIO_P6_07-Pad69)" class="Default">
       <node ref="U1" pin="69" pinfunction="GPIO_P6_07_69" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="190" name="unconnected-(U1AC-GPIO_P7_00-Pad70)" class="Default">
+    <net code="187" name="unconnected-(U1AC-GPIO_P7_00-Pad70)" class="Default">
       <node ref="U1" pin="70" pinfunction="GPIO_P7_00_70" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="191" name="unconnected-(U1AC-GPIO_P7_01-Pad71)" class="Default">
+    <net code="188" name="unconnected-(U1AC-GPIO_P7_01-Pad71)" class="Default">
       <node ref="U1" pin="71" pinfunction="GPIO_P7_01_71" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="192" name="unconnected-(U1AC-GPIO_P7_02-Pad72)" class="Default">
+    <net code="189" name="unconnected-(U1AC-GPIO_P7_02-Pad72)" class="Default">
       <node ref="U1" pin="72" pinfunction="GPIO_P7_02_72" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="193" name="unconnected-(U1AC-GPIO_P7_03-Pad73)" class="Default">
+    <net code="190" name="unconnected-(U1AC-GPIO_P7_03-Pad73)" class="Default">
       <node ref="U1" pin="73" pinfunction="GPIO_P7_03_73" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="194" name="unconnected-(U1AC-GPIO_P7_05-Pad75)" class="Default">
+    <net code="191" name="unconnected-(U1AC-GPIO_P7_05-Pad75)" class="Default">
       <node ref="U1" pin="75" pinfunction="GPIO_P7_05_75" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="195" name="unconnected-(U1AC-GPIO_P8_00-Pad80)" class="Default">
+    <net code="192" name="unconnected-(U1AC-GPIO_P8_00-Pad80)" class="Default">
       <node ref="U1" pin="80" pinfunction="GPIO_P8_00_80" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="196" name="unconnected-(U1AC-JTAG_RTCK_A926-Pad105)" class="Default">
-      <node ref="U1" pin="105" pinfunction="JTAG_RTCK_A926_105" pintype="output+no_connect"/>
+    <net code="193" name="unconnected-(U1AD-EMMC_D2-Pad95)" class="Default">
+      <node ref="U1" pin="95" pinfunction="EMMC_D2_95" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="197" name="unconnected-(U1AC-MIPI_D1N-Pad145)" class="Default">
-      <node ref="U1" pin="145" pinfunction="MIPI_D1N_145" pintype="bidirectional+no_connect"/>
+    <net code="194" name="unconnected-(U1AD-EMMC_D6-Pad97)" class="Default">
+      <node ref="U1" pin="97" pinfunction="EMMC_D6_97" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="198" name="unconnected-(U1AC-MIPI_D1P-Pad146)" class="Default">
-      <node ref="U1" pin="146" pinfunction="MIPI_D1P_146" pintype="bidirectional+no_connect"/>
+    <net code="195" name="unconnected-(U1AD-EMMC_D7-Pad96)" class="Default">
+      <node ref="U1" pin="96" pinfunction="EMMC_D7_96" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="199" name="unconnected-(U1AC-MIPI_D3N-Pad143)" class="Default">
-      <node ref="U1" pin="143" pinfunction="MIPI_D3N_143" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="200" name="unconnected-(U1AC-MIPI_D3P-Pad144)" class="Default">
-      <node ref="U1" pin="144" pinfunction="MIPI_D3P_144" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="201" name="unconnected-(U1AC-USB0_VBUS_EN-Pad100)" class="Default">
-      <node ref="U1" pin="100" pinfunction="USB0_VBUS_EN_100" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="202" name="unconnected-(U1AC-USB1_VBUS_EN-Pad101)" class="Default">
-      <node ref="U1" pin="101" pinfunction="USB1_VBUS_EN_101" pintype="bidirectional+no_connect"/>
-    </net>
-    <net code="203" name="unconnected-(U1AD-GPIO_P0_01-Pad175)" class="Default">
+    <net code="196" name="unconnected-(U1AD-GPIO_P0_01-Pad175)" class="Default">
       <node ref="U1" pin="175" pinfunction="GPIO_P0_01_175" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="204" name="unconnected-(U1AD-GPIO_P0_02-Pad176)" class="Default">
+    <net code="197" name="unconnected-(U1AD-GPIO_P0_02-Pad176)" class="Default">
       <node ref="U1" pin="176" pinfunction="GPIO_P0_02_176" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="205" name="unconnected-(U1AD-MIPI_D0N-Pad149)" class="Default">
+    <net code="198" name="unconnected-(U1AD-JTAG_RTCK_A926-Pad105)" class="Default">
+      <node ref="U1" pin="105" pinfunction="JTAG_RTCK_A926_105" pintype="output+no_connect"/>
+    </net>
+    <net code="199" name="unconnected-(U1AD-MIPI_D0N-Pad149)" class="Default">
       <node ref="U1" pin="149" pinfunction="MIPI_D0N_149" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="206" name="unconnected-(U1AD-MIPI_D0P-Pad150)" class="Default">
+    <net code="200" name="unconnected-(U1AD-MIPI_D0P-Pad150)" class="Default">
       <node ref="U1" pin="150" pinfunction="MIPI_D0P_150" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="207" name="unconnected-(U1AD-MIPI_D2N-Pad151)" class="Default">
+    <net code="201" name="unconnected-(U1AD-MIPI_D1N-Pad145)" class="Default">
+      <node ref="U1" pin="145" pinfunction="MIPI_D1N_145" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="202" name="unconnected-(U1AD-MIPI_D1P-Pad146)" class="Default">
+      <node ref="U1" pin="146" pinfunction="MIPI_D1P_146" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="203" name="unconnected-(U1AD-MIPI_D2N-Pad151)" class="Default">
       <node ref="U1" pin="151" pinfunction="MIPI_D2N_151" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="208" name="unconnected-(U1AD-MIPI_D2P-Pad152)" class="Default">
+    <net code="204" name="unconnected-(U1AD-MIPI_D2P-Pad152)" class="Default">
       <node ref="U1" pin="152" pinfunction="MIPI_D2P_152" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="209" name="unconnected-(U1AD-MIPI_SN-Pad147)" class="Default">
+    <net code="205" name="unconnected-(U1AD-MIPI_D3N-Pad143)" class="Default">
+      <node ref="U1" pin="143" pinfunction="MIPI_D3N_143" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="206" name="unconnected-(U1AD-MIPI_D3P-Pad144)" class="Default">
+      <node ref="U1" pin="144" pinfunction="MIPI_D3P_144" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="207" name="unconnected-(U1AD-MIPI_SN-Pad147)" class="Default">
       <node ref="U1" pin="147" pinfunction="MIPI_SN_147" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="210" name="unconnected-(U1AD-MIPI_SP-Pad148)" class="Default">
+    <net code="208" name="unconnected-(U1AD-MIPI_SP-Pad148)" class="Default">
       <node ref="U1" pin="148" pinfunction="MIPI_SP_148" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="209" name="unconnected-(U1AD-USB0_VBUS_EN-Pad100)" class="Default">
+      <node ref="U1" pin="100" pinfunction="USB0_VBUS_EN_100" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="210" name="unconnected-(U1AD-USB1_VBUS_EN-Pad101)" class="Default">
+      <node ref="U1" pin="101" pinfunction="USB1_VBUS_EN_101" pintype="bidirectional+no_connect"/>
     </net>
     <net code="211" name="unconnected-(U1B-DCDC12_VO-Pad171)" class="Default">
       <node ref="U1" pin="171" pinfunction="DCDC12_VO_171" pintype="no_connect"/>

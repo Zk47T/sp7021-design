@@ -6,7 +6,7 @@
   (title_block
     (title "Unused SoC pins and placement requirements")
     (date "2026-12-11")
-    (rev "A2")
+    (rev "A3")
     (company "SP7021-IF minimal boot board | engineering review"))
   (lib_symbols
     (symbol "SP7021:U1"
@@ -1584,6 +1584,170 @@
                 (size 1.016 1.016))))))
       (symbol "U1_27_0"
         (rectangle
+          (start -20.32 22.86)
+          (end 20.32 -22.86)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_27_1"
+        (pin bidirectional line
+          (at -25.4 15.24 0)
+          (length 5.08)
+          (name "GPIO_P5_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "47"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 10.16 0)
+          (length 5.08)
+          (name "GPIO_P5_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "48"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 5.08 0)
+          (length 5.08)
+          (name "GPIO_P5_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "49"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 -0 0)
+          (length 5.08)
+          (name "GPIO_P5_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "50"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 -5.08 0)
+          (length 5.08)
+          (name "GPIO_P5_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "51"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 -10.16 0)
+          (length 5.08)
+          (name "GPIO_P5_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "52"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at -25.4 -15.24 0)
+          (length 5.08)
+          (name "GPIO_P5_06"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "53"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 15.24 180)
+          (length 5.08)
+          (name "GPIO_P5_07"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "54"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 10.16 180)
+          (length 5.08)
+          (name "GPIO_P6_00"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "62"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 5.08 180)
+          (length 5.08)
+          (name "GPIO_P6_01"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "63"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 -0 180)
+          (length 5.08)
+          (name "GPIO_P6_02"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "64"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 -5.08 180)
+          (length 5.08)
+          (name "GPIO_P6_03"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "65"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 -10.16 180)
+          (length 5.08)
+          (name "GPIO_P6_04"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "66"
+            (effects
+              (font
+                (size 1.016 1.016)))))
+        (pin bidirectional line
+          (at 25.4 -15.24 180)
+          (length 5.08)
+          (name "GPIO_P6_05"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "67"
+            (effects
+              (font
+                (size 1.016 1.016))))))
+      (symbol "U1_28_0"
+        (rectangle
           (start -19.05 12.7)
           (end 19.05 -12.7)
           (stroke
@@ -1591,7 +1755,7 @@
             (type default))
           (fill
             (type none))))
-      (symbol "U1_27_1"
+      (symbol "U1_28_1"
         (pin input line
           (at 24.13 10.16 180)
           (length 5.08)
@@ -1625,7 +1789,7 @@
             (effects
               (font
                 (size 1.016 1.016))))))
-      (symbol "U1_28_0"
+      (symbol "U1_29_0"
         (rectangle
           (start -31.75 35.56)
           (end 31.75 -35.56)
@@ -1634,7 +1798,7 @@
             (type default))
           (fill
             (type none))))
-      (symbol "U1_28_1"
+      (symbol "U1_29_1"
         (pin bidirectional line
           (at -36.83 27.94 0)
           (length 5.08)
@@ -1737,160 +1901,6 @@
         (pin bidirectional line
           (at -36.83 -17.78 0)
           (length 5.08)
-          (name "GPIO_P5_00"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "47"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -22.86 0)
-          (length 5.08)
-          (name "GPIO_P5_01"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "48"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at -36.83 -27.94 0)
-          (length 5.08)
-          (name "GPIO_P5_02"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "49"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 27.94 180)
-          (length 5.08)
-          (name "GPIO_P5_03"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "50"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 22.86 180)
-          (length 5.08)
-          (name "GPIO_P5_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "51"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 17.78 180)
-          (length 5.08)
-          (name "GPIO_P5_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "52"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 12.7 180)
-          (length 5.08)
-          (name "GPIO_P5_06"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "53"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 7.62 180)
-          (length 5.08)
-          (name "GPIO_P5_07"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "54"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 2.54 180)
-          (length 5.08)
-          (name "GPIO_P6_00"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "62"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -2.54 180)
-          (length 5.08)
-          (name "GPIO_P6_01"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "63"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -7.62 180)
-          (length 5.08)
-          (name "GPIO_P6_02"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "64"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -12.7 180)
-          (length 5.08)
-          (name "GPIO_P6_03"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "65"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -17.78 180)
-          (length 5.08)
-          (name "GPIO_P6_04"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "66"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -22.86 180)
-          (length 5.08)
-          (name "GPIO_P6_05"
-            (effects
-              (font
-                (size 1.27 1.27))))
-          (number "67"
-            (effects
-              (font
-                (size 1.016 1.016)))))
-        (pin bidirectional line
-          (at 36.83 -27.94 180)
-          (length 5.08)
           (name "GPIO_P6_06"
             (effects
               (font
@@ -1898,19 +1908,9 @@
           (number "68"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_29_0"
-        (rectangle
-          (start -31.75 35.56)
-          (end 31.75 -35.56)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_29_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 27.94 0)
+          (at -36.83 -22.86 0)
           (length 5.08)
           (name "GPIO_P6_07"
             (effects
@@ -1921,7 +1921,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 22.86 0)
+          (at -36.83 -27.94 0)
           (length 5.08)
           (name "GPIO_P7_00"
             (effects
@@ -1932,7 +1932,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 17.78 0)
+          (at 36.83 27.94 180)
           (length 5.08)
           (name "GPIO_P7_01"
             (effects
@@ -1943,7 +1943,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 12.7 0)
+          (at 36.83 22.86 180)
           (length 5.08)
           (name "GPIO_P7_02"
             (effects
@@ -1954,7 +1954,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 7.62 0)
+          (at 36.83 17.78 180)
           (length 5.08)
           (name "GPIO_P7_03"
             (effects
@@ -1965,7 +1965,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 2.54 0)
+          (at 36.83 12.7 180)
           (length 5.08)
           (name "GPIO_P7_05"
             (effects
@@ -1976,7 +1976,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -2.54 0)
+          (at 36.83 7.62 180)
           (length 5.08)
           (name "GPIO_P8_00"
             (effects
@@ -1987,7 +1987,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -7.62 0)
+          (at 36.83 2.54 180)
           (length 5.08)
           (name "EMMC_CMD"
             (effects
@@ -1998,7 +1998,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -12.7 0)
+          (at 36.83 -2.54 180)
           (length 5.08)
           (name "EMMC_D5"
             (effects
@@ -2009,7 +2009,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -17.78 0)
+          (at 36.83 -7.62 180)
           (length 5.08)
           (name "EMMC_D3"
             (effects
@@ -2020,7 +2020,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -22.86 0)
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "EMMC_D4"
             (effects
@@ -2031,7 +2031,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -27.94 0)
+          (at 36.83 -17.78 180)
           (length 5.08)
           (name "EMMC_D0"
             (effects
@@ -2042,7 +2042,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 27.94 180)
+          (at 36.83 -22.86 180)
           (length 5.08)
           (name "EMMC_D1"
             (effects
@@ -2053,7 +2053,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 22.86 180)
+          (at 36.83 -27.94 180)
           (length 5.08)
           (name "EMMC_CLK"
             (effects
@@ -2062,9 +2062,19 @@
           (number "94"
             (effects
               (font
-                (size 1.016 1.016)))))
+                (size 1.016 1.016))))))
+      (symbol "U1_30_0"
+        (rectangle
+          (start -31.75 35.56)
+          (end 31.75 -35.56)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "U1_30_1"
         (pin bidirectional line
-          (at 36.83 17.78 180)
+          (at -36.83 27.94 0)
           (length 5.08)
           (name "EMMC_D2"
             (effects
@@ -2075,7 +2085,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 12.7 180)
+          (at -36.83 22.86 0)
           (length 5.08)
           (name "EMMC_D7"
             (effects
@@ -2086,7 +2096,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 7.62 180)
+          (at -36.83 17.78 0)
           (length 5.08)
           (name "EMMC_D6"
             (effects
@@ -2097,7 +2107,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 2.54 180)
+          (at -36.83 12.7 0)
           (length 5.08)
           (name "USB0_VBUS_EN"
             (effects
@@ -2108,7 +2118,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -2.54 180)
+          (at -36.83 7.62 0)
           (length 5.08)
           (name "USB1_VBUS_EN"
             (effects
@@ -2119,7 +2129,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin output line
-          (at 36.83 -7.62 180)
+          (at -36.83 2.54 0)
           (length 5.08)
           (name "JTAG_RTCK_A926"
             (effects
@@ -2130,7 +2140,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -12.7 180)
+          (at -36.83 -2.54 0)
           (length 5.08)
           (name "MIPI_D3N"
             (effects
@@ -2141,7 +2151,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -17.78 180)
+          (at -36.83 -7.62 0)
           (length 5.08)
           (name "MIPI_D3P"
             (effects
@@ -2152,7 +2162,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -22.86 180)
+          (at -36.83 -12.7 0)
           (length 5.08)
           (name "MIPI_D1N"
             (effects
@@ -2163,7 +2173,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at 36.83 -27.94 180)
+          (at -36.83 -17.78 0)
           (length 5.08)
           (name "MIPI_D1P"
             (effects
@@ -2172,19 +2182,9 @@
           (number "146"
             (effects
               (font
-                (size 1.016 1.016))))))
-      (symbol "U1_30_0"
-        (rectangle
-          (start -31.75 25.4)
-          (end 31.75 -25.4)
-          (stroke
-            (width 0.254)
-            (type default))
-          (fill
-            (type none))))
-      (symbol "U1_30_1"
+                (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 17.78 0)
+          (at -36.83 -22.86 0)
           (length 5.08)
           (name "MIPI_SN"
             (effects
@@ -2195,7 +2195,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 12.7 0)
+          (at -36.83 -27.94 0)
           (length 5.08)
           (name "MIPI_SP"
             (effects
@@ -2206,7 +2206,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 7.62 0)
+          (at 36.83 12.7 180)
           (length 5.08)
           (name "MIPI_D0N"
             (effects
@@ -2217,7 +2217,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 2.54 0)
+          (at 36.83 7.62 180)
           (length 5.08)
           (name "MIPI_D0P"
             (effects
@@ -2228,7 +2228,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -2.54 0)
+          (at 36.83 2.54 180)
           (length 5.08)
           (name "MIPI_D2N"
             (effects
@@ -2239,7 +2239,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -7.62 0)
+          (at 36.83 -2.54 180)
           (length 5.08)
           (name "MIPI_D2P"
             (effects
@@ -2250,7 +2250,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -12.7 0)
+          (at 36.83 -7.62 180)
           (length 5.08)
           (name "GPIO_P0_01"
             (effects
@@ -2261,7 +2261,7 @@
               (font
                 (size 1.016 1.016)))))
         (pin bidirectional line
-          (at -36.83 -17.78 0)
+          (at 36.83 -12.7 180)
           (length 5.08)
           (name "GPIO_P0_02"
             (effects
@@ -2431,11 +2431,11 @@
   (symbol
     (lib_id "SP7021:U1")
     (at 71.12 139.7 0)
-    (unit 28)
+    (unit 29)
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid b8e07b64-146b-56de-b159-0d6338f097f7)
+    (uuid 12892e4d-394e-5cf4-b481-c441a31d859f)
     (property "Reference" "U1"
       (at 39.37 97.79 0)
       (effects
@@ -2490,49 +2490,49 @@
       (uuid 96070433-3efe-522d-86ad-e40a299543ee))
     (pin "10"
       (uuid 26395cd7-20db-52d1-b3b1-105038a58c2f))
-    (pin "47"
-      (uuid 3b2da0c8-fb62-584f-a93a-3edf2010bac8))
-    (pin "48"
-      (uuid b3d2b130-55da-56fb-aa95-15072dadba33))
-    (pin "49"
-      (uuid 24181138-9b64-593c-a83a-da6e8f1daa15))
-    (pin "50"
-      (uuid 3224ddcd-1466-54bb-bbe9-1ef42e2eed48))
-    (pin "51"
-      (uuid 4ae5ee44-6531-5fac-892f-56f522324339))
-    (pin "52"
-      (uuid 5736f1b7-2a40-5ab7-ac72-617b688ba75d))
-    (pin "53"
-      (uuid 244e94eb-db26-522b-bb95-3d9a1611fff5))
-    (pin "54"
-      (uuid 508da753-78f0-569e-9ac8-62ec641c41e2))
-    (pin "62"
-      (uuid dd05d40b-6200-5bb6-ace7-98bd780669b8))
-    (pin "63"
-      (uuid 70309420-4757-595e-b081-13ad54110161))
-    (pin "64"
-      (uuid 8c03e463-5933-5606-abb4-2362089583dd))
-    (pin "65"
-      (uuid 0f3a1201-befd-5654-9abe-b79ee326a402))
-    (pin "66"
-      (uuid bba640b6-e355-55d0-89dd-b9448c67f9bf))
-    (pin "67"
-      (uuid 20b4303a-65b1-5c03-b4fa-21f547576083))
     (pin "68"
       (uuid d65ccc18-70e1-5c17-8e99-9dadac2766f1))
+    (pin "69"
+      (uuid 96ec14e8-7e40-569f-bad8-ee5b5d904974))
+    (pin "70"
+      (uuid d113a757-6d81-5df8-90d4-0c1228f6d99a))
+    (pin "71"
+      (uuid 056c2e37-5435-57e5-82ba-f3ad2ee88afb))
+    (pin "72"
+      (uuid 5b0047e2-760a-5d5b-8c9c-8da220bc560d))
+    (pin "73"
+      (uuid f93b8240-3085-5992-9172-bb857d56b1a6))
+    (pin "75"
+      (uuid 35973ff2-1e31-5021-8e6c-55ddc2b67784))
+    (pin "80"
+      (uuid 2c0426bd-6c95-5e71-a0cb-fc63fa26c2e7))
+    (pin "88"
+      (uuid 174aaed1-aae6-596e-a195-52c43dbdc7c9))
+    (pin "89"
+      (uuid 2e0a38f3-aca6-59d1-b7b7-c6e0ea26b130))
+    (pin "90"
+      (uuid f6e838ba-2700-5c1b-9c9b-c25a14313dd2))
+    (pin "91"
+      (uuid 14b3b423-7f8e-55d3-9ad8-a5487fe96706))
+    (pin "92"
+      (uuid ff8576e9-514b-5b71-8959-c2e9e50a1b36))
+    (pin "93"
+      (uuid 1df4b261-7c18-5a9d-bf8d-635b76930ca8))
+    (pin "94"
+      (uuid eb94f14c-19c2-5ebb-b5e1-17f847628d87))
     (instances
       (project "sp7021"
         (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
           (reference "U1")
-          (unit 28)))))
+          (unit 29)))))
   (symbol
     (lib_id "SP7021:U1")
     (at 210.82 139.7 0)
-    (unit 29)
+    (unit 30)
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid 12892e4d-394e-5cf4-b481-c441a31d859f)
+    (uuid 028f6f30-4ba7-50c5-bcf2-70a9bf4dafea)
     (property "Reference" "U1"
       (at 179.07 97.79 0)
       (effects
@@ -2569,34 +2569,6 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (pin "69"
-      (uuid 96ec14e8-7e40-569f-bad8-ee5b5d904974))
-    (pin "70"
-      (uuid d113a757-6d81-5df8-90d4-0c1228f6d99a))
-    (pin "71"
-      (uuid 056c2e37-5435-57e5-82ba-f3ad2ee88afb))
-    (pin "72"
-      (uuid 5b0047e2-760a-5d5b-8c9c-8da220bc560d))
-    (pin "73"
-      (uuid f93b8240-3085-5992-9172-bb857d56b1a6))
-    (pin "75"
-      (uuid 35973ff2-1e31-5021-8e6c-55ddc2b67784))
-    (pin "80"
-      (uuid 2c0426bd-6c95-5e71-a0cb-fc63fa26c2e7))
-    (pin "88"
-      (uuid 174aaed1-aae6-596e-a195-52c43dbdc7c9))
-    (pin "89"
-      (uuid 2e0a38f3-aca6-59d1-b7b7-c6e0ea26b130))
-    (pin "90"
-      (uuid f6e838ba-2700-5c1b-9c9b-c25a14313dd2))
-    (pin "91"
-      (uuid 14b3b423-7f8e-55d3-9ad8-a5487fe96706))
-    (pin "92"
-      (uuid ff8576e9-514b-5b71-8959-c2e9e50a1b36))
-    (pin "93"
-      (uuid 1df4b261-7c18-5a9d-bf8d-635b76930ca8))
-    (pin "94"
-      (uuid eb94f14c-19c2-5ebb-b5e1-17f847628d87))
     (pin "95"
       (uuid 9c6030e6-abe4-54f1-95c8-113435e2d9a7))
     (pin "96"
@@ -2617,55 +2589,6 @@
       (uuid d3835bd5-3c9a-51b3-96c8-6a1a8af7f735))
     (pin "146"
       (uuid 3e543754-f7a3-5eee-9033-08d91df785ea))
-    (instances
-      (project "sp7021"
-        (path "/83463eaa-d9c5-5870-9da2-a4aaf92f20f6/ca7c3bb4-1cfb-5ec7-beb6-80a66c5608af"
-          (reference "U1")
-          (unit 29)))))
-  (symbol
-    (lib_id "SP7021:U1")
-    (at 350.52 139.7 0)
-    (unit 30)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid 028f6f30-4ba7-50c5-bcf2-70a9bf4dafea)
-    (property "Reference" "U1"
-      (at 318.77 107.95 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "SP7021-IF / 512 MB"
-      (at 318.77 110.49 0)
-      (effects
-        (font
-          (size 1.016 1.016))
-        (justify left)))
-    (property "MPN" "SP7021-IF"
-      (at 350.52 139.7 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Footprint" "SP7021:SP7021_LQFP176_EP"
-      (at 350.52 139.7 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" "https://sunplus.atlassian.net/wiki/spaces/doc/pages/453181579"
-      (at 350.52 139.7 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Review" "One physical SoC; includes exposed ground pad 177. Peripheral rail follows V3 reference at 1.25V."
-      (at 350.52 139.7 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
     (pin "147"
       (uuid e05885b7-0b21-5174-9c64-260588bdcd9e))
     (pin "148"
@@ -2695,13 +2618,13 @@
         (bold yes))
       (justify left top))
     (uuid c6ab5aa0-691c-5a2e-b7e1-116ba544cd09))
-  (text "1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail test points must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; single BPI 2x20 header, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation."
+  (text "1. Choose SoC rotation from SD / UART / USB destination groups before fixing the outline.\n2. Put L(core), L(DDR) and their input/output capacitors at the relevant package corners.\n3. Place one 100 nF capacitor at each listed supply pin; filtered domains must not be accidentally shorted.\n4. Keep DDR VREF/PZQ at pins 164/165; keep both crystals away from switch nodes.\n5. Reserve a continuous GND reference and off-pad EP ground access. No via-in-pad anywhere.\n6. Edge connectors, reset and rail-sense header must remain accessible after assembly.\n7. General copper spacing >=0.2 mm; 0.17 mm gaps inside QFP footprint need a documented local exception.\n8. Route USB as a 90-ohm pair using the actual stackup, without test stubs; ESD at the connector.\n9. Two-sided 0603 assembly; aligned BPI + GPIO/rail 2x20 headers, HDMI/SD opposite ends, three USB-C on the other long edge.\n10. Compact candidate is UNROUTED; geometry checks do not establish successful hardware operation."
     (at 20 270 0)
     (effects
       (font
         (size 1.7 1.7))
       (justify left top))
-    (uuid 3c5559c6-8e8c-5d02-8756-23fc29627ce8))
+    (uuid c3acbf83-7a1b-5ffd-a1dc-2a37eca370ec))
   (text "Release holds: exact chip marking/revision and conflicting published voltage limits; EP heat removal without vias;\npassive derating / effective capacitance; crystal startup; native board DRC/parity and first article."
     (at 20 365 0)
     (effects
@@ -2840,144 +2763,102 @@
     (uuid 7e488186-9d9b-561f-81fb-f55da1f5bac0))
   (no_connect
     (at 34.29 157.48)
-    (uuid db44ab39-e6e3-5ef7-b9ca-df23d8dcc694))
-  (no_connect
-    (at 34.29 162.56)
-    (uuid 7c051cb6-dd04-5ea6-afbe-4fbe71c03a52))
-  (no_connect
-    (at 34.29 167.64)
-    (uuid a0240731-00d2-5b91-81fa-9b3aab89324b))
-  (no_connect
-    (at 107.95 111.76)
-    (uuid be99c1a2-3c23-50a8-802f-fc96c782dd92))
-  (no_connect
-    (at 107.95 116.84)
-    (uuid a2d214b7-41e9-557b-8a0b-631acd6c6c7b))
-  (no_connect
-    (at 107.95 121.92)
-    (uuid bdee0465-df6a-534a-94d1-76db33dbc6e2))
-  (no_connect
-    (at 107.95 127)
-    (uuid f1983531-764b-547d-81fe-8b4fccdefa99))
-  (no_connect
-    (at 107.95 132.08)
-    (uuid 18101bba-0e46-5b2f-a61a-67a199c39d38))
-  (no_connect
-    (at 107.95 137.16)
-    (uuid 4ecbde14-4044-541f-9a28-91e74345d369))
-  (no_connect
-    (at 107.95 142.24)
-    (uuid de0d4ef8-6aff-5f76-8a21-332657e0e4ae))
-  (no_connect
-    (at 107.95 147.32)
-    (uuid 7b9b9265-4820-58cf-9a12-ac657684d796))
-  (no_connect
-    (at 107.95 152.4)
-    (uuid b5b98c80-2832-598e-ba25-769b946f177a))
-  (no_connect
-    (at 107.95 157.48)
-    (uuid 7ffb10bd-4b2a-5ab9-876e-f2998962780b))
-  (no_connect
-    (at 107.95 162.56)
-    (uuid 8ecd5e97-2ce9-5849-b959-181e49058247))
-  (no_connect
-    (at 107.95 167.64)
     (uuid 43b638a4-8e86-566e-980f-73ece86e61da))
   (no_connect
-    (at 173.99 111.76)
+    (at 34.29 162.56)
     (uuid 657ecdf2-aa98-5ffd-851f-bbb9bc2c4c84))
   (no_connect
-    (at 173.99 116.84)
+    (at 34.29 167.64)
     (uuid 936ba8ec-0d2c-5cfc-b44e-fb1903c8210e))
   (no_connect
-    (at 173.99 121.92)
+    (at 107.95 111.76)
     (uuid cd3eb20e-087f-5213-b31b-7d2d0df66de5))
   (no_connect
-    (at 173.99 127)
+    (at 107.95 116.84)
     (uuid 92616621-c962-5e41-b941-b59be98359d1))
   (no_connect
-    (at 173.99 132.08)
+    (at 107.95 121.92)
     (uuid 4f6d6a18-5c54-52a7-adb1-d52cb234b4b0))
   (no_connect
-    (at 173.99 137.16)
+    (at 107.95 127)
     (uuid 1500210c-bd7d-54f6-8997-0efde7f90295))
   (no_connect
-    (at 173.99 142.24)
+    (at 107.95 132.08)
     (uuid cf644b31-b0d1-5cf7-bece-daae54fe245c))
   (no_connect
-    (at 173.99 147.32)
+    (at 107.95 137.16)
     (uuid 4ff79c27-6dbf-5dea-9e58-6f8261975d74))
   (no_connect
-    (at 173.99 152.4)
+    (at 107.95 142.24)
     (uuid 19701fcb-f869-5cb4-bb23-b5d46133d1f9))
   (no_connect
-    (at 173.99 157.48)
+    (at 107.95 147.32)
     (uuid f5595e15-c008-5fe9-a071-df01fc63129a))
   (no_connect
-    (at 173.99 162.56)
+    (at 107.95 152.4)
     (uuid 532b6ae8-ccb7-5fab-a50a-5e1e8432e0fc))
   (no_connect
-    (at 173.99 167.64)
+    (at 107.95 157.48)
     (uuid 6eeb950b-674f-5302-b8b2-a77f820c720c))
   (no_connect
-    (at 247.65 111.76)
+    (at 107.95 162.56)
     (uuid c0426543-9521-5839-a95a-e65ae475dedb))
   (no_connect
-    (at 247.65 116.84)
+    (at 107.95 167.64)
     (uuid 4ffddbf4-9533-510e-97d6-26a0e0343ad8))
   (no_connect
-    (at 247.65 121.92)
+    (at 173.99 111.76)
     (uuid 069450ed-2742-5450-a758-03bfb39991f0))
   (no_connect
-    (at 247.65 127)
+    (at 173.99 116.84)
     (uuid 15f52307-634b-5c34-9eb6-ba61cfcda5c2))
   (no_connect
-    (at 247.65 132.08)
+    (at 173.99 121.92)
     (uuid 88216271-e056-5faa-815f-e991f3220e75))
   (no_connect
-    (at 247.65 137.16)
+    (at 173.99 127)
     (uuid 3e65948d-2000-597c-af69-59a812b584ed))
   (no_connect
-    (at 247.65 142.24)
+    (at 173.99 132.08)
     (uuid 11fe22e0-5e14-5e7d-82f5-80276ca2ff7d))
   (no_connect
-    (at 247.65 147.32)
+    (at 173.99 137.16)
     (uuid 5eebe6a0-e7ff-5601-9ff0-45264a12ca59))
   (no_connect
-    (at 247.65 152.4)
+    (at 173.99 142.24)
     (uuid 5898fcc6-818c-56f4-902f-3c68d688b9fb))
   (no_connect
-    (at 247.65 157.48)
+    (at 173.99 147.32)
     (uuid 72758699-e381-58e6-83e8-7121b88a365f))
   (no_connect
-    (at 247.65 162.56)
+    (at 173.99 152.4)
     (uuid 080d2acb-6539-58ef-b210-6e364fcf66ff))
   (no_connect
-    (at 247.65 167.64)
+    (at 173.99 157.48)
     (uuid a152a117-b4b3-58db-bb9f-99c5cea241ad))
   (no_connect
-    (at 313.69 121.92)
+    (at 173.99 162.56)
     (uuid 64d242d4-113a-5a64-abd3-366c1530b83c))
   (no_connect
-    (at 313.69 127)
+    (at 173.99 167.64)
     (uuid 348c4772-d83f-5145-b4c0-03fffca2a89e))
   (no_connect
-    (at 313.69 132.08)
+    (at 247.65 127)
     (uuid 10b755d5-0fd4-51ec-b2b2-45f4c3cb6bd1))
   (no_connect
-    (at 313.69 137.16)
+    (at 247.65 132.08)
     (uuid dcfa2236-d6bd-5f56-9aeb-89d4f1c2c333))
   (no_connect
-    (at 313.69 142.24)
+    (at 247.65 137.16)
     (uuid 2fe8d2dc-84df-53b4-b669-007eb8c9f614))
   (no_connect
-    (at 313.69 147.32)
+    (at 247.65 142.24)
     (uuid 051f0e93-72cd-5804-948f-cc06e58d39c6))
   (no_connect
-    (at 313.69 152.4)
+    (at 247.65 147.32)
     (uuid 3d3682c4-8b85-5381-bf4b-b697a6ff39cf))
   (no_connect
-    (at 313.69 157.48)
+    (at 247.65 152.4)
     (uuid f8f3c844-e1c9-5bd3-94e3-12940b05afbb))
   (wire
     (pts

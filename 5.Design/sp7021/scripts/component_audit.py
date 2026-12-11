@@ -11,6 +11,7 @@ groups={
  'microSD boot interface':{'J2','U9','U10','U11','C82','C83'}|ns('R',19,25),
  'HDMI output':{'J8','U14','C93','C94','C95'},
  'BPI GPIO header and I2C pulls':{'J9','R40','R41'},
+ 'Additional GPIO and rail-sense header':{'J10'},
  'Dedicated power USB-C and CC pulls':{'J1','R38','R39'},
  'USB OTG roles, VBUS switching and protection':{'J4','U7','U8','U12','U13','Q1','Q2','Q3'}|ns('C',88,92)|ns('R',29,37),
  'CH347F SWD/UART, power and isolation':{'J3','U5','U6','U15','U16','U17','Y3','Q4','C84','C86'}|ns('C',96,101)|ns('R',26,28)|ns('R',42,51),
@@ -19,7 +20,7 @@ flat=[r for refs in groups.values() for r in refs]
 fitted=set(d)-ns('TP',1,24)-{'J5','J7'}
 assert len(flat)==len(set(flat)), 'Duplicate category assignment'
 assert set(flat)==fitted, (set(flat)-fitted,fitted-set(flat))
-report={'revision':'A2','soldered_components':len(fitted),'bare_rail_ground_test_pads':24,'bare_service_pad_groups':2,'board_only_holes':4,'schematic_references':len(d),'categories':{name:{'count':len(refs),'references':sorted(refs)} for name,refs in groups.items()},'A1_baseline':{'commit':'595bc12a32a729004721995dafc47bfe706fe931','soldered_components':216,'bare_test_pads':28},'removed_soldered_components':['U18','U19','U20','C85','C87','C102','C103','R16','R52','R53','J5 header (now bare target pads)','J6 header','J7 header (now bare SWD pads)'],'added_soldered_components':['Q4'],'net_reduction':12,'note':'References reused for changed functions are not additions/removals; U5/U6 are new device types. All parts fitted; no DNP population reduction.'}
+report={'revision':'A3','soldered_components':len(fitted),'bare_rail_ground_test_pads':2,'bare_service_pad_groups':2,'board_only_holes':4,'schematic_references':len(d),'categories':{name:{'count':len(refs),'references':sorted(refs)} for name,refs in groups.items()},'A1_baseline':{'commit':'595bc12a32a729004721995dafc47bfe706fe931','soldered_components':216,'bare_test_pads':28},'removed_soldered_components':['U18','U19','U20','C85','C87','C102','C103','R16','R52','R53','J5 header (now bare target pads)','J6 header','J7 header (now bare SWD pads)'],'added_soldered_components':['Q4','J10'],'net_reduction':11,'note':'References reused for changed functions are not additions/removals; U5/U6 are new device types. All parts fitted; no DNP population reduction.'}
 (P/'review/component-audit.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({k:report[k] for k in ['soldered_components','bare_rail_ground_test_pads','bare_service_pad_groups','net_reduction']},indent=2))
 
